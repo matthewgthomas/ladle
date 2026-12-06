@@ -2,6 +2,22 @@
   "version": 1,
   "dishes": [
     {
+      "id": "affogato",
+      "name": "Affogato",
+      "aliases": [
+        "Affogato al caffè"
+      ],
+      "source_ids": [
+        "12209"
+      ],
+      "representative_source_id": "12209",
+      "source_rights": "unconfirmed",
+      "formats": [
+        "frozen-dessert"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "aioli",
       "name": "Aïoli",
       "aliases": [
@@ -86,6 +102,23 @@
       "review_status": "proposed"
     },
     {
+      "id": "oaty-apple-crumble",
+      "name": "Apple crumble",
+      "aliases": [],
+      "source_ids": [
+        "9267"
+      ],
+      "representative_source_id": "9267",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "baking"
+      ],
+      "formats": [
+        "baked-dessert"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "apple-pie",
       "name": "Apple pie",
       "aliases": [],
@@ -112,6 +145,29 @@
       "source_rights": "unconfirmed",
       "formats": [
         "layered-pastry"
+      ],
+      "review_status": "proposed"
+    },
+    {
+      "id": "arancini-al-ragu",
+      "name": "Arancini al ragù",
+      "aliases": [
+        "Arancini",
+        "Arancine",
+        "Sicilian arancini"
+      ],
+      "source_ids": [
+        "17211"
+      ],
+      "representative_source_id": "17211",
+      "source_url": "https://www.sicilianicreativiincucina.it/gli-arancini-siciliani-al-ragu/",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "deep_frying"
+      ],
+      "formats": [
+        "fried-snack",
+        "rice-dish"
       ],
       "review_status": "proposed"
     },
@@ -293,6 +349,24 @@
         "rich"
       ],
       "source_url": "https://www.bbcgoodfood.com/recipes/8469/banana-bread"
+    },
+    {
+      "id": "banh-mi",
+      "name": "Bánh mì",
+      "aliases": [
+        "Bánh mì đặc biệt",
+        "Banh mi sandwich"
+      ],
+      "source_ids": [
+        "17209"
+      ],
+      "representative_source_id": "17209",
+      "source_url": "https://www.vietworldkitchen.com/blog/2009/06/banh-mi-sandwich-recipe.html",
+      "source_rights": "unconfirmed",
+      "formats": [
+        "sandwich"
+      ],
+      "review_status": "proposed"
     },
     {
       "id": "banoffee-pie",
@@ -654,14 +728,13 @@
     },
     {
       "id": "blackcurrant-queen-of-puddings",
-      "name": "Blackcurrant queen of puddings",
-      "aliases": [
-        "Queen of puddings"
-      ],
+      "name": "Queen of puddings",
+      "aliases": [],
       "source_ids": [
-        "10961"
+        "17206"
       ],
-      "representative_source_id": "10961",
+      "representative_source_id": "17206",
+      "source_url": "https://www.bbcgoodfood.com/recipes/queen-of-puddings",
       "source_rights": "unconfirmed",
       "formats": [
         "layered-dessert"
@@ -1073,6 +1146,27 @@
       "review_status": "proposed"
     },
     {
+      "id": "chicago-deep-dish-pizza",
+      "name": "Chicago deep-dish pizza",
+      "aliases": [
+        "Chicago-style deep-dish pizza",
+        "Deep-dish pizza"
+      ],
+      "source_ids": [
+        "17210"
+      ],
+      "representative_source_id": "17210",
+      "source_url": "https://www.kingarthurbaking.com/recipes/chicago-style-deep-dish-pizza-recipe",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "baking"
+      ],
+      "formats": [
+        "pizza"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "chicken-adobo",
       "name": "Chicken adobo",
       "aliases": [
@@ -1104,20 +1198,6 @@
       "source_rights": "unconfirmed",
       "formats": [
         "taco"
-      ],
-      "review_status": "proposed"
-    },
-    {
-      "id": "chicken-and-leek-pie",
-      "name": "Chicken and leek pie",
-      "aliases": [],
-      "source_ids": [
-        "672"
-      ],
-      "representative_source_id": "672",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "savoury-pie"
       ],
       "review_status": "proposed"
     },
@@ -1279,6 +1359,26 @@
       "source_rights": "unconfirmed",
       "formats": [
         "curry"
+      ],
+      "review_status": "proposed"
+    },
+    {
+      "id": "chicken-kyiv",
+      "name": "Chicken Kyiv",
+      "aliases": [
+        "Chicken Kiev"
+      ],
+      "source_ids": [
+        "17138"
+      ],
+      "representative_source_id": "17138",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "shallow_frying",
+        "baking"
+      ],
+      "formats": [
+        "fried-meat"
       ],
       "review_status": "proposed"
     },
@@ -2245,6 +2345,23 @@
       "review_status": "proposed"
     },
     {
+      "id": "cullen-skink",
+      "name": "Cullen skink",
+      "aliases": [],
+      "source_ids": [
+        "6118"
+      ],
+      "representative_source_id": "6118",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "simmering"
+      ],
+      "formats": [
+        "soup"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "dauphinoise-potatoes",
       "name": "Dauphinoise potatoes",
       "aliases": [
@@ -2588,6 +2705,30 @@
       "review_status": "proposed"
     },
     {
+      "id": "galbi",
+      "name": "Galbi",
+      "aliases": [
+        "Kalbi",
+        "LA galbi",
+        "Korean BBQ short ribs"
+      ],
+      "source_ids": [
+        "17208"
+      ],
+      "representative_source_id": "17208",
+      "source_url": "https://www.maangchi.com/recipe/LA-galbi",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "grilling",
+        "marinating"
+      ],
+      "formats": [
+        "grilled-meat",
+        "barbecue"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "galette-des-rois",
       "name": "Galette des rois",
       "aliases": [
@@ -2888,14 +3029,15 @@
     },
     {
       "id": "honey-and-vanilla-madeleines",
-      "name": "Honey and vanilla madeleines",
+      "name": "Lemon madeleines",
       "aliases": [
         "Madeleines"
       ],
       "source_ids": [
-        "14880"
+        "17207"
       ],
-      "representative_source_id": "14880",
+      "representative_source_id": "17207",
+      "source_url": "https://www.lecreuset.ca/en_CA/lemon-madeleines/LCRCA-0151.html",
       "source_rights": "unconfirmed",
       "formats": [
         "cake"
@@ -3144,6 +3286,28 @@
       "review_status": "proposed"
     },
     {
+      "id": "khao-soi",
+      "name": "Khao soi",
+      "aliases": [
+        "Khao soi gai",
+        "Chiang Mai curry noodles"
+      ],
+      "source_ids": [
+        "9835"
+      ],
+      "representative_source_id": "9835",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "simmering",
+        "deep_frying"
+      ],
+      "formats": [
+        "noodle-dish",
+        "soup"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "kimchi",
       "name": "Kimchi",
       "aliases": [
@@ -3206,16 +3370,21 @@
       "review_status": "proposed"
     },
     {
-      "id": "lamb-pilaf",
-      "name": "Lamb pilaf",
-      "aliases": [],
-      "source_ids": [
-        "9849"
+      "id": "lamb-kleftiko",
+      "name": "Lamb kleftiko",
+      "aliases": [
+        "Kleftiko"
       ],
-      "representative_source_id": "9849",
+      "source_ids": [
+        "8394"
+      ],
+      "representative_source_id": "8394",
       "source_rights": "unconfirmed",
+      "techniques": [
+        "roasting"
+      ],
       "formats": [
-        "rice-dish"
+        "roasted-meat"
       ],
       "review_status": "proposed"
     },
@@ -3463,6 +3632,23 @@
       "review_status": "proposed"
     },
     {
+      "id": "lomo-saltado",
+      "name": "Lomo saltado",
+      "aliases": [],
+      "source_ids": [
+        "10139"
+      ],
+      "representative_source_id": "10139",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "stir_frying"
+      ],
+      "formats": [
+        "one-pan"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "macaroni-cheese",
       "name": "Macaroni cheese",
       "aliases": [
@@ -3588,20 +3774,6 @@
       "source_rights": "unconfirmed",
       "formats": [
         "vegetable-side"
-      ],
-      "review_status": "proposed"
-    },
-    {
-      "id": "mediterranean-fish-soup",
-      "name": "Mediterranean fish soup",
-      "aliases": [],
-      "source_ids": [
-        "17096"
-      ],
-      "representative_source_id": "17096",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "soup"
       ],
       "review_status": "proposed"
     },
@@ -3889,22 +4061,6 @@
       "review_status": "proposed"
     },
     {
-      "id": "oaty-apple-crumble",
-      "name": "Oaty apple crumble",
-      "aliases": [
-        "Apple crumble"
-      ],
-      "source_ids": [
-        "14019"
-      ],
-      "representative_source_id": "14019",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "baked-dessert"
-      ],
-      "review_status": "proposed"
-    },
-    {
       "id": "okonomiyaki",
       "name": "Okonomiyaki",
       "aliases": [
@@ -3937,6 +4093,44 @@
         "hot"
       ],
       "review_status": "preview"
+    },
+    {
+      "id": "onion-bhajis",
+      "name": "Onion bhajis",
+      "aliases": [
+        "Onion bhaji",
+        "Onion pakora",
+        "Onion pakoras",
+        "Pakoras"
+      ],
+      "source_ids": [
+        "12594"
+      ],
+      "representative_source_id": "12594",
+      "source_rights": "unconfirmed",
+      "formats": [
+        "fritter"
+      ],
+      "review_status": "proposed"
+    },
+    {
+      "id": "osso-buco",
+      "name": "Osso buco",
+      "aliases": [
+        "Ossobuco"
+      ],
+      "source_ids": [
+        "16950"
+      ],
+      "representative_source_id": "16950",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "braising"
+      ],
+      "formats": [
+        "stew"
+      ],
+      "review_status": "proposed"
     },
     {
       "id": "pad-thai",
@@ -3973,22 +4167,6 @@
         "hot"
       ],
       "review_status": "preview"
-    },
-    {
-      "id": "paella-arancini",
-      "name": "Paella arancini",
-      "aliases": [
-        "Arancini"
-      ],
-      "source_ids": [
-        "11356"
-      ],
-      "representative_source_id": "11356",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "fried-snack"
-      ],
-      "review_status": "proposed"
     },
     {
       "id": "panettone",
@@ -4342,6 +4520,23 @@
       "review_status": "proposed"
     },
     {
+      "id": "porchetta",
+      "name": "Porchetta",
+      "aliases": [],
+      "source_ids": [
+        "10410"
+      ],
+      "representative_source_id": "10410",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "roasting"
+      ],
+      "formats": [
+        "roasted-meat"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "pork-and-prawn-wontons",
       "name": "Pork and prawn wontons",
       "aliases": [
@@ -4434,22 +4629,6 @@
       "source_rights": "unconfirmed",
       "formats": [
         "soup"
-      ],
-      "review_status": "proposed"
-    },
-    {
-      "id": "prawn-and-mango-pakoras",
-      "name": "Prawn and mango pakoras",
-      "aliases": [
-        "Pakoras"
-      ],
-      "source_ids": [
-        "16354"
-      ],
-      "representative_source_id": "16354",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "fritter"
       ],
       "review_status": "proposed"
     },
@@ -4792,6 +4971,24 @@
       "review_status": "proposed"
     },
     {
+      "id": "salmon-and-cucumber-maki",
+      "name": "Salmon and cucumber maki",
+      "aliases": [
+        "Salmon and cucumber sushi rolls",
+        "Maki",
+        "Sushi"
+      ],
+      "source_ids": [
+        "13618"
+      ],
+      "representative_source_id": "13618",
+      "source_rights": "unconfirmed",
+      "formats": [
+        "rice-dish"
+      ],
+      "review_status": "proposed"
+    },
+    {
       "id": "salmon-en-croute",
       "name": "Salmon en croûte",
       "aliases": [
@@ -4841,16 +5038,22 @@
       "review_status": "proposed"
     },
     {
-      "id": "samosa-pie",
-      "name": "Samosa pie",
-      "aliases": [],
-      "source_ids": [
-        "9769"
+      "id": "samosas",
+      "name": "Samosas",
+      "aliases": [
+        "Samosa",
+        "Potato and pea samosas"
       ],
-      "representative_source_id": "9769",
+      "source_ids": [
+        "15222"
+      ],
+      "representative_source_id": "15222",
       "source_rights": "unconfirmed",
+      "techniques": [
+        "baking"
+      ],
       "formats": [
-        "savoury-pie"
+        "filled-pastry"
       ],
       "review_status": "proposed"
     },
@@ -5079,22 +5282,6 @@
       "source_rights": "unconfirmed",
       "formats": [
         "biscuit"
-      ],
-      "review_status": "proposed"
-    },
-    {
-      "id": "simple-sushi",
-      "name": "Simple sushi",
-      "aliases": [
-        "Sushi"
-      ],
-      "source_ids": [
-        "8729"
-      ],
-      "representative_source_id": "8729",
-      "source_rights": "unconfirmed",
-      "formats": [
-        "rice-dish"
       ],
       "review_status": "proposed"
     },
@@ -5887,6 +6074,27 @@
         "chilled"
       ],
       "review_status": "preview"
+    },
+    {
+      "id": "uzbek-plov",
+      "name": "Uzbek plov",
+      "aliases": [
+        "Plov",
+        "Uzbek pilaf"
+      ],
+      "source_ids": [
+        "5740"
+      ],
+      "representative_source_id": "5740",
+      "source_rights": "unconfirmed",
+      "techniques": [
+        "simmering"
+      ],
+      "formats": [
+        "rice-dish",
+        "one-pot"
+      ],
+      "review_status": "proposed"
     },
     {
       "id": "vanilla-ice-cream",
