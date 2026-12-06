@@ -69,6 +69,6 @@ Pull requests run data and game tests and exercise all three browser engines aga
 
 ## Interface
 
-The signature treemap uses a consistent culinary palette and a fixed layout within each puzzle. Newsreader sets headlines, DM Sans sets gameplay text, and both are self-hosted under their included licenses. Theme tokens and responsive styles live in `src/styles.css`. Reusable templates live in `src/views.js`, and the ingredient palette and tile renderer live in `src/fingerprint.js`. The DOM-independent game, search, treemap and similarity functions live in `src/core/`.
+The signature treemap uses a consistent culinary palette and a fixed layout within each puzzle. Fraunces sets headlines, DM Sans sets gameplay text, and both are self-hosted under their included licenses. Theme tokens and responsive styles live in `src/styles.css`. Reusable templates live in `src/views.js`, and the ingredient palette and tile renderer live in `src/fingerprint.js`. The DOM-independent game, search, treemap and similarity functions live in `src/core/`.
 
 The [Shakshuka reveal illustration](public/images/shakshuka.webp) was made with the built-in ImageGen tool. The prompt called for an overhead skillet with four poached eggs in cherry tomato sauce, coriander, and mid-century cut-paper cookbook printmaking in tomato red, mustard, botanical green, aubergine and oat.

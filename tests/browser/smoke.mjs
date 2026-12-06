@@ -36,7 +36,7 @@ async function gamePage(options) {
   page.on('pageerror', error => errors.push(error.message));
   await page.clock.setFixedTime(new Date(entry.date + 'T12:00:00Z'));
   await page.goto(url);
-  await page.getByRole('heading', {name: 'What’s cooking?'}).waitFor();
+  await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   return page;
 }
 
@@ -65,8 +65,24 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   const search = page.getByRole('combobox', {name: 'Search for a dish'});
   assert.equal(await page.getByText(puzzle.dish.name, {exact: true}).count(), 0);
   assert.equal(await page.locator('img[src*="/images/"]').count(), 0);
-  await page.evaluate(() => document.fonts.ready.then(() => undefined));
-  assert.equal(await page.evaluate(() => document.fonts.check('700 40px Newsreader')), true);
+  const heading = page.getByRole('heading', {level: 1});
+  const headingFont = await heading.evaluate(async element => {
+    await document.fonts.ready;
+    return {
+      family: getComputedStyle(element).fontFamily.split(',')[0],
+      loaded: [...document.fonts].some(font => font.family === 'Fraunces' && font.status === 'loaded'),
+    };
+  });
+  assert.deepEqual(headingFont, {family: 'Fraunces', loaded: true});
+
+  const [fingerprint, clues, guessPanel] = await Promise.all(
+    ['Ingredient fingerprint', 'Clues', 'Take a guess'].map(name => page.getByRole('region', {name, exact: true}).boundingBox()),
+  );
+  assert.ok(fingerprint.y + fingerprint.height <= clues.y);
+  assert.ok(clues.y + clues.height <= guessPanel.y);
+  assert.equal(fingerprint.x, clues.x);
+  assert.equal(clues.x, guessPanel.x);
+  assert.equal(fingerprint.x * 2 + fingerprint.width, await page.evaluate(() => document.documentElement.clientWidth));
 
   if (process.env.LADLE_SCREENSHOTS) {
     await mkdir(process.env.LADLE_SCREENSHOTS, {recursive: true});
@@ -138,7 +154,7 @@ test('narrow touch layout, reduced motion and unavailable storage', async () => 
   });
   await page.clock.setFixedTime(new Date(entry.date + 'T12:00:00Z'));
   await page.goto(url);
-  await page.getByRole('heading', {name: 'What’s cooking?'}).waitFor();
+  await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   const fits = () => document.documentElement.scrollWidth <= window.innerWidth;
   assert.equal(await page.evaluate(fits), true);
   if (process.env.LADLE_SCREENSHOTS) {
@@ -146,7 +162,7 @@ test('narrow touch layout, reduced motion and unavailable storage', async () => 
   }
   await page.getByRole('button', {name: 'Menu', exact: true}).click();
   await page.getByRole('dialog').getByRole('link', {name: 'Today’s Ladle'}).click();
-  await page.getByRole('heading', {name: 'What’s cooking?'}).waitFor();
+  await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   await page.addStyleTag({content: ':root { font-size: 125%; }'});
   assert.equal(await page.evaluate(fits), true);
   await guess(page, wrongDishes[0], 'touch');
@@ -162,7 +178,7 @@ test('a failed data request is recoverable under a Pages subpath', async () => {
   await page.goto(url);
   await page.getByRole('heading', {name: 'Couldn’t load Ladle'}).waitFor();
   await page.getByRole('button', {name: 'Try again'}).click();
-  await page.getByRole('heading', {name: 'What’s cooking?'}).waitFor();
+  await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   await page.close();
 });
 

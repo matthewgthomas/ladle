@@ -126,7 +126,7 @@ function renderHelp() {
     `<div class="prose"><ol>
       <li><strong>Read the fingerprint.</strong> Each block is an ingredient or group. Its size tells you its share by weight. Select a block to inspect its family.</li>
       <li><strong>Pick a dish.</strong> Start typing and choose a suggestion. Every guess shows how similar it is in ingredients, technique, format and flavour.</li>
-      <li><strong>Use your clues.</strong> Ingredients unlock after the first and third misses. Pick a free clue after the second and fourth. The fifth miss unlocks a final clue.</li>
+      <li><strong>Use your clues.</strong> Ingredients unlock after the first and third misses. Pick a free clue after the second and fourth. The fifth miss reveals a final clue.</li>
     </ol>
     <p>A Spoonful adds a clue without using a guess. You can take two, at 90 points each.</p>
     <p>Solving earns up to 1,000 points. Each miss costs 140 points. New daily puzzles arrive at midnight UTC.</p>

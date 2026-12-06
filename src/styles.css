@@ -1,5 +1,4 @@
-@font-face{font-family:Newsreader;src:url("../fonts/newsreader-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
-@font-face{font-family:Newsreader;src:url("../fonts/newsreader-medium.woff2") format("woff2");font-style:normal;font-weight:500;font-display:swap}
+@font-face{font-family:Fraunces;src:url("../fonts/fraunces-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
 @font-face{font-family:"DM Sans";src:url("../fonts/dm-sans-regular.woff2") format("woff2");font-style:normal;font-weight:400;font-display:swap}
 @font-face{font-family:"DM Sans";src:url("../fonts/dm-sans-bold.woff2") format("woff2");font-style:normal;font-weight:700;font-display:swap}
 
@@ -14,7 +13,7 @@
   --cobalt-dark:#203674;
   --enamel:#e9eef8;
   --dill:#34533d;
-  --serif:Newsreader, Georgia, serif;
+  --serif:Fraunces, Georgia, serif;
   --sans:"DM Sans", system-ui, sans-serif;
   background:var(--paper);
   color:var(--ink);
@@ -45,7 +44,7 @@ button:disabled {cursor:default}
 .header-inner {min-height:66px;display:flex;align-items:center;justify-content:space-between;gap:1rem}
 .brand {display:inline-flex;align-items:center;gap:.55rem;text-decoration:none;flex:none}
 .brand img {width:34px;height:34px}
-.wordmark {font:700 2.45rem/.88 var(--serif);letter-spacing:-.055em;padding-top:.13em}
+.wordmark {font:700 2.45rem/.95 var(--serif);letter-spacing:-.03em;padding-top:.13em}
 .nav,.nav-main,.nav-tools {display:flex;align-items:center}
 .nav {gap:1.35rem}
 .nav-main {gap:1.4rem;align-self:stretch}
@@ -57,13 +56,14 @@ button:disabled {cursor:default}
 .icon-button:hover {background:var(--enamel)}
 .menu-toggle {display:none}
 
-.intro {display:flex;justify-content:space-between;align-items:end;gap:1rem;padding-block:2.65rem 1.3rem;border-bottom:1px solid var(--line);margin-bottom:1.45rem}
-.intro h1,.secondary-head h1 {font:700 clamp(3.15rem,5.5vw,4.6rem)/.94 var(--serif);letter-spacing:-.05em}
+.game-layout {max-width:40rem;margin-inline:auto}
+.intro {display:flex;flex-direction:column;align-items:start;gap:.62rem;padding-block:1.8rem .8rem;border-bottom:1px solid var(--line);margin-bottom:.76rem}
+.intro h1,.secondary-head h1 {font:700 clamp(3.15rem,5.5vw,4.6rem)/1 var(--serif);letter-spacing:-.025em}
+.intro h1 {font-size:clamp(2.125rem,9.25vw,3.15rem);text-wrap:balance}
 .intro p {margin-top:.4rem;color:var(--muted);font-size:1rem;line-height:1.45}
-.issue {display:flex;flex-direction:column;align-items:end;gap:.24rem;text-align:right}
-.issue-number {font-weight:700;font-size:.88rem;color:var(--cobalt);font-variant-numeric:tabular-nums}
-.issue-date {font-size:.83rem;color:var(--muted)}
-.game-grid {display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:1.75rem clamp(1.5rem,4vw,3.4rem);align-items:start}
+.issue {display:flex;align-items:baseline;flex-wrap:wrap;gap:.16rem .65rem;font-size:.8rem}
+.issue-number {font-weight:700;color:var(--cobalt);font-variant-numeric:tabular-nums}
+.issue-date {color:var(--muted)}
 .section-head {display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-bottom:.55rem}
 .section-head h2,.clue-board h2,.guess-head h2 {font:700 1.22rem/1.2 var(--sans);letter-spacing:-.025em}
 .section-note {font-size:.81rem;color:var(--muted);line-height:1.35}
@@ -71,9 +71,10 @@ button:disabled {cursor:default}
 .text-button:hover:not(:disabled),.fingerprint .text-button {text-decoration:underline}
 .text-button:disabled {color:var(--muted)}
 
+.fingerprint,.reveal {margin-bottom:1.08rem}
 .fingerprint figure {background:var(--bright);border:1px solid var(--line);border-radius:14px;padding:clamp(.4rem,1vw,.7rem)}
 .fingerprint .section-head .text-button {flex:none}
-.treemap {--tile-gap:3px;height:clamp(235px,30vw,378px);position:relative;border-radius:7px;overflow:hidden;isolation:isolate}
+.treemap {--tile-gap:3px;height:clamp(205px,57vw,340px);position:relative;border-radius:7px;overflow:hidden;isolation:isolate}
 .tile {--tile:#acb078;--tile-ink:#25241d;position:absolute;display:flex;justify-content:flex-start;align-items:flex-end;text-align:left;color:var(--tile-ink);background:var(--tile);padding:0;border:0;overflow:hidden;isolation:isolate;container-type:inline-size}
 .tile-motif {position:absolute;width:min(68%,240px);height:min(56%,200px);right:6%;top:3%;opacity:.39;pointer-events:none;z-index:-1;transform:rotate(8deg)}
 .tile-inner {display:grid;gap:.2rem;min-width:0;padding:clamp(.26rem,5.5cqi,.95rem);width:100%}
@@ -94,7 +95,6 @@ button:disabled {cursor:default}
 .fingerprint-caption {display:flex;justify-content:space-between;align-items:baseline;gap:.25rem .8rem;flex-wrap:wrap;padding:.63rem .2rem .04rem;font-size:.81rem;line-height:1.35;color:var(--muted)}
 .tile-inspector {color:var(--ink)}
 
-.play-column {min-width:0;padding-top:.42rem}
 .clue-board h2 {margin-bottom:.7rem}
 .characteristics {display:flex;flex-wrap:wrap;gap:.32rem 0;margin:0;padding:0;list-style:none}
 .characteristics li {padding-inline:.6rem;font-size:.875rem;font-weight:700;line-height:1.15}
@@ -153,10 +153,9 @@ button:disabled {cursor:default}
 .dimensions dd {margin:0;font-weight:700}
 .comparison-explanation {margin-inline:.15rem;color:var(--muted);font-size:.83rem;line-height:1.45}
 
-.reveal {grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:1.5rem;padding:clamp(1rem,3vw,1.9rem);background:var(--bright);border:1px solid var(--line);border-radius:14px}
-.reveal.with-image {grid-template-columns:minmax(0,1fr) minmax(0,.78fr)}
-.reveal img {width:100%;max-height:420px;aspect-ratio:1.04;object-fit:cover;border-radius:7px}
-.reveal h2 {font:700 clamp(2.6rem,6vw,4.4rem)/.9 var(--serif);letter-spacing:-.055em;margin:.46rem 0 .7rem}
+.reveal {display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:clamp(1rem,3vw,1.9rem);background:var(--bright);border:1px solid var(--line);border-radius:14px}
+.reveal img {width:100%;max-height:320px;aspect-ratio:1.04;object-fit:cover;border-radius:7px}
+.reveal h2 {font:700 clamp(2.6rem,6vw,4.4rem)/1 var(--serif);letter-spacing:-.025em;margin:.46rem 0 .7rem}
 .reveal-caption {display:flex;align-items:center;gap:.36rem;color:var(--cobalt);font-weight:700;font-size:.83rem}
 .reveal p:not(.reveal-caption),.reveal li {max-width:64ch;font-size:.92rem;line-height:1.55}
 .reveal p + p {margin-top:.55rem}
@@ -230,19 +229,11 @@ dialog p {color:var(--muted);line-height:1.5;font-size:.93rem}
   .nav-main {display:none}
   .nav-tools {border:0;padding:0}
   .menu-toggle {display:inline-grid}
-  .intro {align-items:start;padding-block:1.48rem .8rem;gap:.62rem;flex-direction:column;margin-bottom:.56rem}
-  .intro h1 {font-size:clamp(2.65rem,11vw,4.2rem)}
-  .issue {flex-direction:row;align-items:baseline;flex-wrap:wrap;gap:.16rem .65rem;text-align:left}
-  .issue-number,.issue-date {font-size:.8rem}
-  .game-grid {grid-template-columns:minmax(0,1fr);row-gap:1.08rem}
-  .treemap {height:clamp(205px,57vw,368px)}
+  .intro {padding-top:1.48rem;margin-bottom:.56rem}
   .section-head {margin-bottom:.35rem}
-  .play-column {padding-top:0}
   .clue-board h2 {margin-bottom:.42rem}
   .guess-panel,.history {padding-top:.82rem;margin-top:.95rem}
   .spoonful {margin-top:.8rem;padding-top:.48rem}
-  .reveal.with-image {grid-template-columns:minmax(0,1fr)}
-  .reveal img {max-height:320px}
   .secondary-head {padding-top:2rem}
   .site-footer {margin-top:1.6rem}
   .footer-inner {min-height:58px;flex-wrap:wrap}

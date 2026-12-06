@@ -41,8 +41,8 @@ function renderClues(puzzle, game) {
     <h3>Choose a free clue</h3><div class="choice-buttons">${game.categories.map(category =>
       `<button type="button" data-clue="${e(category.id)}" ${category.available ? '' : 'disabled'}>${e(category.label)}</button>`).join('')}</div>
   </div>` : '';
-  const upcoming = game.complete ? '' : game.guesses.length === 0 ? 'Your first guess unlocks an ingredient.'
-    : game.guesses.length === 1 ? 'A clue of your choice unlocks next.' : '';
+  const upcoming = game.complete ? '' : game.guesses.length === 0 ? 'Your first guess will reveal an ingredient.'
+    : game.guesses.length === 1 ? 'You can choose the type of clue to receive next.' : '';
   return `<section class="clue-board" aria-labelledby="clue-title">
     <h2 id="clue-title">Clues</h2>
     <ul class="characteristics" aria-label="Starting clues">${starter}</ul>
@@ -100,7 +100,7 @@ function renderReveal(puzzle, state, game, fresh, related) {
   const description = dish.description ?? puzzle.description;
   const pieces = revealNotes(puzzle);
   const success = game.status === 'solved';
-  return `<section id="dish-reveal" class="reveal${illustration ? ' with-image' : ''}${fresh ? ' fresh' : ''}" aria-labelledby="reveal-title" tabindex="-1">
+  return `<section id="dish-reveal" class="reveal${fresh ? ' fresh' : ''}" aria-labelledby="reveal-title" tabindex="-1">
     <div>
       <p class="reveal-caption">${icon(success ? 'spark' : 'spoon')} ${success ? 'Dish discovered!' : 'Here’s what was cooking'}</p>
       <h2 id="reveal-title">${e(dish.name)}</h2>
@@ -120,17 +120,16 @@ function renderReveal(puzzle, state, game, fresh, related) {
 
 export function renderGame({puzzle, state, game, entry, selectedBlock, expandedIds, limitedStorage, newerDay, fresh, related}) {
   const practice = state.mode === 'practice';
-  const title = practice ? 'Practice puzzle' : 'What’s cooking?';
   const block = game.blocks.find(item => item.id === selectedBlock);
-  return `<section class="intro">
-    <div><h1>${title}</h1><p>Guess the dish from its ingredients.</p></div>
-    ${practice ? '' : `<div class="issue">
-      <span class="issue-number">Puzzle ${issueLabel(entry.number)}</span>
-      <time class="issue-date" datetime="${e(entry.date)}">${e(dateLabel(entry.date))}</time>
-    </div>`}
-  </section>
-  ${newerDay ? '<div class="notice"><span>A new daily puzzle is available. You can finish this one first.</span><button type="button" class="text-button" data-action="new-day">Open today’s puzzle</button></div>' : ''}
-  <div class="game-grid">
+  return `<div class="game-layout">
+    <section class="intro">
+      <h1>Guess the dish from its ingredients</h1>
+      ${practice ? '' : `<div class="issue">
+        <span class="issue-number">Puzzle ${issueLabel(entry.number)}</span>
+        <time class="issue-date" datetime="${e(entry.date)}">${e(dateLabel(entry.date))}</time>
+      </div>`}
+    </section>
+    ${newerDay ? '<div class="notice"><span>A new daily puzzle is available. You can finish this one first.</span><button type="button" class="text-button" data-action="new-day">Open today’s puzzle</button></div>' : ''}
     ${game.complete ? renderReveal(puzzle, state, game, fresh, related) : ''}
     <section class="fingerprint" aria-labelledby="fingerprint-title">
       <div class="section-head"><h2 id="fingerprint-title">Ingredient fingerprint</h2>
@@ -143,13 +142,11 @@ export function renderGame({puzzle, state, game, entry, selectedBlock, expandedI
         </figcaption>
       </figure>
     </section>
-    <div class="play-column">
-      ${renderClues(puzzle, game)}
-      ${game.complete ? '' : renderGuesser(game)}
-      ${renderHistory(game, expandedIds)}
-    </div>
-  </div>
-  ${limitedStorage ? '<p class="notice storage-notice">Progress can only be saved while this page is open.</p>' : ''}`;
+    ${renderClues(puzzle, game)}
+    ${game.complete ? '' : renderGuesser(game)}
+    ${renderHistory(game, expandedIds)}
+    ${limitedStorage ? '<p class="notice storage-notice">Progress can only be saved while this page is open.</p>' : ''}
+  </div>`;
 }
 
 export function secondaryPage(title, description, body) {

@@ -138,7 +138,7 @@ export function submitGuess(puzzle, state, dish, comparison) {
 }
 
 export function chooseClue(puzzle, state, category) {
-  if (!state.pendingChoices) return failure(state, 'A free clue unlocks after a few guesses.');
+  if (!state.pendingChoices) return failure(state, 'You’ll get a free clue after a few guesses.');
   const [clue] = availableClues(puzzle, state, category);
   if (!clue) return failure(state, 'Choose a category that still has a clue.');
   return success(state, {
