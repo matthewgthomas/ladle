@@ -18,6 +18,12 @@ The preview includes 365 guessable dishes, 30 daily puzzle drafts scheduled from
 
 ## Import and review recipes
 
+Run `npm run edit:dishes` and open [the local dish editor](http://127.0.0.1:4174/). It uses the library in `recipes/` and runs separately from the game on loopback. Use `npm run edit:dishes -- --source /path/to/recipes` for a different library directory.
+
+Search the roster to edit dish details, or search the library by recipe title or source ID to preview ingredients and add a dish. You can remove dishes, add or replace source recipes, and choose which recipe represents each dish. Dishes linked to puzzles keep their IDs. When you replace a recipe used by a puzzle, the old recipe stays attached as a variant.
+
+**Save changes** validates and writes `data/editorial/dishes.json`. Rerun ingestion and export to refresh the game preview. The Pages build excludes the editor and the local library.
+
 1. Put the supplied CSVs and optional recipe text in `recipes/`, or pass another directory with `python3 scripts/ingest.py --source /path/to/recipes`. The [dish roster](data/editorial/dishes.json) maps canonical dish IDs to source recipe IDs. Set a representative recipe and add additional source IDs for variants.
 2. Inspect `data/work/quality.json` for ambiguous quantities, low-confidence measurements, unmapped ingredients, duplicates and missing metadata. The [ingestion reference](docs/recipe-ingestion.md) explains the working files and conversion policy.
 3. Correct shared aliases, unit conversions and ingredient taxonomy in [the ontology](data/ontology.json). Put recipe-specific corrections in [ingredient overrides](data/overrides/ingredients.json). Enrich dish names, aliases, techniques, formats, flavours, associations and attribution in the dish roster. Re-run ingestion after an edit.

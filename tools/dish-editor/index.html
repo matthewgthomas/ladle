@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dish editor | Ladle</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/editor.css">
+  <script type="module" src="/editor.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <img src="/favicon.svg" width="40" height="40" alt="Ladle">
+        <h1>Dish editor</h1>
+      </div>
+      <div class="save-bar">
+        <p id="save-status" role="status">Loading the roster…</p>
+        <button id="discard" type="button" class="quiet" hidden>Discard changes</button>
+        <button id="save" type="button" class="primary" disabled>Save changes</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="workspace" class="workspace" hidden>
+    <aside class="roster" aria-labelledby="roster-title">
+      <div class="roster-top">
+        <div class="section-head">
+          <h2 id="roster-title">Dish roster</h2>
+          <button id="new-dish" type="button" class="small">Add dish</button>
+        </div>
+        <label class="visually-hidden" for="dish-search">Find a dish</label>
+        <input id="dish-search" type="search" placeholder="Find a dish…" autocomplete="off">
+        <p id="dish-count" class="secondary"></p>
+      </div>
+      <ul id="dish-list" class="dish-list"></ul>
+    </aside>
+
+    <article class="record" aria-labelledby="dish-title">
+      <header class="record-head">
+        <div>
+          <h2 id="dish-title" tabindex="-1"></h2>
+          <p id="dish-summary"></p>
+        </div>
+        <button id="remove-dish" type="button" class="remove-dish">Remove dish</button>
+      </header>
+      <p id="dish-links" class="dish-links" hidden></p>
+
+      <section class="record-section" aria-labelledby="recipes-title">
+        <div class="section-head">
+          <div>
+            <h3 id="recipes-title" tabindex="-1">Source recipes</h3>
+            <p class="secondary">Ladle uses the representative recipe for guess comparisons.</p>
+          </div>
+          <button id="add-recipe" type="button">Add recipe</button>
+        </div>
+        <ul id="attached-recipes" class="attached-recipes"></ul>
+      </section>
+
+      <div id="fields">
+        <section class="record-section" aria-labelledby="details-title">
+          <h3 id="details-title">Dish details</h3>
+          <div class="field-grid">
+            <label>Dish name <input data-field="name" type="text" autocomplete="off"></label>
+            <label>Dish ID <input data-field="id" type="text" autocomplete="off" spellcheck="false"></label>
+            <label>Aliases <textarea data-field="aliases" rows="3"></textarea><span>One name per line.</span></label>
+            <label>Formats <textarea data-field="formats" rows="3"></textarea><span>One tag per line.</span></label>
+            <label>Techniques <textarea data-field="techniques" rows="3"></textarea></label>
+            <label>Flavours <textarea data-field="flavours" rows="3"></textarea></label>
+            <label>Culinary associations <textarea data-field="culinary_associations" rows="3"></textarea></label>
+            <label>Serving temperatures <textarea data-field="serving_temperature" rows="3"></textarea></label>
+          </div>
+        </section>
+
+        <section class="record-section" aria-labelledby="settings-title">
+          <h3 id="settings-title">Editorial settings</h3>
+          <div class="field-grid">
+            <label>Review status <input data-field="review_status" type="text"></label>
+            <label>Source rights <input data-field="source_rights" type="text"></label>
+            <label class="wide">Attribution URL <input data-field="source_url" type="url" spellcheck="false">
+              <span>Leave blank to use the representative recipe’s source during ingestion.</span>
+            </label>
+            <label>Guess eligibility
+              <select data-field="guess_eligible">
+                <option value="">Default (enabled)</option>
+                <option value="true">Enabled</option>
+                <option value="false">Disabled</option>
+              </select>
+            </label>
+            <label>Puzzle eligibility check
+              <select data-field="puzzle_eligible">
+                <option value="">Default (disabled)</option>
+                <option value="true">Enabled</option>
+                <option value="false">Disabled</option>
+              </select>
+            </label>
+          </div>
+        </section>
+      </div>
+    </article>
+  </main>
+
+  <dialog id="picker" aria-labelledby="picker-title" aria-describedby="picker-note">
+    <div class="picker-head">
+      <div class="section-head">
+        <h2 id="picker-title">Recipe library</h2>
+        <button id="close-picker" type="button" class="quiet">Close</button>
+      </div>
+      <p id="picker-note" class="secondary"></p>
+      <label class="visually-hidden" for="recipe-search">Search recipes by title or ID</label>
+      <input id="recipe-search" type="search" placeholder="Search recipes by title or ID…" autocomplete="off">
+    </div>
+    <div class="picker-layout">
+      <div class="picker-list">
+        <p id="recipe-count" class="secondary" role="status"></p>
+        <ul id="recipe-results"></ul>
+        <button id="more-recipes" type="button" hidden>Show more</button>
+      </div>
+      <section id="recipe-preview" class="recipe-preview" aria-label="Recipe preview"></section>
+    </div>
+    <div class="picker-foot">
+      <p id="recipe-availability" class="secondary" role="status"></p>
+      <button id="use-recipe" type="button" class="primary" disabled></button>
+    </div>
+  </dialog>
+</body>
+</html>
