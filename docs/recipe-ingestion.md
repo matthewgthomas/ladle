@@ -1,8 +1,8 @@
 # Recipe ingestion
 
-The supplied library contains 11,563 recipes, 109,224 ingredient lines and 37,532 method steps. Each recipe has ingredient rows, method rows and a companion text file. The source titles contain 64 groups that coincide after name normalisation. Matching titles help an editor find variants. An editor assigns sources to dishes in the selection file.
+The current library contains 11,569 recipes, 109,302 ingredient lines and 37,548 method steps. Each recipe has ingredient rows, method rows and a companion text file. The source titles contain 64 groups that coincide after name normalisation. Matching titles help an editor find variants. An editor assigns sources to dishes in the selection file.
 
-The prototype selection contains 365 proposed dishes and 393 source recipes. The working report tracks uncertainty across the full selection. The current import yields 365 guessable representatives. Each has at least 60% of its quantified candidate mass mapped to known ingredients. Unquantified ingredients are tracked separately.
+The prototype selection contains 362 proposed dishes and 390 source recipes. The working report tracks ingredient mappings, weight estimates and unquantified ingredients across the full selection.
 
 ## Import and review
 
@@ -39,14 +39,22 @@ Ingredient mass is the best available estimate of edible weight before preparati
 
 Optional items and components marked as process-only are outside the displayed mass by default. An unconfirmed mapping with a weight is tracked as unmapped mass. Recipes with unknown measurements retain their parsed bounds, units, preparation and quality flags. The puzzle compiler can present a specifically labelled view when the reference has a dominant liquid component. Culinary comparison has its own documented liquid weighting in `data/similarity.json`.
 
+## Author Ladle ingredient profiles
+
+The [ingredient profiles](../data/editorial/ingredient-profiles.json) supply the proportions for puzzles and guess comparisons. Each entry uses the existing `recipe-<source ID>` key and lists canonical ingredient IDs with estimated edible weights in grams for one batch. Choose amounts that suit the dish, including its defining ingredients and any ingredients used in clues. Retained cooking liquid can contribute to the fingerprint. Discarded cooking liquid and separately served accompaniments stay outside the fingerprint.
+
+A number gives an ingredient’s weight and uses its ontology role. Use an object with `grams` to mark `optional: true` or set a `role` of `main`, `seasoning`, `garnish` or `process`. Use `grams: null` for ingredient presence when there is no defensible weight. Water defaults to the process role, so set its role to `main` when it belongs in the dish.
+
+The exporter requires a profile for each guessable representative and scheduled or practice puzzle reference when using the default projection. Add a profile when introducing a new dish or switching to a different representative. To use profiles with another projection, pass `--profiles /path/to/ingredient-profiles.json`. Source links and rights status come from the existing attribution fields.
+
 ## Preview and review the comparisons
 
 ```sh
 node scripts/export-game.mjs --mode preview
 ```
 
-The exporter reads `data/work/projection.json`. It compiles each puzzle's fingerprint and comparisons, checks clues and schedules, and writes the nearest-neighbour and candidate report alongside the private preview. Review surprising neighbours and weakly mapped guessed dishes against the original working rows.
+The exporter reads `data/work/projection.json` and applies the Ladle profiles. It compiles each puzzle's fingerprint and comparisons, checks clues and schedules, and writes the nearest-neighbour and candidate report alongside the private preview. Review surprising neighbours against the authored profiles and use the working rows to check source mappings.
 
-The projection contains the compact factual ingredient data, analytical tags, dish and recipe IDs and attribution links. `dataset_version` is a hash of that projection. The raw source titles, original ingredient wording, methods and other source text remain in the private working records. `data/schemas/` describes the selection and projection formats. The importer validates identifiers, aliases, links, source references, weights and editorial corrections before writing those outputs.
+The projection contains the compact factual ingredient data, analytical tags, dish and recipe IDs and attribution links. The preview’s `dataset_version` accounts for the projection and the applied profiles. The raw source titles, original ingredient wording, methods and other source text remain in the private working records. `data/schemas/` describes the selection and projection formats. The importer validates identifiers, aliases, links, source references, weights and editorial corrections before writing those outputs.
 
 The supplied source files identify Good Food as the recipe source. Treat the corpus and generated preview as private while rights are unconfirmed. The release exporter requires cleared rights and approved puzzle versions, and a licensed image or original artwork for publication must follow its own terms. Keep `recipes/` and `data/work/` out of version control and deployment.

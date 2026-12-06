@@ -1,0 +1,4566 @@
+{
+  "version": 1,
+  "profiles": {
+    "recipe-12209": {
+      "ice_cream": 95,
+      "coffee": 32
+    },
+    "recipe-1898": {
+      "garlic": 10,
+      "egg_yolk": 18,
+      "lemon_juice": 12,
+      "olive_oil": 135,
+      "salt": 1
+    },
+    "recipe-5188": {
+      "flour": 260,
+      "almond": 120,
+      "egg": 100,
+      "caster_sugar": 150,
+      "baking_powder": 5,
+      "vanilla": 4,
+      "salt": 2
+    },
+    "recipe-11638": {
+      "cauliflower": 520,
+      "potato": 360,
+      "onion": 115,
+      "canned_tomato": 160,
+      "cooking_oil": 25,
+      "ginger": 12,
+      "garlic": 10,
+      "cumin_seed": 4,
+      "turmeric": 3,
+      "ground_coriander": 5,
+      "chilli_powder": 2,
+      "fresh_coriander": 10,
+      "salt": 5
+    },
+    "recipe-11838": {
+      "flour": 220,
+      "milk": 290,
+      "egg": 100,
+      "butter": 35,
+      "caster_sugar": 25,
+      "baking_powder": 9,
+      "salt": 3,
+      "maple_syrup": {
+        "grams": 45,
+        "optional": true
+      }
+    },
+    "recipe-1660": {
+      "oats": 95,
+      "desiccated_coconut": 65,
+      "flour": 140,
+      "brown_sugar": 130,
+      "butter": 115,
+      "golden_syrup": 38,
+      "bicarbonate": 4,
+      "water": {
+        "grams": 18,
+        "role": "main"
+      }
+    },
+    "recipe-9793": {
+      "cooking_apple": 850,
+      "flour": 335,
+      "butter": 195,
+      "caster_sugar": 105,
+      "egg": 50,
+      "water": {
+        "grams": 65,
+        "role": "main"
+      },
+      "lemon_juice": 18,
+      "cinnamon": 4,
+      "salt": 3
+    },
+    "recipe-13647": {
+      "apple": 750,
+      "flour": 230,
+      "water": {
+        "grams": 125,
+        "role": "main"
+      },
+      "butter": 90,
+      "breadcrumbs": 55,
+      "raisins": 65,
+      "caster_sugar": 85,
+      "lemon_juice": 15,
+      "cinnamon": 4,
+      "salt": 2
+    },
+    "recipe-17211": {
+      "risotto_rice": 350,
+      "beef_stock": 750,
+      "minced_beef": 200,
+      "passata": 210,
+      "green_pea": 75,
+      "scamorza": 125,
+      "onion": 110,
+      "carrot": 65,
+      "celery": 45,
+      "tomato_puree": 18,
+      "red_wine": 65,
+      "saffron": 0.2,
+      "butter": 28,
+      "parmesan": 45,
+      "flour": 55,
+      "egg": 100,
+      "breadcrumbs": 105,
+      "cooking_oil": 30,
+      "salt": 7,
+      "black_pepper": 2
+    },
+    "recipe-7733": {
+      "aubergine": 850,
+      "passata": 620,
+      "mozzarella": 230,
+      "parmesan": 85,
+      "olive_oil": 55,
+      "garlic": 10,
+      "basil": 12,
+      "salt": 6
+    },
+    "recipe-11619": {
+      "aubergine": 640,
+      "tahini": 52,
+      "lemon_juice": 36,
+      "olive_oil": 18,
+      "garlic": 8,
+      "salt": 4,
+      "parsley": {
+        "grams": 8,
+        "optional": true
+      }
+    },
+    "recipe-8788": {
+      "bread_flour": 490,
+      "water": {
+        "grams": 285,
+        "role": "main"
+      },
+      "yeast": 7,
+      "salt": 9,
+      "caster_sugar": 18,
+      "egg_white": 30,
+      "sesame_seed": {
+        "grams": 20,
+        "optional": true
+      }
+    },
+    "recipe-10199": {
+      "bread_flour": 520,
+      "water": {
+        "grams": 365,
+        "role": "main"
+      },
+      "yeast": 4,
+      "salt": 11
+    },
+    "recipe-1774": {
+      "ice_cream": 700,
+      "egg_white": 170,
+      "caster_sugar": 270,
+      "flour": 125,
+      "butter": 115,
+      "egg": 150,
+      "baking_powder": 4,
+      "black_cherry_conserve": {
+        "grams": 90,
+        "optional": true
+      }
+    },
+    "recipe-1970": {
+      "cream_cheese": 680,
+      "digestive_biscuit": 185,
+      "butter": 74,
+      "egg": 150,
+      "caster_sugar": 180,
+      "soured_cream": 120,
+      "lemon_juice": 55,
+      "lemon_zest": 12,
+      "flour": 18,
+      "vanilla": 4
+    },
+    "recipe-11204": {
+      "filo_pastry": 390,
+      "pistachio": 210,
+      "walnut": 100,
+      "butter": 205,
+      "caster_sugar": 230,
+      "honey": 90,
+      "water": {
+        "grams": 175,
+        "role": "main"
+      },
+      "lemon_juice": 14,
+      "cinnamon": 3,
+      "cardamom": 2.5,
+      "orange_blossom_water": 6
+    },
+    "recipe-7529": {
+      "banana": 325,
+      "self_raising_flour": 215,
+      "butter": 105,
+      "egg": 100,
+      "brown_sugar": 125,
+      "baking_powder": 3,
+      "cinnamon": 3,
+      "salt": 2
+    },
+    "recipe-17209": {
+      "baguette": 265,
+      "ham": 110,
+      "liver_pate": 52,
+      "mayonnaise": 32,
+      "cucumber": 85,
+      "carrot": 85,
+      "daikon": 80,
+      "rice_vinegar": 40,
+      "sugar": 22,
+      "fresh_coriander": 10,
+      "jalapeno": 12,
+      "soy_sauce": 12
+    },
+    "recipe-11181": {
+      "digestive_biscuit": 230,
+      "butter": 90,
+      "banana": 375,
+      "dulce_de_leche": 365,
+      "double_cream": 305,
+      "dark_chocolate": {
+        "grams": 15,
+        "optional": true
+      }
+    },
+    "recipe-7801": {
+      "mixed_dried_fruit": 310,
+      "black_tea": 255,
+      "brown_sugar": 105,
+      "self_raising_flour": 260,
+      "mixed_spice": 5,
+      "egg": 50,
+      "salt": 2
+    },
+    "recipe-1142": {
+      "butter": 170,
+      "caster_sugar": 165,
+      "self_raising_flour": 155,
+      "ground_almond": 35,
+      "egg": 150,
+      "milk": 24,
+      "vanilla": 4,
+      "almond_extract": 2,
+      "apricot_jam": 130,
+      "marzipan": 320,
+      "food_colouring": 1
+    },
+    "recipe-11620": {
+      "egg_yolk": 58,
+      "butter": 190,
+      "shallot": 30,
+      "white_wine_vinegar": 42,
+      "white_wine": 38,
+      "tarragon": 10,
+      "black_pepper": 2,
+      "salt": 2
+    },
+    "recipe-7741": {
+      "milk": 575,
+      "butter": 48,
+      "flour": 47,
+      "nutmeg": 0.6,
+      "salt": 4
+    },
+    "recipe-14601": {
+      "beef": 850,
+      "red_wine": 625,
+      "beef_stock": 280,
+      "onion": 180,
+      "carrot": 190,
+      "bacon": 120,
+      "mushroom": 270,
+      "tomato_puree": 24,
+      "flour": 26,
+      "butter": 28,
+      "garlic": 11,
+      "thyme": 4,
+      "bay_leaf": 0.5,
+      "salt": 7,
+      "black_pepper": 2
+    },
+    "recipe-14606": {
+      "beef": 700,
+      "beef_stock": 525,
+      "onion": 175,
+      "carrot": 165,
+      "mushroom": 160,
+      "tomato_puree": 25,
+      "flour": 32,
+      "self_raising_flour": 245,
+      "butter": 65,
+      "milk": 125,
+      "thyme": 5,
+      "salt": 7
+    },
+    "recipe-6041": {
+      "beef": 760,
+      "onion": 295,
+      "red_pepper": 230,
+      "tomato": 310,
+      "beef_stock": 375,
+      "garlic": 14,
+      "paprika": 22,
+      "caraway": 3,
+      "cooking_oil": 27,
+      "salt": 8,
+      "soured_cream": {
+        "grams": 65,
+        "optional": true
+      }
+    },
+    "recipe-14463": {
+      "beef": 690,
+      "potato": 450,
+      "coconut_milk": 560,
+      "onion": 210,
+      "massaman_curry_paste": 72,
+      "peanut": 55,
+      "tamarind": 28,
+      "fish_sauce": 30,
+      "palm_sugar": 27,
+      "cinnamon_stick": 5,
+      "cardamom_pod": 2,
+      "bay_leaf": 0.4
+    },
+    "recipe-12062": {
+      "beef": 300,
+      "beef_stock": 1550,
+      "rice_noodle": 255,
+      "onion": 160,
+      "ginger": 75,
+      "cinnamon_stick": 7,
+      "star_anise": 4,
+      "fish_sauce": 44,
+      "clove": 2,
+      "coriander_seed": 4,
+      "bean_sprouts": 105,
+      "spring_onion": 38,
+      "lime": 75,
+      "thai_basil": {
+        "grams": 16,
+        "optional": true
+      }
+    },
+    "recipe-9440": {
+      "beef": 820,
+      "coconut_milk": 650,
+      "shallot": 150,
+      "lemongrass": 45,
+      "ginger": 30,
+      "galangal": 28,
+      "garlic": 25,
+      "dried_chilli": 15,
+      "lime_leaf": 4,
+      "desiccated_coconut": 42,
+      "tamarind": 18,
+      "cooking_oil": 24,
+      "salt": 8,
+      "turmeric": 4
+    },
+    "recipe-12225": {
+      "beef": 570,
+      "mushroom": 310,
+      "onion": 155,
+      "soured_cream": 210,
+      "beef_stock": 210,
+      "butter": 36,
+      "mustard": 18,
+      "flour": 15,
+      "garlic": 10,
+      "paprika": 3,
+      "salt": 5,
+      "black_pepper": 2
+    },
+    "recipe-72": {
+      "beef": 850,
+      "chestnut_mushroom": 485,
+      "prosciutto": 115,
+      "puff_pastry": 475,
+      "egg_yolk": 42,
+      "mustard": 38,
+      "butter": 30,
+      "thyme": 6,
+      "salt": 5,
+      "black_pepper": 3
+    },
+    "recipe-8817": {
+      "egg": 350,
+      "onion": 275,
+      "potato": 215,
+      "cooking_oil": 27,
+      "garlic": 10,
+      "cumin_seed": 5,
+      "curry_powder": 9,
+      "fresh_coriander": 14,
+      "salt": 5
+    },
+    "recipe-11430": {
+      "cooked_rice": 600,
+      "beef": 245,
+      "carrot": 125,
+      "spinach": 160,
+      "bean_sprouts": 145,
+      "mushroom": 120,
+      "egg": 200,
+      "gochujang": 58,
+      "soy_sauce": 25,
+      "sesame_oil": 21,
+      "garlic": 14,
+      "sesame_seed": 8
+    },
+    "recipe-10456": {
+      "oats": 145,
+      "apple": 240,
+      "milk": 245,
+      "yogurt": 170,
+      "raisins": 45,
+      "mixed_nut": 40,
+      "lemon_juice": 15,
+      "honey": 18,
+      "cinnamon": 2
+    },
+    "recipe-16424": {
+      "tortilla": 240,
+      "black_bean": 475,
+      "avocado": 160,
+      "tomato": 180,
+      "red_onion": 70,
+      "lime_juice": 38,
+      "garlic": 7,
+      "cooking_oil": 21,
+      "cumin": 4,
+      "smoked_paprika": 4,
+      "fresh_coriander": 12,
+      "feta": {
+        "grams": 50,
+        "optional": true
+      }
+    },
+    "recipe-15243": {
+      "flour": 180,
+      "cocoa_powder": 55,
+      "egg": 300,
+      "caster_sugar": 210,
+      "cherry": 530,
+      "double_cream": 550,
+      "dark_chocolate": 90,
+      "kirsch": 58,
+      "baking_powder": 6
+    },
+    "recipe-10766": {
+      "olive": 235,
+      "anchovy": 18,
+      "caper": 31,
+      "olive_oil": 37,
+      "lemon_juice": 18,
+      "garlic": 6,
+      "black_pepper": 1
+    },
+    "recipe-12143": {
+      "bread_flour": 480,
+      "milk": 205,
+      "egg": 100,
+      "butter": 60,
+      "caster_sugar": 90,
+      "yeast": 8,
+      "salt": 6,
+      "blackberry": 305,
+      "jam_sugar": 170,
+      "lemon_juice": 20,
+      "cooking_oil": 36
+    },
+    "recipe-17206": {
+      "milk": 530,
+      "breadcrumbs": 90,
+      "egg_yolk": 58,
+      "egg_white": 100,
+      "blackcurrant_jam": 175,
+      "caster_sugar": 125,
+      "lemon_zest": 7,
+      "butter": 24
+    },
+    "recipe-11791": {
+      "bread": 170,
+      "bacon": 105,
+      "tomato": 145,
+      "lettuce": 45,
+      "mayonnaise": 31,
+      "black_pepper": 1
+    },
+    "recipe-14368": {
+      "minced_beef": 650,
+      "onion": 185,
+      "bread": 70,
+      "milk": 260,
+      "egg": 108,
+      "raisins": 52,
+      "chutney": 48,
+      "curry_powder": 16,
+      "turmeric": 5,
+      "garlic": 11,
+      "lemon_juice": 20,
+      "bay_leaf": 0.6,
+      "butter": 24,
+      "salt": 6
+    },
+    "recipe-11996": {
+      "white_fish": 640,
+      "mussel": 330,
+      "prawn": 240,
+      "fish_stock": 1050,
+      "tomato": 330,
+      "fennel": 130,
+      "leek": 135,
+      "onion": 125,
+      "garlic": 20,
+      "olive_oil": 45,
+      "saffron": 0.4,
+      "orange_zest": 6,
+      "thyme": 4,
+      "salt": 8
+    },
+    "recipe-11346": {
+      "red_cabbage": 850,
+      "apple": 190,
+      "red_onion": 135,
+      "apple_cider_vinegar": 65,
+      "brown_sugar": 54,
+      "butter": 37,
+      "red_wine": 140,
+      "cinnamon_stick": 4,
+      "salt": 6
+    },
+    "recipe-10213": {
+      "bread": 300,
+      "butter": 65,
+      "milk": 465,
+      "double_cream": 170,
+      "egg": 158,
+      "caster_sugar": 75,
+      "raisins": 85,
+      "vanilla": 5,
+      "nutmeg": 1
+    },
+    "recipe-14542": {
+      "bread": 500,
+      "milk": 620,
+      "mixed_dried_fruit": 255,
+      "brown_sugar": 140,
+      "butter": 90,
+      "egg": 105,
+      "mixed_spice": 10,
+      "mixed_peel": 55,
+      "lemon_zest": 8
+    },
+    "recipe-9088": {
+      "bread_flour": 455,
+      "milk": 108,
+      "egg": 208,
+      "butter": 155,
+      "caster_sugar": 53,
+      "yeast": 7,
+      "salt": 9,
+      "sesame_seed": {
+        "grams": 20,
+        "optional": true
+      }
+    },
+    "recipe-1595": {
+      "chicken_wing": 725,
+      "hot_sauce": 110,
+      "butter": 67,
+      "white_wine_vinegar": 12,
+      "garlic_powder": 4,
+      "paprika": 5,
+      "salt": 6
+    },
+    "recipe-10048": {
+      "beef": 600,
+      "onion": 155,
+      "pear": 135,
+      "soy_sauce": 64,
+      "brown_sugar": 28,
+      "sesame_oil": 20,
+      "garlic": 19,
+      "ginger": 14,
+      "spring_onion": 25,
+      "sesame_seed": 9
+    },
+    "recipe-9706": {
+      "chicken_thigh": 700,
+      "passata": 510,
+      "double_cream": 185,
+      "butter": 83,
+      "yogurt": 135,
+      "onion": 165,
+      "garlic": 25,
+      "ginger": 22,
+      "garam_masala": 14,
+      "chilli_powder": 8,
+      "turmeric": 5,
+      "fenugreek": 4,
+      "salt": 9
+    },
+    "recipe-8212": {
+      "condensed_milk": 395,
+      "sugar": 445,
+      "butter": 135,
+      "milk": 115,
+      "vanilla": 6,
+      "salt": 2
+    },
+    "recipe-12146": {
+      "pasta": 340,
+      "pecorino": 175,
+      "black_pepper": 9,
+      "water": {
+        "grams": 180,
+        "role": "main"
+      }
+    },
+    "recipe-11103": {
+      "lettuce": 375,
+      "bread": 115,
+      "parmesan": 80,
+      "olive_oil": 75,
+      "egg_yolk": 36,
+      "anchovy": 27,
+      "lemon_juice": 37,
+      "mustard": 12,
+      "garlic": 9,
+      "black_pepper": 2
+    },
+    "recipe-12640": {
+      "pizza_dough": 525,
+      "mozzarella": 215,
+      "ricotta": 165,
+      "passata": 160,
+      "prosciutto": 95,
+      "olive_oil": 22,
+      "basil": 9,
+      "salt": 3
+    },
+    "recipe-1118": {
+      "caster_sugar": 225,
+      "double_cream": 170,
+      "butter": 58,
+      "salt": 2
+    },
+    "recipe-15348": {
+      "carrot": 345,
+      "flour": 260,
+      "brown_sugar": 195,
+      "cooking_oil": 175,
+      "egg": 155,
+      "walnut": 75,
+      "cinnamon": 6,
+      "nutmeg": 1,
+      "baking_powder": 7,
+      "cream_cheese": 210,
+      "icing_sugar": 105,
+      "butter": 50
+    },
+    "recipe-11199": {
+      "celeriac": 480,
+      "mayonnaise": 122,
+      "mustard": 25,
+      "lemon_juice": 28,
+      "parsley": 14,
+      "salt": 3,
+      "black_pepper": 2
+    },
+    "recipe-15165": {
+      "white_fish": 515,
+      "lime_juice": 160,
+      "red_onion": 105,
+      "tomato": 130,
+      "fresh_coriander": 15,
+      "red_chilli": 12,
+      "salt": 7
+    },
+    "recipe-12113": {
+      "chickpea": 540,
+      "tomato": 420,
+      "onion": 220,
+      "garlic": 16,
+      "ginger": 18,
+      "green_chilli": 13,
+      "ghee": 37,
+      "ground_coriander": 9,
+      "cumin": 6,
+      "turmeric": 4,
+      "garam_masala": 8,
+      "amchoor": 5,
+      "fresh_coriander": 14,
+      "salt": 8
+    },
+    "recipe-9745": {
+      "pork": 720,
+      "hoisin_sauce": 75,
+      "soy_sauce": 52,
+      "honey": 48,
+      "sake": 33,
+      "brown_sugar": 42,
+      "garlic": 18,
+      "chinese_five_spice": 7,
+      "red_bean_curd": {
+        "grams": 25,
+        "optional": true
+      }
+    },
+    "recipe-5791": {
+      "flour": 290,
+      "cheddar": 145,
+      "butter": 68,
+      "milk": 150,
+      "baking_powder": 12,
+      "salt": 4,
+      "mustard_powder": 3
+    },
+    "recipe-15666": {
+      "egg_yolk": 70,
+      "egg_white": 140,
+      "gruyere": 155,
+      "milk": 330,
+      "butter": 44,
+      "flour": 36,
+      "mustard": 9,
+      "nutmeg": 1,
+      "salt": 3
+    },
+    "recipe-14548": {
+      "minced_beef": 570,
+      "burger_bun": 310,
+      "cheddar": 105,
+      "onion": 68,
+      "pickle": 65,
+      "ketchup": 45,
+      "mustard": 25,
+      "salt": 7,
+      "black_pepper": 3
+    },
+    "recipe-11837": {
+      "bread_flour": 460,
+      "milk": 230,
+      "egg": 56,
+      "butter": 103,
+      "brown_sugar": 95,
+      "caster_sugar": 51,
+      "raisins": 155,
+      "yeast": 7,
+      "mixed_spice": 6,
+      "salt": 6
+    },
+    "recipe-17210": {
+      "flour": 440,
+      "cornmeal": 75,
+      "water": {
+        "grams": 290,
+        "role": "main"
+      },
+      "butter": 58,
+      "olive_oil": 22,
+      "yeast": 7,
+      "salt": 10,
+      "mozzarella": 400,
+      "sausage": 235,
+      "pizza_sauce": 460,
+      "parmesan": 45
+    },
+    "recipe-10534": {
+      "chicken_thigh": 835,
+      "soy_sauce": 120,
+      "white_wine_vinegar": 115,
+      "water": {
+        "grams": 145,
+        "role": "main"
+      },
+      "garlic": 33,
+      "bay_leaf": 1,
+      "black_pepper": 5,
+      "brown_sugar": 18,
+      "cooking_oil": 17
+    },
+    "recipe-15448": {
+      "chicken_leg": 780,
+      "pasta": 315,
+      "canned_tomato": 610,
+      "tomato_puree": 32,
+      "onion": 145,
+      "garlic": 24,
+      "red_chilli": 20,
+      "olive_oil": 38,
+      "parsley": 12,
+      "salt": 8
+    },
+    "recipe-48": {
+      "chicken_breast": 610,
+      "tomato": 390,
+      "onion": 245,
+      "red_pepper": 175,
+      "ginger": 23,
+      "garlic": 19,
+      "green_chilli": 17,
+      "cooking_oil": 37,
+      "cumin": 6,
+      "ground_coriander": 7,
+      "turmeric": 4,
+      "garam_masala": 8,
+      "fresh_coriander": 14,
+      "salt": 8
+    },
+    "recipe-16674": {
+      "basmati_rice": 335,
+      "chicken_thigh": 620,
+      "onion": 260,
+      "yogurt": 160,
+      "chicken_stock": 470,
+      "ghee": 48,
+      "ginger": 22,
+      "garlic": 22,
+      "garam_masala": 13,
+      "cardamom_pod": 5,
+      "cinnamon_stick": 6,
+      "fresh_coriander": 17,
+      "mint": 13,
+      "saffron": 0.3,
+      "salt": 9
+    },
+    "recipe-764": {
+      "chicken_thigh": 850,
+      "tomato": 620,
+      "onion": 185,
+      "red_pepper": 215,
+      "mushroom": 165,
+      "white_wine": 135,
+      "olive_oil": 35,
+      "garlic": 18,
+      "olive": 85,
+      "dried_oregano": 5,
+      "salt": 8
+    },
+    "recipe-1600": {
+      "chicken_leg": 790,
+      "chestnut_mushroom": 305,
+      "shallot": 125,
+      "white_wine": 175,
+      "chicken_stock": 420,
+      "tomato": 205,
+      "tomato_puree": 25,
+      "butter": 41,
+      "tarragon": 7,
+      "parsley": 10,
+      "salt": 7
+    },
+    "recipe-16125": {
+      "chicken_thigh": 550,
+      "tortilla": 330,
+      "tomato": 600,
+      "cheddar": 210,
+      "onion": 170,
+      "green_chilli": 24,
+      "garlic": 18,
+      "cumin": 7,
+      "dried_oregano": 5,
+      "cooking_oil": 29,
+      "salt": 8
+    },
+    "recipe-11913": {
+      "chicken_breast": 560,
+      "tortilla": 330,
+      "red_pepper": 225,
+      "green_pepper": 195,
+      "red_onion": 180,
+      "lime_juice": 49,
+      "olive_oil": 35,
+      "garlic": 13,
+      "cumin": 6,
+      "smoked_paprika": 9,
+      "soured_cream": {
+        "grams": 80,
+        "optional": true
+      }
+    },
+    "recipe-8424": {
+      "chicken_thigh": 640,
+      "andouille_sausage": 280,
+      "chicken_stock": 1060,
+      "onion": 210,
+      "green_pepper": 180,
+      "celery": 160,
+      "okra": 255,
+      "flour": 68,
+      "cooking_oil": 78,
+      "cajun_seasoning": 18,
+      "garlic": 22,
+      "bay_leaf": 0.6
+    },
+    "recipe-12473": {
+      "chicken_breast": 590,
+      "tomato": 400,
+      "onion": 250,
+      "red_pepper": 205,
+      "green_pepper": 160,
+      "green_chilli": 19,
+      "garlic": 18,
+      "ginger": 20,
+      "ground_coriander": 7,
+      "cumin": 6,
+      "turmeric": 4,
+      "garam_masala": 8,
+      "cooking_oil": 35,
+      "salt": 8
+    },
+    "recipe-10264": {
+      "chicken_breast": 530,
+      "panko": 105,
+      "flour": 58,
+      "egg": 110,
+      "cooked_rice": 600,
+      "chicken_stock": 410,
+      "onion": 190,
+      "carrot": 145,
+      "curry_powder": 19,
+      "soy_sauce": 25,
+      "butter": 35,
+      "cooking_oil": 45,
+      "ginger": 14
+    },
+    "recipe-761": {
+      "chicken_thigh": 665,
+      "onion": 260,
+      "yogurt": 205,
+      "ground_almond": 85,
+      "double_cream": 105,
+      "ginger": 25,
+      "garlic": 22,
+      "ground_coriander": 8,
+      "cumin": 6,
+      "garam_masala": 8,
+      "cardamom_pod": 4,
+      "ghee": 42,
+      "salt": 8
+    },
+    "recipe-17138": {
+      "chicken_breast": 590,
+      "butter": 105,
+      "garlic": 19,
+      "parsley": 21,
+      "lemon_juice": 16,
+      "flour": 56,
+      "egg": 105,
+      "breadcrumbs": 115,
+      "cooking_oil": 42,
+      "salt": 7
+    },
+    "recipe-1853": {
+      "chicken_thigh": 530,
+      "rice_noodle": 300,
+      "coconut_milk": 580,
+      "chicken_stock": 625,
+      "lemongrass": 43,
+      "shallot": 90,
+      "garlic": 16,
+      "ginger": 21,
+      "red_chilli": 24,
+      "fish_sauce": 41,
+      "bean_sprouts": 155,
+      "spring_onion": 28,
+      "lime_juice": 35,
+      "fresh_coriander": 17
+    },
+    "recipe-11676": {
+      "chicken_thigh": 575,
+      "leek": 330,
+      "mushroom": 255,
+      "puff_pastry": 340,
+      "chicken_stock": 290,
+      "milk": 165,
+      "butter": 64,
+      "flour": 50,
+      "egg": 55,
+      "thyme": 6,
+      "salt": 7
+    },
+    "recipe-12358": {
+      "chicken_breast": 635,
+      "canned_tomato": 465,
+      "onion": 245,
+      "garlic": 25,
+      "ginger": 22,
+      "chilli_powder": 13,
+      "cumin": 8,
+      "ground_coriander": 9,
+      "turmeric": 5,
+      "cooking_oil": 38,
+      "tamarind": 25,
+      "curry_leaf": 5,
+      "salt": 8
+    },
+    "recipe-10941": {
+      "chicken_stock": 1420,
+      "chicken": 310,
+      "carrot": 185,
+      "celery": 145,
+      "onion": 140,
+      "matzo_meal": 145,
+      "egg": 165,
+      "chicken_fat": 52,
+      "dill": 11,
+      "black_pepper": 2,
+      "salt": 7
+    },
+    "recipe-15897": {
+      "chicken_stock": 1250,
+      "chicken": 390,
+      "noodles": 220,
+      "carrot": 180,
+      "celery": 135,
+      "onion": 115,
+      "garlic": 12,
+      "parsley": 13,
+      "black_pepper": 2,
+      "salt": 7
+    },
+    "recipe-52": {
+      "chicken_breast": 560,
+      "mozzarella": 190,
+      "parmesan": 90,
+      "breadcrumbs": 115,
+      "egg": 100,
+      "flour": 55,
+      "olive_oil": 43,
+      "passata": 450,
+      "garlic": 16,
+      "dried_oregano": 5,
+      "basil": 10
+    },
+    "recipe-12070": {
+      "chicken_thigh": 850,
+      "tomato": 510,
+      "white_wine": 190,
+      "olive": 120,
+      "shallot": 140,
+      "garlic": 28,
+      "olive_oil": 34,
+      "thyme": 9,
+      "dried_mixed_herbs": 8,
+      "salt": 8
+    },
+    "recipe-15792": {
+      "tortilla": 320,
+      "chicken": 365,
+      "cheddar": 245,
+      "red_pepper": 165,
+      "onion": 100,
+      "jalapeno": 24,
+      "cooking_oil": 20,
+      "cumin": 4,
+      "fresh_coriander": 12
+    },
+    "recipe-10265": {
+      "chicken_stock": 1350,
+      "chicken_breast": 390,
+      "noodles": 330,
+      "soy_sauce": 70,
+      "miso": 33,
+      "mushroom": 155,
+      "pak_choi": 200,
+      "egg": 160,
+      "spring_onion": 34,
+      "ginger": 25,
+      "garlic": 12,
+      "sesame_oil": 15
+    },
+    "recipe-14617": {
+      "chicken_thigh": 610,
+      "peanut_butter": 132,
+      "coconut_milk": 210,
+      "soy_sauce": 46,
+      "lemongrass": 24,
+      "turmeric": 7,
+      "ground_coriander": 7,
+      "brown_sugar": 28,
+      "lime_juice": 35,
+      "garlic": 18,
+      "cooking_oil": 23
+    },
+    "recipe-9364": {
+      "chicken_breast": 635,
+      "flour": 62,
+      "egg": 100,
+      "breadcrumbs": 136,
+      "cooking_oil": 45,
+      "lemon": 80,
+      "salt": 7,
+      "black_pepper": 2
+    },
+    "recipe-11890": {
+      "chicken_thigh": 750,
+      "yogurt": 145,
+      "lemon_juice": 60,
+      "olive_oil": 38,
+      "garlic": 27,
+      "cumin": 9,
+      "smoked_paprika": 11,
+      "ground_coriander": 8,
+      "turmeric": 6,
+      "cinnamon": 3,
+      "allspice": 4,
+      "salt": 9
+    },
+    "recipe-10981": {
+      "chicken_breast": 670,
+      "olive_oil": 60,
+      "lemon_juice": 62,
+      "garlic": 23,
+      "dried_oregano": 9,
+      "salt": 9,
+      "black_pepper": 4,
+      "pita": {
+        "grams": 230,
+        "optional": true
+      }
+    },
+    "recipe-10694": {
+      "chicken_thigh": 610,
+      "tortilla": 340,
+      "onion": 145,
+      "passata": 185,
+      "lime_juice": 55,
+      "garlic": 17,
+      "cumin": 8,
+      "smoked_paprika": 8,
+      "fresh_coriander": 20,
+      "cooking_oil": 25,
+      "salt": 7
+    },
+    "recipe-15766": {
+      "chicken_thigh": 810,
+      "onion": 255,
+      "carrot": 215,
+      "chicken_stock": 290,
+      "preserved_lemon": 88,
+      "olive": 105,
+      "garlic": 19,
+      "ginger": 13,
+      "saffron": 0.25,
+      "cumin": 7,
+      "olive_oil": 32,
+      "fresh_coriander": 17
+    },
+    "recipe-310": {
+      "chicken_thigh": 690,
+      "yogurt": 200,
+      "canned_tomato": 565,
+      "double_cream": 165,
+      "onion": 205,
+      "butter": 55,
+      "garlic": 23,
+      "ginger": 24,
+      "garam_masala": 15,
+      "paprika": 11,
+      "cumin": 8,
+      "fresh_coriander": 15,
+      "salt": 9
+    },
+    "recipe-14549": {
+      "tortilla_chip": 280,
+      "tomato": 560,
+      "onion": 145,
+      "green_chilli": 27,
+      "garlic": 16,
+      "chicken_stock": 195,
+      "cooking_oil": 28,
+      "queso_fresco": 130,
+      "soured_cream": 90,
+      "fresh_coriander": 14,
+      "egg": {
+        "grams": 105,
+        "optional": true
+      }
+    },
+    "recipe-13391": {
+      "cream_cheese": 530,
+      "double_cream": 315,
+      "digestive_biscuit": 235,
+      "butter": 92,
+      "icing_sugar": 110,
+      "lemon_juice": 29,
+      "vanilla": 7
+    },
+    "recipe-12013": {
+      "noodles": 300,
+      "chicken_thigh": 515,
+      "peanut_butter": 113,
+      "red_pepper": 215,
+      "soy_sauce": 62,
+      "garlic": 18,
+      "ginger": 25,
+      "red_chilli": 23,
+      "lime_juice": 45,
+      "cooking_oil": 26,
+      "spring_onion": 35,
+      "peanut": 42
+    },
+    "recipe-15345": {
+      "minced_beef": 610,
+      "kidney_bean": 480,
+      "canned_tomato": 625,
+      "onion": 235,
+      "red_pepper": 200,
+      "beef_stock": 280,
+      "tomato_puree": 45,
+      "garlic": 22,
+      "cumin": 9,
+      "smoked_paprika": 10,
+      "chilli_powder": 9,
+      "cooking_oil": 28,
+      "salt": 8
+    },
+    "recipe-9052": {
+      "parsley": 52,
+      "garlic": 14,
+      "dried_oregano": 5,
+      "olive_oil": 110,
+      "red_wine_vinegar": 48,
+      "chilli_flakes": 3,
+      "salt": 4
+    },
+    "recipe-12276": {
+      "flour": 245,
+      "cocoa_powder": 62,
+      "butter": 230,
+      "caster_sugar": 250,
+      "egg": 210,
+      "milk": 125,
+      "baking_powder": 9,
+      "vanilla": 6,
+      "dark_chocolate": 190,
+      "double_cream": 175,
+      "salt": 3
+    },
+    "recipe-15937": {
+      "flour": 140,
+      "water": {
+        "grams": 145,
+        "role": "main"
+      },
+      "milk": 530,
+      "butter": 110,
+      "egg": 205,
+      "egg_yolk": 78,
+      "caster_sugar": 105,
+      "cornflour": 40,
+      "vanilla": 7,
+      "dark_chocolate": 160,
+      "double_cream": 105,
+      "salt": 2
+    },
+    "recipe-696": {
+      "dark_chocolate": 190,
+      "butter": 168,
+      "egg": 150,
+      "egg_yolk": 58,
+      "caster_sugar": 105,
+      "flour": 52,
+      "salt": 2,
+      "cocoa_powder": 12
+    },
+    "recipe-12466": {
+      "dark_chocolate": 195,
+      "egg_white": 132,
+      "egg_yolk": 68,
+      "caster_sugar": 39,
+      "butter": 24,
+      "salt": 1
+    },
+    "recipe-9298": {
+      "date": 150,
+      "ground_almond": 170,
+      "cocoa_powder": 24,
+      "coconut_oil": 40,
+      "dark_chocolate": 220,
+      "coconut_milk": 260,
+      "orange_juice": 35,
+      "orange_zest": 12,
+      "maple_syrup": 30,
+      "salt": 2
+    },
+    "recipe-12699": {
+      "puffed_rice": 95,
+      "milk_chocolate": 155,
+      "dark_chocolate": 80,
+      "butter": 42,
+      "golden_syrup": 65
+    },
+    "recipe-14151": {
+      "dark_chocolate": 165,
+      "egg_white": 165,
+      "egg_yolk": 55,
+      "milk": 125,
+      "butter": 36,
+      "caster_sugar": 81,
+      "flour": 19,
+      "vanilla": 4,
+      "salt": 1
+    },
+    "recipe-1606": {
+      "dark_chocolate": 310,
+      "double_cream": 190,
+      "butter": 28,
+      "cocoa_powder": 42,
+      "salt": 2
+    },
+    "recipe-9740": {
+      "noodles": 350,
+      "chicken_breast": 270,
+      "cabbage": 235,
+      "bean_sprouts": 175,
+      "carrot": 105,
+      "spring_onion": 35,
+      "soy_sauce": 65,
+      "oyster_sauce": 45,
+      "cooking_oil": 33,
+      "sesame_oil": 16,
+      "garlic": 14,
+      "ginger": 17,
+      "white_pepper": 2
+    },
+    "recipe-15668": {
+      "mixed_dried_fruit": 710,
+      "breadcrumbs": 140,
+      "suet": 145,
+      "flour": 85,
+      "brown_sugar": 155,
+      "egg": 155,
+      "apple": 170,
+      "beer": 135,
+      "brandy": 75,
+      "orange_zest": 11,
+      "mixed_spice": 9
+    },
+    "recipe-15408": {
+      "flour": 235,
+      "water": {
+        "grams": 275,
+        "role": "main"
+      },
+      "butter": 45,
+      "caster_sugar": 105,
+      "cinnamon": 8,
+      "salt": 3,
+      "cooking_oil": 42,
+      "dark_chocolate": {
+        "grams": 95,
+        "optional": true
+      }
+    },
+    "recipe-11844": {
+      "bread_flour": 510,
+      "water": {
+        "grams": 410,
+        "role": "main"
+      },
+      "yeast": 5,
+      "salt": 11,
+      "olive_oil": 17
+    },
+    "recipe-6405": {
+      "bread_flour": 515,
+      "milk": 245,
+      "egg": 55,
+      "butter": 125,
+      "caster_sugar": 55,
+      "brown_sugar": 130,
+      "cinnamon": 12,
+      "yeast": 8,
+      "salt": 8,
+      "cream_cheese": 110,
+      "icing_sugar": 115,
+      "vanilla": 5
+    },
+    "recipe-11995": {
+      "clam": 485,
+      "potato": 420,
+      "milk": 520,
+      "double_cream": 150,
+      "onion": 135,
+      "celery": 125,
+      "bacon": 110,
+      "butter": 38,
+      "flour": 36,
+      "fish_stock": 480,
+      "thyme": 5,
+      "bay_leaf": 0.6,
+      "salt": 5,
+      "black_pepper": 2
+    },
+    "recipe-1296": {
+      "bread": 260,
+      "chicken_breast": 240,
+      "bacon": 105,
+      "tomato": 145,
+      "lettuce": 65,
+      "mayonnaise": 63
+    },
+    "recipe-15134": {
+      "chicken_breast": 370,
+      "lettuce": 285,
+      "tomato": 260,
+      "avocado": 210,
+      "egg": 155,
+      "bacon": 115,
+      "blue_cheese": 125,
+      "olive_oil": 55,
+      "red_wine_vinegar": 32,
+      "mustard": 12
+    },
+    "recipe-15586": {
+      "chicken": 680,
+      "chicken_stock": 1430,
+      "leek": 485,
+      "carrot": 155,
+      "celery": 120,
+      "prunes": 90,
+      "white_wine": 110,
+      "bay_leaf": 0.7,
+      "thyme": 6,
+      "black_pepper": 3,
+      "salt": 8
+    },
+    "recipe-2023": {
+      "double_cream": 410,
+      "egg_yolk": 92,
+      "egg_white": 100,
+      "caster_sugar": 137,
+      "coffee": 95,
+      "vanilla": 4,
+      "salt": 1
+    },
+    "recipe-13968": {
+      "potato": 860,
+      "cabbage": 365,
+      "milk": 165,
+      "butter": 76,
+      "spring_onion": 65,
+      "salt": 8,
+      "black_pepper": 2
+    },
+    "recipe-10283": {
+      "cabbage": 510,
+      "carrot": 180,
+      "red_onion": 72,
+      "mayonnaise": 146,
+      "apple_cider_vinegar": 29,
+      "mustard": 13,
+      "caster_sugar": 13,
+      "salt": 5,
+      "black_pepper": 2
+    },
+    "recipe-10515": {
+      "rice": 205,
+      "chicken_stock": 1350,
+      "water": {
+        "grams": 480,
+        "role": "main"
+      },
+      "ginger": 28,
+      "egg": 305,
+      "soy_sauce": 95,
+      "spring_onion": 60,
+      "sesame_oil": 19,
+      "brown_sugar": 22,
+      "rice_vinegar": 19,
+      "peanut": {
+        "grams": 36,
+        "optional": true
+      }
+    },
+    "recipe-15909": {
+      "chicken_thigh": 890,
+      "red_wine": 615,
+      "chicken_stock": 310,
+      "bacon": 145,
+      "chestnut_mushroom": 285,
+      "shallot": 200,
+      "carrot": 160,
+      "butter": 43,
+      "flour": 29,
+      "garlic": 19,
+      "tomato_puree": 23,
+      "thyme": 6,
+      "bay_leaf": 0.7
+    },
+    "recipe-15564": {
+      "sweetcorn": 525,
+      "potato": 405,
+      "vegetable_stock": 760,
+      "milk": 410,
+      "onion": 150,
+      "celery": 130,
+      "red_pepper": 150,
+      "butter": 42,
+      "flour": 34,
+      "chives": 14,
+      "smoked_paprika": 4,
+      "salt": 6
+    },
+    "recipe-10632": {
+      "cornmeal": 215,
+      "flour": 128,
+      "buttermilk": 355,
+      "egg": 105,
+      "butter": 67,
+      "caster_sugar": 27,
+      "baking_powder": 10,
+      "bicarbonate": 3,
+      "salt": 6
+    },
+    "recipe-6342": {
+      "flour": 465,
+      "butter": 135,
+      "lard": 105,
+      "water": {
+        "grams": 150,
+        "role": "main"
+      },
+      "beef": 480,
+      "potato": 365,
+      "swede": 230,
+      "onion": 160,
+      "egg": 55,
+      "salt": 10,
+      "black_pepper": 5
+    },
+    "recipe-15457": {
+      "minced_beef": 640,
+      "potato": 920,
+      "beef_stock": 485,
+      "onion": 205,
+      "carrot": 185,
+      "celery": 125,
+      "milk": 150,
+      "butter": 75,
+      "tomato_puree": 40,
+      "flour": 25,
+      "worcestershire": 22,
+      "cheddar": 105,
+      "garlic": 11,
+      "thyme": 5,
+      "salt": 8
+    },
+    "recipe-13396": {
+      "courgette": 570,
+      "flour": 110,
+      "egg": 105,
+      "feta": 125,
+      "spring_onion": 44,
+      "olive_oil": 39,
+      "dill": 15,
+      "garlic": 10,
+      "salt": 6
+    },
+    "recipe-16531": {
+      "couscous": 260,
+      "vegetable_stock": 330,
+      "chickpea": 280,
+      "cucumber": 210,
+      "red_pepper": 190,
+      "cherry_tomato": 200,
+      "red_onion": 75,
+      "olive_oil": 55,
+      "lemon_juice": 49,
+      "parsley": 28,
+      "mint": 13,
+      "salt": 5
+    },
+    "recipe-10997": {
+      "crab": 440,
+      "breadcrumbs": 100,
+      "egg": 55,
+      "mayonnaise": 69,
+      "mustard": 18,
+      "lemon_juice": 20,
+      "parsley": 13,
+      "worcestershire": 8,
+      "cooking_oil": 30,
+      "salt": 4
+    },
+    "recipe-12134": {
+      "flour": 280,
+      "egg": 158,
+      "crab": 340,
+      "ricotta": 205,
+      "butter": 66,
+      "lemon_zest": 8,
+      "dill": 14,
+      "olive_oil": 18,
+      "black_pepper": 2,
+      "salt": 5
+    },
+    "recipe-16980": {
+      "double_cream": 565,
+      "egg_yolk": 104,
+      "caster_sugar": 103,
+      "vanilla_pod": 4,
+      "salt": 1
+    },
+    "recipe-447": {
+      "milk": 565,
+      "egg": 215,
+      "egg_yolk": 35,
+      "caster_sugar": 165,
+      "water": {
+        "grams": 31,
+        "role": "main"
+      },
+      "vanilla": 6
+    },
+    "recipe-916": {
+      "flour": 205,
+      "milk": 415,
+      "egg": 150,
+      "butter": 33,
+      "salt": 3
+    },
+    "recipe-715": {
+      "flour": 170,
+      "milk": 320,
+      "egg": 150,
+      "butter": 102,
+      "orange_juice": 240,
+      "orange_zest": 16,
+      "caster_sugar": 95,
+      "lemon_juice": 27,
+      "orange_liqueur": 55,
+      "salt": 2
+    },
+    "recipe-9078": {
+      "bread_flour": 520,
+      "water": {
+        "grams": 155,
+        "role": "main"
+      },
+      "milk": 150,
+      "butter": 310,
+      "sugar": 58,
+      "yeast": 10,
+      "salt": 11,
+      "egg": 50
+    },
+    "recipe-14786": {
+      "bread": 225,
+      "ham": 155,
+      "gruyere": 160,
+      "egg": 112,
+      "milk": 230,
+      "butter": 48,
+      "flour": 24,
+      "mustard": 21,
+      "nutmeg": 1
+    },
+    "recipe-12089": {
+      "bread": 225,
+      "ham": 155,
+      "gruyere": 177,
+      "milk": 275,
+      "butter": 55,
+      "flour": 28,
+      "mustard": 22,
+      "nutmeg": 1
+    },
+    "recipe-4957": {
+      "flour": 290,
+      "milk": 220,
+      "water": {
+        "grams": 165,
+        "role": "main"
+      },
+      "yeast": 7,
+      "caster_sugar": 12,
+      "salt": 5,
+      "bicarbonate": 2,
+      "cooking_oil": 12
+    },
+    "recipe-6118": {
+      "smoked_haddock": 395,
+      "potato": 415,
+      "milk": 720,
+      "onion": 155,
+      "butter": 43,
+      "parsley": 11,
+      "black_pepper": 2
+    },
+    "recipe-2215": {
+      "potato": 1030,
+      "double_cream": 455,
+      "milk": 165,
+      "garlic": 15,
+      "butter": 27,
+      "nutmeg": 1,
+      "salt": 9,
+      "black_pepper": 3
+    },
+    "recipe-14523": {
+      "puff_pastry": 460,
+      "currant": 255,
+      "brown_sugar": 95,
+      "butter": 50,
+      "mixed_peel": 43,
+      "lemon_zest": 9,
+      "mixed_spice": 5,
+      "egg_white": 33
+    },
+    "recipe-13751": {
+      "chicken_stock": 970,
+      "chicken_breast": 220,
+      "egg": 155,
+      "cornflour": 26,
+      "sweetcorn": 125,
+      "spring_onion": 36,
+      "ginger": 14,
+      "white_pepper": 2,
+      "sesame_oil": 11
+    },
+    "recipe-12285": {
+      "cooked_rice": 615,
+      "egg": 162,
+      "spring_onion": 53,
+      "soy_sauce": 43,
+      "cooking_oil": 32,
+      "sesame_oil": 12,
+      "green_pea": 120,
+      "white_pepper": 2
+    },
+    "recipe-21": {
+      "egg": 215,
+      "english_muffin": 185,
+      "ham": 125,
+      "egg_yolk": 61,
+      "butter": 150,
+      "lemon_juice": 28,
+      "cayenne": 1,
+      "salt": 3
+    },
+    "recipe-12713": {
+      "flour": 435,
+      "butter": 160,
+      "water": {
+        "grams": 145,
+        "role": "main"
+      },
+      "egg": 100,
+      "minced_beef": 560,
+      "onion": 250,
+      "bell_pepper": 150,
+      "olive": 70,
+      "cumin": 7,
+      "smoked_paprika": 10,
+      "garlic": 15,
+      "tomato_puree": 29,
+      "salt": 8
+    },
+    "recipe-12133": {
+      "strawberry": 560,
+      "double_cream": 395,
+      "egg_white": 105,
+      "caster_sugar": 160,
+      "vanilla": 4
+    },
+    "recipe-7731": {
+      "strawberry": 520,
+      "double_cream": 450,
+      "custard": 470,
+      "sponge_cake": 320,
+      "meringue": 125,
+      "caster_sugar": 35,
+      "vanilla": 5
+    },
+    "recipe-13599": {
+      "chickpea": 485,
+      "onion": 125,
+      "parsley": 42,
+      "fresh_coriander": 37,
+      "garlic": 17,
+      "cumin": 7,
+      "ground_coriander": 7,
+      "egg": 52,
+      "flour": 34,
+      "cooking_oil": 33,
+      "salt": 7
+    },
+    "recipe-8425": {
+      "tomato": 400,
+      "cucumber": 310,
+      "lettuce": 180,
+      "pita": 140,
+      "radish": 100,
+      "red_onion": 75,
+      "parsley": 35,
+      "mint": 18,
+      "lemon_juice": 60,
+      "olive_oil": 62,
+      "sumac": 10,
+      "pomegranate_molasses": 22,
+      "salt": 6
+    },
+    "recipe-9081": {
+      "dried_black_bean": 490,
+      "pork_ribs": 535,
+      "pork": 325,
+      "sausage": 275,
+      "bacon": 145,
+      "onion": 240,
+      "garlic": 29,
+      "water": {
+        "grams": 1300,
+        "role": "main"
+      },
+      "cooking_oil": 26,
+      "bay_leaf": 1,
+      "black_pepper": 4
+    },
+    "recipe-12282": {
+      "pasta": 370,
+      "butter": 112,
+      "parmesan": 165,
+      "water": {
+        "grams": 205,
+        "role": "main"
+      },
+      "black_pepper": 3,
+      "salt": 3
+    },
+    "recipe-11559": {
+      "cod": 610,
+      "potato": 900,
+      "flour": 190,
+      "beer": 252,
+      "baking_powder": 8,
+      "cooking_oil": 79,
+      "salt": 10,
+      "lemon": {
+        "grams": 90,
+        "optional": true
+      }
+    },
+    "recipe-10419": {
+      "white_fish": 425,
+      "smoked_haddock": 225,
+      "salmon": 215,
+      "potato": 920,
+      "milk": 575,
+      "butter": 108,
+      "flour": 47,
+      "leek": 175,
+      "cheddar": 105,
+      "parsley": 22,
+      "bay_leaf": 0.6,
+      "salt": 6
+    },
+    "recipe-12047": {
+      "white_fish": 565,
+      "tortilla": 320,
+      "cabbage": 240,
+      "lime_juice": 55,
+      "soured_cream": 105,
+      "mayonnaise": 55,
+      "jalapeno": 18,
+      "fresh_coriander": 19,
+      "cooking_oil": 28,
+      "smoked_paprika": 8,
+      "garlic": 13,
+      "cumin": 5,
+      "salt": 7
+    },
+    "recipe-12817": {
+      "dried_white_bean": 535,
+      "duck_confit": 530,
+      "sausage": 435,
+      "pork": 265,
+      "chicken_stock": 1050,
+      "onion": 210,
+      "carrot": 190,
+      "garlic": 28,
+      "tomato_puree": 32,
+      "thyme": 8,
+      "bay_leaf": 0.8,
+      "breadcrumbs": 65,
+      "goose_fat": 31
+    },
+    "recipe-7851": {
+      "onion": 1090,
+      "beef_stock": 1410,
+      "butter": 74,
+      "white_wine": 210,
+      "flour": 23,
+      "baguette": 230,
+      "gruyere": 225,
+      "thyme": 7,
+      "bay_leaf": 0.6,
+      "salt": 7,
+      "black_pepper": 3
+    },
+    "recipe-12464": {
+      "bread": 295,
+      "egg": 162,
+      "milk": 205,
+      "caster_sugar": 28,
+      "butter": 45,
+      "vanilla": 6,
+      "cinnamon": 4,
+      "salt": 2,
+      "maple_syrup": {
+        "grams": 50,
+        "optional": true
+      }
+    },
+    "recipe-14431": {
+      "squid": 535,
+      "flour": 115,
+      "cornflour": 60,
+      "cooking_oil": 42,
+      "salt": 7,
+      "black_pepper": 3,
+      "lemon": {
+        "grams": 110,
+        "optional": true
+      }
+    },
+    "recipe-14410": {
+      "egg": 530,
+      "potato": 350,
+      "onion": 130,
+      "spinach": 165,
+      "parmesan": 65,
+      "olive_oil": 34,
+      "milk": 52,
+      "salt": 6,
+      "black_pepper": 3
+    },
+    "recipe-11360": {
+      "mixed_dried_fruit": 705,
+      "flour": 270,
+      "butter": 225,
+      "brown_sugar": 215,
+      "egg": 208,
+      "brandy": 95,
+      "ground_almond": 60,
+      "orange_zest": 15,
+      "mixed_spice": 8,
+      "baking_powder": 4,
+      "mixed_peel": 75
+    },
+    "recipe-10831": {
+      "potato": 395,
+      "tofu": 310,
+      "egg": 204,
+      "green_beans": 210,
+      "bean_sprouts": 175,
+      "cabbage": 220,
+      "cucumber": 195,
+      "peanut": 155,
+      "coconut_milk": 150,
+      "kecap_manis": 45,
+      "lime_juice": 50,
+      "garlic": 13,
+      "red_chilli": 16,
+      "tamarind": 19,
+      "cooking_oil": 27
+    },
+    "recipe-17208": {
+      "beef_short_rib": 910,
+      "soy_sauce": 112,
+      "pear": 215,
+      "onion": 145,
+      "garlic": 34,
+      "ginger": 18,
+      "brown_sugar": 54,
+      "sesame_oil": 31,
+      "spring_onion": 45,
+      "black_pepper": 4,
+      "sesame_seed": 9
+    },
+    "recipe-657": {
+      "puff_pastry": 505,
+      "ground_almond": 155,
+      "butter": 128,
+      "caster_sugar": 120,
+      "egg": 150,
+      "vanilla": 5,
+      "almond_extract": 2
+    },
+    "recipe-306": {
+      "baguette": 310,
+      "butter": 103,
+      "garlic": 23,
+      "parsley": 16,
+      "salt": 3
+    },
+    "recipe-1754": {
+      "tomato": 950,
+      "red_pepper": 200,
+      "cucumber": 220,
+      "bread": 93,
+      "olive_oil": 75,
+      "red_wine_vinegar": 42,
+      "garlic": 12,
+      "red_onion": 61,
+      "salt": 8
+    },
+    "recipe-1473": {
+      "flour": 270,
+      "butter": 143,
+      "brown_sugar": 125,
+      "molasses": 112,
+      "golden_syrup": 125,
+      "milk": 195,
+      "egg": 100,
+      "ginger": 16,
+      "cinnamon": 5,
+      "mixed_spice": 5,
+      "bicarbonate": 5,
+      "salt": 3
+    },
+    "recipe-2135": {
+      "flour": 345,
+      "butter": 125,
+      "brown_sugar": 145,
+      "golden_syrup": 106,
+      "egg": 55,
+      "ginger": 12,
+      "cinnamon": 5,
+      "bicarbonate": 5,
+      "salt": 3
+    },
+    "recipe-15244": {
+      "gooseberry": 480,
+      "double_cream": 275,
+      "greek_yogurt": 135,
+      "caster_sugar": 109,
+      "vanilla": 5,
+      "lemon_juice": 13
+    },
+    "recipe-1637": {
+      "oats": 375,
+      "almond": 85,
+      "pecan": 80,
+      "pumpkin_seed": 55,
+      "sunflower_seed": 50,
+      "maple_syrup": 105,
+      "cooking_oil": 58,
+      "dried_cranberry": 90,
+      "desiccated_coconut": 42,
+      "cinnamon": 5,
+      "salt": 4
+    },
+    "recipe-16908": {
+      "tomato": 535,
+      "cucumber": 330,
+      "red_onion": 105,
+      "feta": 240,
+      "olive": 140,
+      "olive_oil": 58,
+      "red_wine_vinegar": 26,
+      "dried_oregano": 5,
+      "salt": 4
+    },
+    "recipe-13393": {
+      "cabbage": 465,
+      "cucumber": 310,
+      "spring_onion": 90,
+      "spinach": 95,
+      "basil": 45,
+      "cashew": 95,
+      "olive_oil": 68,
+      "lemon_juice": 81,
+      "garlic": 15,
+      "nutritional_yeast": 28,
+      "salt": 6
+    },
+    "recipe-11523": {
+      "egg": 265,
+      "leek": 265,
+      "spinach": 295,
+      "olive_oil": 42,
+      "green_pea": 150,
+      "garlic": 16,
+      "cumin_seed": 7,
+      "fresh_coriander": 21,
+      "feta": 110,
+      "lemon_juice": 28,
+      "salt": 6
+    },
+    "recipe-16401": {
+      "avocado": 510,
+      "lime_juice": 55,
+      "fresh_coriander": 21,
+      "red_onion": 75,
+      "jalapeno": 20,
+      "tomato": 105,
+      "salt": 6
+    },
+    "recipe-10016": {
+      "gyoza_wrapper": 260,
+      "minced_pork": 470,
+      "cabbage": 285,
+      "spring_onion": 65,
+      "soy_sauce": 38,
+      "sesame_oil": 22,
+      "garlic": 18,
+      "ginger": 19,
+      "cooking_oil": 24,
+      "salt": 5
+    },
+    "recipe-10851": {
+      "chickpea": 270,
+      "lentil": 160,
+      "tomato": 560,
+      "lamb": 300,
+      "onion": 210,
+      "celery": 155,
+      "water": {
+        "grams": 1200,
+        "role": "main"
+      },
+      "pasta": 92,
+      "flour": 26,
+      "fresh_coriander": 24,
+      "ginger": 15,
+      "turmeric": 6,
+      "cinnamon": 3,
+      "black_pepper": 3,
+      "olive_oil": 32,
+      "salt": 9
+    },
+    "recipe-15228": {
+      "dried_chilli": 65,
+      "red_pepper": 235,
+      "garlic": 28,
+      "cumin_seed": 9,
+      "coriander_seed": 11,
+      "caraway": 8,
+      "olive_oil": 92,
+      "lemon_juice": 32,
+      "salt": 11
+    },
+    "recipe-11994": {
+      "potato": 675,
+      "onion": 85,
+      "butter": 40,
+      "cooking_oil": 35,
+      "salt": 8,
+      "black_pepper": 2
+    },
+    "recipe-11789": {
+      "chicken_breast": 645,
+      "pita": 350,
+      "greek_yogurt": 215,
+      "cucumber": 155,
+      "tomato": 180,
+      "red_onion": 100,
+      "lemon_juice": 51,
+      "olive_oil": 40,
+      "garlic": 21,
+      "dried_oregano": 10,
+      "mint": 17,
+      "salt": 8
+    },
+    "recipe-13598": {
+      "butter": 180,
+      "egg_yolk": 64,
+      "lemon_juice": 30,
+      "white_wine_vinegar": 11,
+      "water": {
+        "grams": 20,
+        "role": "main"
+      },
+      "cayenne": 0.6,
+      "salt": 3
+    },
+    "recipe-17207": {
+      "flour": 155,
+      "butter": 137,
+      "egg": 150,
+      "caster_sugar": 92,
+      "honey": 38,
+      "vanilla": 7,
+      "baking_powder": 5,
+      "salt": 2
+    },
+    "recipe-500": {
+      "bread_flour": 500,
+      "milk": 260,
+      "butter": 72,
+      "egg": 110,
+      "caster_sugar": 65,
+      "raisins": 140,
+      "mixed_peel": 75,
+      "yeast": 8,
+      "cinnamon": 7,
+      "mixed_spice": 7,
+      "salt": 8,
+      "flour": 55,
+      "water": {
+        "grams": 63,
+        "role": "main"
+      },
+      "apricot_jam": 52
+    },
+    "recipe-10813": {
+      "tortilla": 220,
+      "egg": 215,
+      "tomato": 420,
+      "black_bean": 255,
+      "onion": 120,
+      "jalapeno": 24,
+      "garlic": 15,
+      "cooking_oil": 29,
+      "fresh_coriander": 17,
+      "lime_juice": 32,
+      "avocado": {
+        "grams": 135,
+        "optional": true
+      }
+    },
+    "recipe-567": {
+      "chickpea": 520,
+      "tahini": 115,
+      "lemon_juice": 59,
+      "olive_oil": 33,
+      "garlic": 13,
+      "water": {
+        "grams": 77,
+        "role": "main"
+      },
+      "cumin": 4,
+      "salt": 6
+    },
+    "recipe-13190": {
+      "wholemeal_flour": 300,
+      "flour": 155,
+      "oats": 48,
+      "buttermilk": 405,
+      "bicarbonate": 7,
+      "salt": 7
+    },
+    "recipe-15929": {
+      "lamb": 765,
+      "potato": 750,
+      "onion": 270,
+      "carrot": 265,
+      "lamb_stock": 820,
+      "thyme": 9,
+      "bay_leaf": 0.7,
+      "parsley": 16,
+      "salt": 9,
+      "black_pepper": 3
+    },
+    "recipe-14101": {
+      "self_raising_flour": 270,
+      "suet": 116,
+      "milk": 155,
+      "raspberry_jam": 205,
+      "caster_sugar": 27,
+      "salt": 3
+    },
+    "recipe-12534": {
+      "flour": 225,
+      "butter": 115,
+      "caster_sugar": 28,
+      "egg": 52,
+      "water": {
+        "grams": 26,
+        "role": "main"
+      },
+      "raspberry_jam": 190,
+      "salt": 2
+    },
+    "recipe-10896": {
+      "long_grain_rice": 350,
+      "chicken_thigh": 470,
+      "andouille_sausage": 260,
+      "prawn": 275,
+      "onion": 170,
+      "green_pepper": 170,
+      "celery": 130,
+      "canned_tomato": 380,
+      "chicken_stock": 720,
+      "garlic": 17,
+      "cooking_oil": 32,
+      "smoked_paprika": 10,
+      "dried_thyme": 4,
+      "cayenne": 3,
+      "bay_leaf": 0.6,
+      "spring_onion": 40
+    },
+    "recipe-9264": {
+      "chicken_thigh": 885,
+      "scotch_bonnet": 33,
+      "spring_onion": 115,
+      "allspice": 15,
+      "thyme": 13,
+      "garlic": 29,
+      "ginger": 35,
+      "brown_sugar": 28,
+      "lime_juice": 59,
+      "soy_sauce": 28,
+      "cooking_oil": 34,
+      "cinnamon": 4,
+      "black_pepper": 5,
+      "salt": 8
+    },
+    "recipe-15124": {
+      "basmati_rice": 365,
+      "red_pepper": 320,
+      "tomato": 350,
+      "onion": 245,
+      "tomato_puree": 68,
+      "chicken_stock": 545,
+      "cooking_oil": {
+        "grams": 69,
+        "role": "seasoning"
+      },
+      "garlic": 19,
+      "ginger": 21,
+      "scotch_bonnet": 17,
+      "curry_powder": 9,
+      "dried_thyme": 3,
+      "bay_leaf": 0.7,
+      "salt": 7
+    },
+    "recipe-2062": {
+      "smoked_haddock": 435,
+      "long_grain_rice": 285,
+      "egg": 165,
+      "onion": 150,
+      "butter": 62,
+      "fish_stock": 530,
+      "curry_powder": 14,
+      "turmeric": 5,
+      "fresh_coriander": 19,
+      "lemon_juice": 39,
+      "salt": 5
+    },
+    "recipe-15250": {
+      "digestive_biscuit": 205,
+      "butter": 85,
+      "condensed_milk": 395,
+      "egg_yolk": 79,
+      "lime_juice": 135,
+      "lime_zest": 11,
+      "double_cream": 205
+    },
+    "recipe-9835": {
+      "chicken_thigh": 645,
+      "noodles": 390,
+      "coconut_milk": 630,
+      "chicken_stock": 660,
+      "thai_red_curry_paste": 75,
+      "turmeric": 8,
+      "curry_powder": 14,
+      "fish_sauce": 39,
+      "palm_sugar": 26,
+      "shallot": 110,
+      "pickled_mustard_greens": 100,
+      "lime_juice": 47,
+      "red_chilli": 17,
+      "cooking_oil": 33
+    },
+    "recipe-9857": {
+      "napa_cabbage": 990,
+      "daikon": 280,
+      "spring_onion": 105,
+      "salt": 29,
+      "gochugaru": 70,
+      "garlic": 39,
+      "ginger": 25,
+      "fish_sauce": 67,
+      "sugar": 17,
+      "glutinous_rice_flour": 23,
+      "water": {
+        "grams": 115,
+        "role": "main"
+      }
+    },
+    "recipe-12586": {
+      "chicken_wing": 830,
+      "cornflour": 150,
+      "cooking_oil": 65,
+      "gochujang": 74,
+      "soy_sauce": 39,
+      "honey": 68,
+      "rice_vinegar": 35,
+      "garlic": 29,
+      "ginger": 19,
+      "sesame_oil": 12,
+      "sesame_seed": 10,
+      "spring_onion": 30,
+      "salt": 6
+    },
+    "recipe-12091": {
+      "hot_dog": 325,
+      "mozzarella": 215,
+      "flour": 245,
+      "milk": 210,
+      "egg": 55,
+      "baking_powder": 10,
+      "caster_sugar": 34,
+      "panko": 140,
+      "cooking_oil": 49,
+      "salt": 5,
+      "ketchup": 55,
+      "mustard": 45,
+      "sugar": 28
+    },
+    "recipe-12506": {
+      "lamb": 750,
+      "basmati_rice": 405,
+      "yogurt": 205,
+      "onion": 320,
+      "water": {
+        "grams": 620,
+        "role": "main"
+      },
+      "ghee": 73,
+      "garlic": 25,
+      "ginger": 28,
+      "garam_masala": 17,
+      "cinnamon_stick": 8,
+      "cumin_seed": 8,
+      "cardamom_pod": 5,
+      "mint": 18,
+      "fresh_coriander": 21,
+      "saffron": 0.4,
+      "salt": 11
+    },
+    "recipe-8394": {
+      "lamb": 955,
+      "potato": 735,
+      "onion": 225,
+      "garlic": 39,
+      "lemon_juice": 83,
+      "olive_oil": 70,
+      "dried_oregano": 9,
+      "rosemary": 8,
+      "white_wine": 145,
+      "salt": 11,
+      "black_pepper": 4
+    },
+    "recipe-15800": {
+      "lamb": 730,
+      "onion": 250,
+      "greek_yogurt": 215,
+      "water": {
+        "grams": 245,
+        "role": "main"
+      },
+      "ghee": 53,
+      "chilli_powder": 16,
+      "garlic": 23,
+      "ginger": 29,
+      "ground_coriander": 10,
+      "cumin": 8,
+      "fennel_seed": 8,
+      "cinnamon_stick": 6,
+      "cardamom_pod": 5,
+      "black_cardamom": 3,
+      "salt": 9
+    },
+    "recipe-13834": {
+      "lamb": 685,
+      "olive_oil": 54,
+      "lemon_juice": 66,
+      "garlic": 26,
+      "dried_oregano": 12,
+      "red_wine_vinegar": 22,
+      "salt": 9,
+      "black_pepper": 4,
+      "pita": {
+        "grams": 245,
+        "optional": true
+      }
+    },
+    "recipe-16881": {
+      "lamb": 780,
+      "chickpea": 270,
+      "dried_apricot": 145,
+      "onion": 210,
+      "carrot": 225,
+      "chicken_stock": 480,
+      "canned_tomato": 300,
+      "olive_oil": 43,
+      "ginger": 22,
+      "garlic": 18,
+      "cinnamon": 7,
+      "cumin": 9,
+      "ground_coriander": 9,
+      "fresh_coriander": 20,
+      "salt": 9
+    },
+    "recipe-14827": {
+      "flour": 225,
+      "butter": 165,
+      "caster_sugar": 195,
+      "egg": 165,
+      "milk": 130,
+      "baking_powder": 8,
+      "vanilla": 7,
+      "icing_sugar": 235,
+      "cocoa_powder": 48,
+      "water": {
+        "grams": 175,
+        "role": "main"
+      },
+      "desiccated_coconut": 135,
+      "salt": 3
+    },
+    "recipe-2242": {
+      "lamb": 860,
+      "potato": 940,
+      "onion": 290,
+      "lamb_stock": 480,
+      "butter": 69,
+      "flour": 30,
+      "thyme": 8,
+      "bay_leaf": 0.6,
+      "salt": 9,
+      "black_pepper": 3
+    },
+    "recipe-16903": {
+      "lasagne_sheet": 320,
+      "minced_beef": 535,
+      "minced_pork": 215,
+      "canned_tomato": 640,
+      "milk": 625,
+      "onion": 170,
+      "carrot": 130,
+      "celery": 115,
+      "red_wine": 190,
+      "tomato_puree": 44,
+      "butter": 65,
+      "flour": 62,
+      "olive_oil": 38,
+      "parmesan": 125,
+      "mozzarella": 155,
+      "garlic": 20,
+      "salt": 11
+    },
+    "recipe-202": {
+      "chicken_breast": 620,
+      "lemon_juice": 93,
+      "chicken_stock": 240,
+      "butter": 45,
+      "garlic": 18,
+      "flour": 28,
+      "olive_oil": 31,
+      "lemon_zest": 8,
+      "parsley": 16,
+      "salt": 8,
+      "black_pepper": 2
+    },
+    "recipe-11471": {
+      "lemon_juice": 155,
+      "lemon_zest": 15,
+      "egg": 160,
+      "egg_yolk": 38,
+      "caster_sugar": 195,
+      "butter": 117,
+      "salt": 1
+    },
+    "recipe-16024": {
+      "butter": 188,
+      "caster_sugar": 212,
+      "egg": 155,
+      "self_raising_flour": 220,
+      "lemon_juice": 75,
+      "lemon_zest": 15,
+      "milk": 32,
+      "sugar": 85,
+      "salt": 2
+    },
+    "recipe-14216": {
+      "flour": 265,
+      "butter": 160,
+      "caster_sugar": 260,
+      "egg_yolk": 88,
+      "egg_white": 145,
+      "lemon_juice": 160,
+      "lemon_zest": 17,
+      "cornflour": 43,
+      "water": {
+        "grams": 345,
+        "role": "main"
+      },
+      "salt": 3
+    },
+    "recipe-7871": {
+      "double_cream": 525,
+      "caster_sugar": 145,
+      "lemon_juice": 76,
+      "lemon_zest": 6
+    },
+    "recipe-15786": {
+      "double_cream": 325,
+      "caster_sugar": 64,
+      "white_wine": 97,
+      "lemon_juice": 35,
+      "lemon_zest": 8
+    },
+    "recipe-14710": {
+      "shortcrust_pastry": 420,
+      "egg": 210,
+      "egg_yolk": 58,
+      "caster_sugar": 190,
+      "double_cream": 165,
+      "lemon_juice": 172,
+      "lemon_zest": 19
+    },
+    "recipe-6106": {
+      "red_lentil": 315,
+      "carrot": 255,
+      "leek": 205,
+      "onion": 120,
+      "vegetable_stock": 1150,
+      "olive_oil": 34,
+      "garlic": 16,
+      "cumin": 6,
+      "lemon_juice": 45,
+      "parsley": 14,
+      "salt": 6
+    },
+    "recipe-9356": {
+      "lobster": 410,
+      "bread": 240,
+      "mayonnaise": 85,
+      "lemon_juice": 27,
+      "celery": 68,
+      "butter": 42,
+      "chives": 13,
+      "black_pepper": 2,
+      "salt": 4
+    },
+    "recipe-10139": {
+      "beef": 625,
+      "red_onion": 275,
+      "tomato": 330,
+      "potato": 550,
+      "aji_amarillo_paste": 46,
+      "soy_sauce": 71,
+      "red_wine_vinegar": 57,
+      "garlic": 19,
+      "cooking_oil": 62,
+      "fresh_coriander": 21,
+      "black_pepper": 3
+    },
+    "recipe-270": {
+      "macaroni": 365,
+      "cheddar": 265,
+      "gruyere": 115,
+      "milk": 680,
+      "butter": 65,
+      "flour": 57,
+      "mustard": 21,
+      "breadcrumbs": 48,
+      "salt": 6
+    },
+    "recipe-448": {
+      "ground_almond": 155,
+      "icing_sugar": 160,
+      "egg_white": 105,
+      "caster_sugar": 132,
+      "dark_chocolate": 145,
+      "double_cream": 115,
+      "salt": 1
+    },
+    "recipe-782": {
+      "butter": 190,
+      "caster_sugar": 174,
+      "egg": 160,
+      "flour": 235,
+      "ground_almond": 45,
+      "baking_powder": 7,
+      "lemon_zest": 9,
+      "milk": 37,
+      "salt": 2
+    },
+    "recipe-1952": {
+      "urad_dal": 275,
+      "kidney_bean": 155,
+      "passata": 365,
+      "water": {
+        "grams": 985,
+        "role": "main"
+      },
+      "butter": 98,
+      "double_cream": 145,
+      "onion": 150,
+      "garlic": 25,
+      "ginger": 24,
+      "chilli_powder": 9,
+      "cumin": 6,
+      "garam_masala": 9,
+      "salt": 9
+    },
+    "recipe-14963": {
+      "potato": 430,
+      "paneer": 255,
+      "cornflour": 48,
+      "cooking_oil": 49,
+      "tomato": 470,
+      "onion": 230,
+      "cashew": 105,
+      "double_cream": 140,
+      "garlic": 19,
+      "ginger": 20,
+      "garam_masala": 11,
+      "cumin": 7,
+      "chilli_powder": 8,
+      "fresh_coriander": 15,
+      "salt": 9
+    },
+    "recipe-12117": {
+      "mango": 365,
+      "yogurt": 370,
+      "milk": 175,
+      "caster_sugar": 35,
+      "cardamom": 2,
+      "lime_juice": 19
+    },
+    "recipe-159": {
+      "glutinous_rice": 285,
+      "mango": 475,
+      "coconut_milk": 435,
+      "palm_sugar": 97,
+      "salt": 6,
+      "sesame_seed": 14
+    },
+    "recipe-395": {
+      "potato": 870,
+      "milk": 205,
+      "butter": 83,
+      "salt": 8,
+      "black_pepper": 2
+    },
+    "recipe-12483": {
+      "flour": 265,
+      "butter": 285,
+      "caster_sugar": 88,
+      "condensed_milk": 397,
+      "brown_sugar": 105,
+      "golden_syrup": 52,
+      "dark_chocolate": 240,
+      "salt": 4
+    },
+    "recipe-1772": {
+      "flour": 365,
+      "butter": 214,
+      "caster_sugar": 50,
+      "egg": 106,
+      "mincemeat": 525,
+      "orange_zest": 9,
+      "salt": 3
+    },
+    "recipe-86": {
+      "vegetable_stock": 1350,
+      "white_bean": 300,
+      "canned_tomato": 535,
+      "onion": 155,
+      "carrot": 175,
+      "celery": 130,
+      "courgette": 230,
+      "kale": 150,
+      "pasta": 145,
+      "garlic": 19,
+      "olive_oil": 42,
+      "parmesan": {
+        "grams": 55,
+        "optional": true
+      }
+    },
+    "recipe-13158": {
+      "chicken_stock": 1120,
+      "chicken_thigh": 330,
+      "cooked_rice": 295,
+      "miso": 79,
+      "ginger": 28,
+      "garlic": 12,
+      "spring_onion": 57,
+      "mushroom": 180,
+      "pak_choi": 200,
+      "soy_sauce": 22,
+      "sesame_oil": 11
+    },
+    "recipe-10125": {
+      "aubergine": 880,
+      "minced_lamb": 665,
+      "potato": 420,
+      "passata": 490,
+      "milk": 530,
+      "onion": 210,
+      "butter": 62,
+      "flour": 58,
+      "parmesan": 104,
+      "egg_yolk": 46,
+      "olive_oil": 73,
+      "garlic": 20,
+      "cinnamon": 5,
+      "dried_oregano": 6,
+      "salt": 11
+    },
+    "recipe-2057": {
+      "basmati_rice": 305,
+      "mixed_mushrooms": 445,
+      "vegetable_stock": 575,
+      "onion": 170,
+      "olive_oil": 31,
+      "butter": 39,
+      "garlic": 16,
+      "thyme": 9,
+      "parsley": 21,
+      "lemon_juice": 24,
+      "salt": 6
+    },
+    "recipe-724": {
+      "risotto_rice": 315,
+      "chestnut_mushroom": 455,
+      "dried_porcini": 25,
+      "vegetable_stock": 1060,
+      "white_wine": 150,
+      "parmesan": 115,
+      "onion": 155,
+      "butter": 74,
+      "olive_oil": 30,
+      "garlic": 12,
+      "parsley": 17,
+      "salt": 6
+    },
+    "recipe-11840": {
+      "bread_flour": 430,
+      "yogurt": 133,
+      "water": {
+        "grams": 170,
+        "role": "main"
+      },
+      "yeast": 7,
+      "caster_sugar": 13,
+      "salt": 8,
+      "ghee": 45,
+      "garlic": {
+        "grams": 15,
+        "optional": true
+      }
+    },
+    "recipe-10899": {
+      "long_grain_rice": 655,
+      "egg": 205,
+      "shallot": 125,
+      "chicken_breast": 220,
+      "prawn": 180,
+      "kecap_manis": 72,
+      "cooking_oil": 38,
+      "garlic": 21,
+      "red_chilli": 28,
+      "spring_onion": 40,
+      "shrimp_paste": 12,
+      "lime_juice": 24,
+      "cucumber": {
+        "grams": 130,
+        "optional": true
+      }
+    },
+    "recipe-11176": {
+      "spaghetti": 355,
+      "nduja": 155,
+      "canned_tomato": 580,
+      "onion": 110,
+      "garlic": 17,
+      "olive_oil": 27,
+      "pecorino": 68,
+      "basil": 12,
+      "salt": 5
+    },
+    "recipe-594": {
+      "new_potato": 765,
+      "mayonnaise": 147,
+      "mustard": 25,
+      "spring_onion": 67,
+      "apple_cider_vinegar": 23,
+      "parsley": 16,
+      "salt": 7,
+      "black_pepper": 2
+    },
+    "recipe-2573": {
+      "cream_cheese": 850,
+      "digestive_biscuit": 210,
+      "butter": 83,
+      "caster_sugar": 240,
+      "egg": 190,
+      "egg_yolk": 40,
+      "soured_cream": 230,
+      "flour": 27,
+      "vanilla": 9,
+      "lemon_juice": 30,
+      "lemon_zest": 9
+    },
+    "recipe-12830": {
+      "oats": 115,
+      "milk": 385,
+      "water": {
+        "grams": 135,
+        "role": "main"
+      },
+      "salt": 3
+    },
+    "recipe-8918": {
+      "oats": 185,
+      "flour": 167,
+      "raisins": 165,
+      "butter": 147,
+      "brown_sugar": 151,
+      "caster_sugar": 62,
+      "egg": 105,
+      "cinnamon": 5,
+      "bicarbonate": 4,
+      "salt": 3,
+      "vanilla": 6
+    },
+    "recipe-9267": {
+      "cooking_apple": 810,
+      "oats": 135,
+      "flour": 120,
+      "butter": 150,
+      "brown_sugar": 145,
+      "lemon_juice": 25,
+      "cinnamon": 6,
+      "salt": 2
+    },
+    "recipe-11152": {
+      "cabbage": 490,
+      "flour": 155,
+      "egg": 155,
+      "dashi_stock": 150,
+      "spring_onion": 52,
+      "bacon": 115,
+      "cooking_oil": 28,
+      "okonomiyaki_sauce": 65,
+      "mayonnaise": 55,
+      "bonito_flakes": {
+        "grams": 12,
+        "optional": true
+      }
+    },
+    "recipe-12594": {
+      "onion": 445,
+      "gram_flour": 168,
+      "water": {
+        "grams": 135,
+        "role": "main"
+      },
+      "turmeric": 5,
+      "chilli_powder": 5,
+      "cumin_seed": 6,
+      "fresh_coriander": 20,
+      "green_chilli": 17,
+      "baking_powder": 4,
+      "cooking_oil": 37,
+      "salt": 6
+    },
+    "recipe-16950": {
+      "veal": 900,
+      "white_wine": 230,
+      "beef_stock": 675,
+      "onion": 175,
+      "carrot": 170,
+      "celery": 155,
+      "tomato": 320,
+      "butter": 51,
+      "olive_oil": 30,
+      "flour": 39,
+      "garlic": 19,
+      "parsley": 24,
+      "lemon_zest": 13,
+      "bay_leaf": 0.6,
+      "salt": 9
+    },
+    "recipe-13486": {
+      "rice_noodle": 325,
+      "prawn": 360,
+      "bean_sprouts": 245,
+      "egg": 155,
+      "tofu": 170,
+      "tamarind": 54,
+      "fish_sauce": 57,
+      "palm_sugar": 51,
+      "cooking_oil": 44,
+      "shallot": 70,
+      "garlic": 17,
+      "spring_onion": 40,
+      "peanut": 75,
+      "lime": 105,
+      "chilli_flakes": {
+        "grams": 5,
+        "optional": true
+      }
+    },
+    "recipe-5424": {
+      "bread_flour": 535,
+      "egg": 220,
+      "butter": 178,
+      "caster_sugar": 157,
+      "water": {
+        "grams": 145,
+        "role": "main"
+      },
+      "milk": 90,
+      "yeast": 10,
+      "raisins": 175,
+      "mixed_peel": 105,
+      "honey": 26,
+      "vanilla": 8,
+      "orange_zest": 14,
+      "salt": 8
+    },
+    "recipe-12589": {
+      "double_cream": 445,
+      "milk": 225,
+      "caster_sugar": 83,
+      "gelatine": 7,
+      "vanilla_pod": 4,
+      "salt": 1
+    },
+    "recipe-9087": {
+      "tapioca_starch": 310,
+      "milk": 175,
+      "cooking_oil": 65,
+      "egg": 107,
+      "parmesan": 145,
+      "mozzarella": 105,
+      "salt": 7
+    },
+    "recipe-15126": {
+      "oats": 185,
+      "self_raising_flour": 190,
+      "butter": 146,
+      "golden_syrup": 177,
+      "molasses": 93,
+      "brown_sugar": 110,
+      "egg": 55,
+      "milk": 100,
+      "ginger": 15,
+      "mixed_spice": 5,
+      "salt": 3
+    },
+    "recipe-10429": {
+      "parsnip": 620,
+      "potato": 230,
+      "gruyere": 120,
+      "butter": 45,
+      "flour": 68,
+      "egg": 110,
+      "panko": 140,
+      "cooking_oil": 46,
+      "mustard": 16,
+      "parsley": 14,
+      "salt": 7
+    },
+    "recipe-559": {
+      "spaghetti": 355,
+      "asparagus": 230,
+      "green_pea": 175,
+      "courgette": 220,
+      "cherry_tomato": 205,
+      "parmesan": 95,
+      "olive_oil": 44,
+      "butter": 34,
+      "garlic": 16,
+      "lemon_juice": 32,
+      "basil": {
+        "grams": 18,
+        "role": "garnish"
+      },
+      "salt": 6
+    },
+    "recipe-11004": {
+      "puff_pastry": 450,
+      "milk": 540,
+      "egg_yolk": 132,
+      "caster_sugar": 260,
+      "flour": 43,
+      "water": {
+        "grams": 165,
+        "role": "main"
+      },
+      "cinnamon_stick": 7,
+      "lemon_zest": 12,
+      "salt": 2
+    },
+    "recipe-14498": {
+      "potato": 915,
+      "olive_oil": 65,
+      "canned_tomato": 510,
+      "onion": 145,
+      "garlic": 19,
+      "smoked_paprika": 14,
+      "chilli_powder": 6,
+      "red_wine_vinegar": 30,
+      "parsley": 17,
+      "salt": 9
+    },
+    "recipe-1196": {
+      "split_pea": 340,
+      "ham": 410,
+      "chicken_stock": 1290,
+      "onion": 185,
+      "carrot": 200,
+      "celery": 175,
+      "bay_leaf": 0.7,
+      "thyme": 6,
+      "black_pepper": 3,
+      "salt": 5
+    },
+    "recipe-12463": {
+      "peach": 865,
+      "flour": 232,
+      "butter": 115,
+      "milk": 178,
+      "caster_sugar": 173,
+      "lemon_juice": 27,
+      "baking_powder": 10,
+      "cinnamon": 5,
+      "salt": 3
+    },
+    "recipe-2191": {
+      "shortcrust_pastry": 370,
+      "pear": 605,
+      "ground_almond": 157,
+      "butter": 128,
+      "caster_sugar": 143,
+      "egg": 115,
+      "lemon_juice": 28,
+      "almond_extract": 3,
+      "salt": 2
+    },
+    "recipe-8528": {
+      "shortcrust_pastry": 350,
+      "pecan": 225,
+      "egg": 162,
+      "golden_syrup": 210,
+      "brown_sugar": 120,
+      "butter": 66,
+      "vanilla": 8,
+      "salt": 4
+    },
+    "recipe-10558": {
+      "duck": 1170,
+      "maltose": 75,
+      "water": {
+        "grams": 105,
+        "role": "main"
+      },
+      "rice_vinegar": 40,
+      "chinese_five_spice": 13,
+      "salt": 13,
+      "mandarin_pancake": 250,
+      "hoisin_sauce": 115,
+      "cucumber": 190,
+      "spring_onion": 77
+    },
+    "recipe-5130": {
+      "flour": 425,
+      "water": {
+        "grams": 273,
+        "role": "main"
+      },
+      "yeast": 6,
+      "salt": 9,
+      "olive_oil": 30,
+      "canned_tomato": 320,
+      "garlic": 11,
+      "mozzarella": 330,
+      "pepperoni": 195,
+      "dried_oregano": 6
+    },
+    "recipe-15419": {
+      "basil": 82,
+      "olive_oil": 132,
+      "pine_nut": 33,
+      "parmesan": 62,
+      "pecorino": 25,
+      "garlic": 11,
+      "salt": 4
+    },
+    "recipe-377": {
+      "spaghetti": 375,
+      "basil": 67,
+      "olive_oil": 108,
+      "pine_nut": 37,
+      "parmesan": 85,
+      "garlic": 11,
+      "salt": 5
+    },
+    "recipe-16402": {
+      "tomato": 530,
+      "red_onion": 136,
+      "jalapeno": 21,
+      "lime_juice": 58,
+      "fresh_coriander": 27,
+      "salt": 6
+    },
+    "recipe-16883": {
+      "chicken": 965,
+      "red_chilli": 58,
+      "garlic": 33,
+      "red_wine_vinegar": 58,
+      "lemon_juice": 67,
+      "olive_oil": 80,
+      "paprika": 16,
+      "dried_oregano": 8,
+      "salt": 11
+    },
+    "recipe-565": {
+      "bread_flour": 385,
+      "water": {
+        "grams": 242,
+        "role": "main"
+      },
+      "yeast": 6,
+      "olive_oil": 83,
+      "onion": 875,
+      "anchovy": 86,
+      "olive": 105,
+      "thyme": 8,
+      "salt": 8
+    },
+    "recipe-9276": {
+      "milk": 850,
+      "evaporated_milk": 310,
+      "caster_sugar": 145,
+      "pistachio": 115,
+      "cardamom": 4,
+      "rose_water": 15
+    },
+    "recipe-12946": {
+      "bread_flour": 420,
+      "water": {
+        "grams": 272,
+        "role": "main"
+      },
+      "yeast": 4,
+      "salt": 10,
+      "canned_tomato": 370,
+      "mozzarella": 335,
+      "olive_oil": 38,
+      "basil": 17
+    },
+    "recipe-10410": {
+      "pork": 1650,
+      "garlic": 45,
+      "fennel_seed": 23,
+      "rosemary": 22,
+      "sage": 15,
+      "lemon_zest": 23,
+      "chilli_flakes": 9,
+      "olive_oil": 35,
+      "salt": 26,
+      "black_pepper": 9
+    },
+    "recipe-12960": {
+      "wonton_wrapper": 285,
+      "minced_pork": 355,
+      "prawn": 260,
+      "spring_onion": 61,
+      "ginger": 24,
+      "soy_sauce": 35,
+      "sesame_oil": 18,
+      "oyster_sauce": 31,
+      "cornflour": 18,
+      "black_pepper": 3
+    },
+    "recipe-328": {
+      "pork": 630,
+      "flour": 62,
+      "egg": 108,
+      "breadcrumbs": 147,
+      "cooking_oil": 45,
+      "lemon": {
+        "grams": 90,
+        "optional": true
+      },
+      "salt": 8,
+      "black_pepper": 3
+    },
+    "recipe-9348": {
+      "pork": 840,
+      "onion": 250,
+      "red_wine_vinegar": 122,
+      "water": {
+        "grams": 250,
+        "role": "main"
+      },
+      "garlic": 38,
+      "ginger": 28,
+      "dried_chilli": 31,
+      "cumin": 9,
+      "ground_coriander": 10,
+      "turmeric": 5,
+      "black_pepper": 5,
+      "cinnamon": 4,
+      "clove": 2,
+      "cooking_oil": 43,
+      "salt": 10
+    },
+    "recipe-12906": {
+      "potato": 810,
+      "flour": 175,
+      "egg_yolk": 39,
+      "salt": 7,
+      "butter": 53,
+      "sage": 8,
+      "parmesan": 54
+    },
+    "recipe-9677": {
+      "potato": 880,
+      "cheese_curd": 285,
+      "beef_stock": 480,
+      "chicken_stock": 255,
+      "butter": 61,
+      "flour": 47,
+      "cooking_oil": 61,
+      "worcestershire": 22,
+      "salt": 8,
+      "black_pepper": 3
+    },
+    "recipe-13998": {
+      "prawn": 560,
+      "coconut_milk": 620,
+      "chicken_stock": 690,
+      "rice_noodle": 330,
+      "laksa_paste": 120,
+      "bean_sprouts": 170,
+      "fish_sauce": 38,
+      "lime_juice": 45,
+      "fresh_coriander": 16,
+      "spring_onion": 42,
+      "cooking_oil": 29
+    },
+    "recipe-16638": {
+      "prawn": 420,
+      "mayonnaise": 130,
+      "ketchup": 70,
+      "lettuce": 220,
+      "lemon_juice": 35,
+      "worcestershire": 12,
+      "cayenne": 1,
+      "black_pepper": 2
+    },
+    "recipe-9080": {
+      "prawn": 650,
+      "coconut_milk": 465,
+      "tomato": 425,
+      "red_pepper": 250,
+      "onion": 205,
+      "lime_juice": 69,
+      "garlic": 23,
+      "palm_oil": 43,
+      "fresh_coriander": 28,
+      "red_chilli": 22,
+      "salt": 8
+    },
+    "recipe-15942": {
+      "flour": 144,
+      "butter": 95,
+      "water": {
+        "grams": 235,
+        "role": "main"
+      },
+      "egg": 221,
+      "caster_sugar": 34,
+      "double_cream": 400,
+      "dark_chocolate": 195,
+      "milk": 95,
+      "salt": 3
+    },
+    "recipe-11671": {
+      "pork": 1450,
+      "apple_cider_vinegar": 130,
+      "apple_juice": 220,
+      "brown_sugar": 58,
+      "smoked_paprika": 22,
+      "cumin": 9,
+      "garlic_powder": 11,
+      "black_pepper": 7,
+      "salt": 17,
+      "barbecue_sauce": {
+        "grams": 145,
+        "optional": true
+      }
+    },
+    "recipe-528": {
+      "pumpkin": 345,
+      "flour": 285,
+      "cooking_oil": 105,
+      "brown_sugar": 193,
+      "egg": 105,
+      "baking_powder": 6,
+      "bicarbonate": 4,
+      "cinnamon": 9,
+      "ginger": 5,
+      "nutmeg": 2,
+      "salt": 5
+    },
+    "recipe-16414": {
+      "pumpkin": 540,
+      "shortcrust_pastry": 385,
+      "evaporated_milk": 325,
+      "egg": 158,
+      "brown_sugar": 142,
+      "cinnamon": 7,
+      "ginger": 4,
+      "nutmeg": 2,
+      "salt": 4
+    },
+    "recipe-6964": {
+      "shortcrust_pastry": 345,
+      "bacon": 225,
+      "egg": 205,
+      "double_cream": 355,
+      "milk": 100,
+      "nutmeg": 1,
+      "black_pepper": 3,
+      "salt": 4
+    },
+    "recipe-15004": {
+      "rabbit": 920,
+      "bacon": 130,
+      "onion": 210,
+      "carrot": 220,
+      "celery": 140,
+      "garlic": 22,
+      "chicken_stock": 650,
+      "white_wine": 240,
+      "butter": 45,
+      "flour": 33,
+      "thyme": 10,
+      "bay_leaf": 0.7,
+      "salt": 10,
+      "black_pepper": 3
+    },
+    "recipe-10427": {
+      "yogurt": 360,
+      "cucumber": 245,
+      "mint": 23,
+      "cumin": 6,
+      "fresh_coriander": 18,
+      "lime_juice": 27,
+      "salt": 4
+    },
+    "recipe-15402": {
+      "shortcrust_pastry": 360,
+      "ground_almond": 165,
+      "butter": 140,
+      "caster_sugar": 145,
+      "egg": 115,
+      "raspberry_jam": 165,
+      "raspberry": 100,
+      "almond_extract": 4,
+      "almond": 35
+    },
+    "recipe-1187": {
+      "aubergine": 500,
+      "courgette": 425,
+      "tomato": 670,
+      "red_pepper": 275,
+      "onion": 175,
+      "olive_oil": 79,
+      "garlic": 21,
+      "basil": 18,
+      "thyme": 8,
+      "salt": 9
+    },
+    "recipe-16856": {
+      "flour": 305,
+      "cocoa_powder": 22,
+      "buttermilk": 257,
+      "cooking_oil": 190,
+      "caster_sugar": 272,
+      "egg": 158,
+      "vanilla": 8,
+      "bicarbonate": 6,
+      "white_wine_vinegar": 13,
+      "food_colouring": 16,
+      "cream_cheese": 350,
+      "butter": 125,
+      "icing_sugar": 260,
+      "salt": 5
+    },
+    "recipe-14106": {
+      "rhubarb": 790,
+      "caster_sugar": 135,
+      "flour": 210,
+      "butter": 145,
+      "brown_sugar": 105,
+      "oats": 65,
+      "cornflour": 19,
+      "vanilla": 5,
+      "salt": 3
+    },
+    "recipe-14496": {
+      "pudding_rice": 140,
+      "milk": 760,
+      "double_cream": 145,
+      "caster_sugar": 82,
+      "butter": 25,
+      "vanilla": 5,
+      "nutmeg": 1,
+      "salt": 2
+    },
+    "recipe-15968": {
+      "beef": 1150,
+      "mustard_powder": 10,
+      "salt": 14,
+      "black_pepper": 6,
+      "cooking_oil": 26,
+      "onion": 220,
+      "carrot": 205,
+      "beef_stock": 360,
+      "flour": 26,
+      "thyme": 9
+    },
+    "recipe-13342": {
+      "chicken": 1180,
+      "butter": 67,
+      "lemon": 124,
+      "garlic": 29,
+      "rosemary": 13,
+      "thyme": 10,
+      "salt": 13,
+      "black_pepper": 6
+    },
+    "recipe-11843": {
+      "dark_chocolate": 260,
+      "milk_chocolate": 145,
+      "butter": 95,
+      "golden_syrup": 76,
+      "digestive_biscuit": 180,
+      "marshmallow": 155,
+      "raisins": {
+        "grams": 60,
+        "optional": true
+      }
+    },
+    "recipe-7756": {
+      "bread_flour": 515,
+      "water": {
+        "grams": 410,
+        "role": "main"
+      },
+      "olive_oil": 79,
+      "yeast": 6,
+      "salt": 13,
+      "rosemary": 14,
+      "thyme": 9
+    },
+    "recipe-12116": {
+      "spinach": 690,
+      "paneer": 345,
+      "onion": 185,
+      "tomato": 145,
+      "ghee": 44,
+      "garlic": 23,
+      "ginger": 23,
+      "green_chilli": 15,
+      "cumin": 7,
+      "turmeric": 5,
+      "garam_masala": 8,
+      "lemon_juice": 31,
+      "salt": 8
+    },
+    "recipe-13618": {
+      "sushi_rice": 305,
+      "water": {
+        "grams": 375,
+        "role": "main"
+      },
+      "salmon": 275,
+      "cucumber": 175,
+      "nori": 26,
+      "rice_vinegar": 62,
+      "caster_sugar": 27,
+      "salt": 6,
+      "wasabi": {
+        "grams": 13,
+        "optional": true
+      },
+      "soy_sauce": {
+        "grams": 40,
+        "optional": true
+      }
+    },
+    "recipe-11079": {
+      "salmon": 410,
+      "potato": 525,
+      "egg": 105,
+      "breadcrumbs": 135,
+      "flour": 55,
+      "dill": 24,
+      "lemon_zest": 11,
+      "butter": 39,
+      "cooking_oil": 36,
+      "salt": 7,
+      "black_pepper": 3
+    },
+    "recipe-16416": {
+      "salmon": 680,
+      "puff_pastry": 440,
+      "spinach": 255,
+      "chestnut_mushroom": 220,
+      "cream_cheese": 145,
+      "shallot": 95,
+      "butter": 42,
+      "lemon_juice": 31,
+      "dill": 19,
+      "egg": 56,
+      "salt": 7
+    },
+    "recipe-2269": {
+      "salmon": 780,
+      "salt": {
+        "grams": 85,
+        "role": "process"
+      },
+      "brown_sugar": {
+        "grams": 70,
+        "role": "process"
+      },
+      "dill": 42,
+      "black_pepper": 6,
+      "lemon_zest": 13
+    },
+    "recipe-10807": {
+      "parsley": 66,
+      "basil": 24,
+      "mint": 18,
+      "anchovy": 19,
+      "caper": 35,
+      "garlic": 10,
+      "mustard": 14,
+      "olive_oil": 111,
+      "red_wine_vinegar": 38
+    },
+    "recipe-15222": {
+      "potato": 555,
+      "green_pea": 185,
+      "onion": 135,
+      "flour": 275,
+      "water": {
+        "grams": 126,
+        "role": "main"
+      },
+      "cooking_oil": 76,
+      "garlic": 15,
+      "ginger": 19,
+      "green_chilli": 23,
+      "ground_coriander": 9,
+      "cumin_seed": 7,
+      "garam_masala": 8,
+      "fresh_coriander": 20,
+      "salt": 9
+    },
+    "recipe-11705": {
+      "flour": 375,
+      "water": {
+        "grams": 195,
+        "role": "main"
+      },
+      "egg": 57,
+      "butter": 66,
+      "sauerkraut": 520,
+      "mushroom": 325,
+      "onion": 220,
+      "soured_cream": {
+        "grams": 115,
+        "optional": true
+      },
+      "salt": 8,
+      "black_pepper": 4
+    },
+    "recipe-1684": {
+      "sausage": 550,
+      "puff_pastry": 420,
+      "onion": 95,
+      "breadcrumbs": 46,
+      "egg": 90,
+      "sage": 11,
+      "mustard": 19,
+      "black_pepper": 3
+    },
+    "recipe-7850": {
+      "lamb": 480,
+      "barley": 148,
+      "carrot": 230,
+      "leek": 190,
+      "celery": 135,
+      "swede": 260,
+      "cabbage": 220,
+      "lamb_stock": 1300,
+      "onion": 175,
+      "thyme": 8,
+      "bay_leaf": 0.7,
+      "parsley": 17,
+      "black_pepper": 4,
+      "salt": 9
+    },
+    "recipe-1307": {
+      "egg": 315,
+      "sausage": 450,
+      "breadcrumbs": 120,
+      "flour": 62,
+      "cooking_oil": 46,
+      "mustard_powder": 7,
+      "parsley": 17,
+      "black_pepper": 3
+    },
+    "recipe-13806": {
+      "pasta": 345,
+      "mussel": 310,
+      "prawn": 280,
+      "squid": 230,
+      "canned_tomato": 580,
+      "white_wine": 190,
+      "olive_oil": 45,
+      "garlic": 24,
+      "shallot": 100,
+      "chilli_flakes": 4,
+      "parsley": 22,
+      "salt": 7
+    },
+    "recipe-9588": {
+      "paella_rice": 345,
+      "mussel": 355,
+      "prawn": 315,
+      "monkfish": 230,
+      "fish_stock": 960,
+      "tomato": 270,
+      "red_pepper": 190,
+      "olive_oil": 59,
+      "garlic": 23,
+      "smoked_paprika": 10,
+      "saffron": 0.4,
+      "parsley": 17,
+      "salt": 8,
+      "lemon": {
+        "grams": 120,
+        "optional": true
+      }
+    },
+    "recipe-16419": {
+      "oats": 235,
+      "flour": 90,
+      "butter": 61,
+      "water": {
+        "grams": 132,
+        "role": "main"
+      },
+      "pumpkin_seed": 38,
+      "sesame_seed": 31,
+      "sunflower_seed": 36,
+      "bicarbonate": 3,
+      "salt": 5
+    },
+    "recipe-905": {
+      "bread_flour": 385,
+      "milk": 225,
+      "butter": 88,
+      "caster_sugar": 67,
+      "raisins": 280,
+      "yeast": 7,
+      "salt": 6
+    },
+    "recipe-16233": {
+      "seville_orange": 955,
+      "sugar": 1640,
+      "water": {
+        "grams": 1840,
+        "role": "main"
+      },
+      "lemon_juice": 69
+    },
+    "recipe-16209": {
+      "cherry_tomato": 630,
+      "egg": 255,
+      "red_onion": 155,
+      "red_pepper": 190,
+      "olive_oil": 31,
+      "red_chilli": 16,
+      "garlic": 15,
+      "caster_sugar": 6,
+      "fresh_coriander": 19,
+      "cumin": 6,
+      "paprika": 8,
+      "salt": 7
+    },
+    "recipe-12788": {
+      "minced_lamb": 655,
+      "potato": 935,
+      "lamb_stock": 490,
+      "carrot": 225,
+      "onion": 205,
+      "green_pea": 155,
+      "butter": 85,
+      "milk": 157,
+      "tomato_puree": 43,
+      "flour": 33,
+      "worcestershire": 23,
+      "rosemary": 7,
+      "salt": 9
+    },
+    "recipe-6984": {
+      "flour": 250,
+      "butter": 174,
+      "caster_sugar": 83,
+      "rice_flour": 45,
+      "salt": 3
+    },
+    "recipe-922": {
+      "rice_noodle": 345,
+      "prawn": 270,
+      "char_siu": 225,
+      "egg": 153,
+      "cabbage": 225,
+      "red_pepper": 185,
+      "bean_sprouts": 177,
+      "spring_onion": 53,
+      "curry_powder": 24,
+      "soy_sauce": 52,
+      "garlic": 19,
+      "ginger": 21,
+      "cooking_oil": 39
+    },
+    "recipe-11035": {
+      "minced_beef": 675,
+      "burger_bun": 340,
+      "canned_tomato": 480,
+      "onion": 173,
+      "green_pepper": 158,
+      "ketchup": 95,
+      "worcestershire": 22,
+      "mustard": 17,
+      "brown_sugar": 31,
+      "garlic": 14,
+      "cooking_oil": 22,
+      "salt": 7
+    },
+    "recipe-15927": {
+      "soba": 320,
+      "edamame": 290,
+      "cucumber": 245,
+      "carrot": 170,
+      "spring_onion": 55,
+      "soy_sauce": 51,
+      "rice_vinegar": 47,
+      "sesame_oil": 29,
+      "mirin": 31,
+      "sesame_seed": 15,
+      "ginger": 18
+    },
+    "recipe-10555": {
+      "bread_flour": 495,
+      "water": {
+        "grams": 301,
+        "role": "main"
+      },
+      "butter": 43,
+      "yeast": 7,
+      "brown_sugar": 33,
+      "salt": 15,
+      "bicarbonate": {
+        "grams": 75,
+        "role": "process"
+      }
+    },
+    "recipe-9879": {
+      "bread_flour": 485,
+      "water": {
+        "grams": 358,
+        "role": "main"
+      },
+      "sourdough_starter": 112,
+      "salt": 11
+    },
+    "recipe-780": {
+      "chicken_thigh": 880,
+      "buttermilk": 485,
+      "flour": 250,
+      "cornflour": 58,
+      "paprika": 14,
+      "cayenne": 8,
+      "garlic_powder": 10,
+      "onion_powder": 9,
+      "white_pepper": 5,
+      "dried_thyme": 6,
+      "cooking_oil": 74,
+      "salt": 15
+    },
+    "recipe-11054": {
+      "spaghetti": 375,
+      "minced_beef": 620,
+      "pancetta": 103,
+      "onion": 165,
+      "celery": 122,
+      "carrot": 156,
+      "passata": 555,
+      "milk": 155,
+      "red_wine": 195,
+      "tomato_puree": 47,
+      "olive_oil": 36,
+      "parmesan": 83,
+      "salt": 8
+    },
+    "recipe-1547": {
+      "spaghetti": 365,
+      "guanciale": 185,
+      "egg_yolk": 99,
+      "egg": 55,
+      "pecorino": 127,
+      "black_pepper": 8,
+      "water": {
+        "grams": 125,
+        "role": "main"
+      }
+    },
+    "recipe-1071": {
+      "spaghetti": 360,
+      "canned_tomato": 650,
+      "olive": 130,
+      "anchovy": 29,
+      "caper": 44,
+      "garlic": 21,
+      "olive_oil": 51,
+      "chilli_flakes": 5,
+      "parsley": 15,
+      "salt": 3
+    },
+    "recipe-13939": {
+      "spinach": 790,
+      "feta": 295,
+      "filo_pastry": 390,
+      "egg": 155,
+      "leek": 185,
+      "spring_onion": 85,
+      "olive_oil": 112,
+      "dill": 31,
+      "parsley": 24,
+      "lemon_juice": 29,
+      "black_pepper": 3
+    },
+    "recipe-9818": {
+      "potato": 740,
+      "egg": 370,
+      "onion": 190,
+      "olive_oil": 118,
+      "salt": 9
+    },
+    "recipe-1592": {
+      "kidney_bean": 485,
+      "black_bean": 260,
+      "breadcrumbs": 110,
+      "egg": 53,
+      "onion": 120,
+      "lime_juice": 30,
+      "cumin": 8,
+      "smoked_paprika": 9,
+      "chilli_powder": 8,
+      "fresh_coriander": 22,
+      "cooking_oil": 32,
+      "salt": 7,
+      "burger_bun": {
+        "grams": 280,
+        "optional": true
+      }
+    },
+    "recipe-14954": {
+      "self_raising_flour": 285,
+      "suet": 129,
+      "currant": 160,
+      "caster_sugar": 105,
+      "milk": 205,
+      "lemon_zest": 10,
+      "salt": 4
+    },
+    "recipe-476": {
+      "spring_roll_wrapper": 300,
+      "cabbage": 330,
+      "carrot": 185,
+      "mushroom": 170,
+      "bean_sprouts": 200,
+      "pork": 265,
+      "soy_sauce": 48,
+      "sesame_oil": 19,
+      "ginger": 21,
+      "garlic": 16,
+      "cooking_oil": 52
+    },
+    "recipe-9743": {
+      "flour": 435,
+      "water": {
+        "grams": 215,
+        "role": "main"
+      },
+      "milk": 45,
+      "caster_sugar": 47,
+      "yeast": 7,
+      "cooking_oil": 37,
+      "baking_powder": 7,
+      "salt": 5
+    },
+    "recipe-2": {
+      "pork_ribs": 1220,
+      "ketchup": 125,
+      "soy_sauce": 61,
+      "honey": 105,
+      "brown_sugar": 45,
+      "apple_cider_vinegar": 64,
+      "garlic": 22,
+      "smoked_paprika": 17,
+      "salt": 9,
+      "black_pepper": 5
+    },
+    "recipe-13788": {
+      "date": 245,
+      "water": {
+        "grams": 226,
+        "role": "main"
+      },
+      "self_raising_flour": 225,
+      "butter": 172,
+      "egg": 105,
+      "brown_sugar": 270,
+      "double_cream": 215,
+      "molasses": 43,
+      "bicarbonate": 5,
+      "vanilla": 7,
+      "salt": 3
+    },
+    "recipe-17100": {
+      "bread_flour": 515,
+      "milk": 265,
+      "butter": 232,
+      "caster_sugar": 126,
+      "raisins": 188,
+      "mixed_peel": 113,
+      "marzipan": 285,
+      "rum": 73,
+      "almond": 85,
+      "egg": 110,
+      "yeast": 9,
+      "lemon_zest": 13,
+      "cardamom": 7,
+      "icing_sugar": 75,
+      "salt": 7
+    },
+    "recipe-15339": {
+      "strawberry": 610,
+      "water": {
+        "grams": 270,
+        "role": "main"
+      },
+      "caster_sugar": 123,
+      "lemon_juice": 44
+    },
+    "recipe-1228": {
+      "strawberry": 470,
+      "double_cream": 370,
+      "milk": 245,
+      "caster_sugar": 155,
+      "egg_yolk": 76,
+      "lemon_juice": 26,
+      "vanilla": 5
+    },
+    "recipe-13917": {
+      "strawberry": 665,
+      "caster_sugar": 150,
+      "water": {
+        "grams": 135,
+        "role": "main"
+      },
+      "lemon_juice": 48
+    },
+    "recipe-9330": {
+      "bell_pepper": 860,
+      "minced_beef": 510,
+      "cooked_rice": 295,
+      "canned_tomato": 485,
+      "onion": 180,
+      "mozzarella": 170,
+      "olive_oil": 38,
+      "garlic": 18,
+      "dried_oregano": 6,
+      "salt": 8,
+      "black_pepper": 3
+    },
+    "recipe-2874": {
+      "chicken_breast": 615,
+      "pineapple": 330,
+      "red_pepper": 240,
+      "onion": 175,
+      "ketchup": 102,
+      "rice_vinegar": 94,
+      "brown_sugar": 81,
+      "soy_sauce": 37,
+      "cornflour": 88,
+      "egg": 60,
+      "cooking_oil": 49,
+      "garlic": 15
+    },
+    "recipe-7564": {
+      "egg": 205,
+      "caster_sugar": 136,
+      "flour": 123,
+      "strawberry_jam": 215,
+      "vanilla": 6,
+      "salt": 2
+    },
+    "recipe-16668": {
+      "parsley": 210,
+      "bulgur": 60,
+      "tomato": 260,
+      "mint": 29,
+      "spring_onion": 69,
+      "lemon_juice": 73,
+      "olive_oil": 62,
+      "salt": 6
+    },
+    "recipe-15148": {
+      "chicken_thigh": 865,
+      "yogurt": 275,
+      "lemon_juice": 75,
+      "cooking_oil": 35,
+      "ginger": 28,
+      "garlic": 31,
+      "chilli_powder": 22,
+      "garam_masala": 13,
+      "cumin": 9,
+      "ground_coriander": 8,
+      "turmeric": 6,
+      "salt": 12
+    },
+    "recipe-15067": {
+      "fish_roe": 105,
+      "bread": 165,
+      "olive_oil": 155,
+      "lemon_juice": 64,
+      "onion": 58,
+      "water": {
+        "grams": 62,
+        "role": "main"
+      }
+    },
+    "recipe-12636": {
+      "red_lentil": 310,
+      "water": {
+        "grams": 970,
+        "role": "main"
+      },
+      "ghee": 55,
+      "onion": 190,
+      "tomato": 255,
+      "garlic": 25,
+      "ginger": 21,
+      "cumin_seed": 11,
+      "turmeric": 6,
+      "dried_chilli": 9,
+      "garam_masala": 8,
+      "fresh_coriander": 20,
+      "salt": 9
+    },
+    "recipe-10481": {
+      "apple": 880,
+      "puff_pastry": 315,
+      "caster_sugar": 155,
+      "butter": 88,
+      "lemon_juice": 19,
+      "salt": 2
+    },
+    "recipe-11515": {
+      "squid": 570,
+      "flour": 138,
+      "cornflour": 52,
+      "water": {
+        "grams": 265,
+        "role": "main"
+      },
+      "egg_yolk": 35,
+      "cooking_oil": 58,
+      "salt": 7,
+      "lime": {
+        "grams": 70,
+        "optional": true
+      }
+    },
+    "recipe-8784": {
+      "chicken_breast": 665,
+      "soy_sauce": 95,
+      "mirin": 85,
+      "sake": 70,
+      "brown_sugar": 48,
+      "ginger": 19,
+      "spring_onion": 115,
+      "cooking_oil": 23
+    },
+    "recipe-11342": {
+      "salmon": 590,
+      "soy_sauce": 88,
+      "mirin": 90,
+      "sake": 68,
+      "sugar": 44,
+      "ginger": 17,
+      "cooking_oil": 21,
+      "sesame_seed": 12,
+      "spring_onion": 32
+    },
+    "recipe-14560": {
+      "chicken_breast": 605,
+      "coconut_milk": 620,
+      "thai_green_curry_paste": 95,
+      "thai_aubergine": 235,
+      "green_beans": 190,
+      "fish_sauce": 45,
+      "palm_sugar": 29,
+      "lime_leaf": 5,
+      "thai_basil": 26,
+      "cooking_oil": 23
+    },
+    "recipe-11920": {
+      "chicken_thigh": 660,
+      "coconut_milk": 605,
+      "thai_red_curry_paste": 91,
+      "bamboo_shoot": 170,
+      "red_pepper": 210,
+      "fish_sauce": 46,
+      "palm_sugar": 29,
+      "lime_leaf": 5,
+      "thai_basil": 24,
+      "cooking_oil": 22
+    },
+    "recipe-16880": {
+      "mascarpone": 525,
+      "double_cream": 305,
+      "coffee": 310,
+      "sponge_finger": 275,
+      "caster_sugar": 112,
+      "marsala": 68,
+      "cocoa_powder": 28
+    },
+    "recipe-880": {
+      "sausage": 590,
+      "flour": 230,
+      "milk": 390,
+      "egg": 160,
+      "cooking_oil": 62,
+      "salt": 5,
+      "black_pepper": 3
+    },
+    "recipe-889": {
+      "chicken_stock": 1120,
+      "prawn": 480,
+      "mushroom": 240,
+      "lemongrass": 55,
+      "galangal": 38,
+      "lime_leaf": 8,
+      "lime_juice": 108,
+      "fish_sauce": 68,
+      "red_chilli": 25,
+      "fresh_coriander": 18,
+      "roasted_chilli_paste": 32,
+      "caster_sugar": 12
+    },
+    "recipe-15930": {
+      "tomato": 720,
+      "egg": 220,
+      "olive_oil": 38,
+      "garlic": 20,
+      "basil": 18,
+      "parmesan": 65,
+      "salt": 7,
+      "black_pepper": 3
+    },
+    "recipe-2035": {
+      "tomato": 955,
+      "white_wine_vinegar": 155,
+      "brown_sugar": 118,
+      "onion": 120,
+      "tomato_puree": 95,
+      "garlic": 15,
+      "ground_coriander": 5,
+      "allspice": 4,
+      "clove": 0.8,
+      "salt": 9,
+      "black_pepper": 4
+    },
+    "recipe-15394": {
+      "tomato": 980,
+      "vegetable_stock": 640,
+      "onion": 190,
+      "carrot": 155,
+      "olive_oil": 43,
+      "garlic": 19,
+      "basil": 24,
+      "tomato_puree": 40,
+      "salt": 8,
+      "black_pepper": 3
+    },
+    "recipe-298": {
+      "egg_white": 155,
+      "caster_sugar": 276,
+      "cornflour": 12,
+      "white_wine_vinegar": 14,
+      "double_cream": 430,
+      "mango": 350,
+      "pineapple": 255,
+      "passion_fruit": 150,
+      "desiccated_coconut": 45,
+      "vanilla": 7
+    },
+    "recipe-3274": {
+      "greek_yogurt": 455,
+      "cucumber": 300,
+      "olive_oil": 36,
+      "garlic": 15,
+      "lemon_juice": 32,
+      "dill": 14,
+      "salt": 5
+    },
+    "recipe-5740": {
+      "lamb": 735,
+      "long_grain_rice": 425,
+      "carrot": 608,
+      "onion": 235,
+      "water": {
+        "grams": 720,
+        "role": "main"
+      },
+      "cooking_oil": 115,
+      "garlic": 45,
+      "cumin_seed": 11,
+      "barberry": {
+        "grams": 33,
+        "optional": true
+      },
+      "salt": 12,
+      "black_pepper": 4
+    },
+    "recipe-16910": {
+      "milk": 335,
+      "double_cream": 420,
+      "egg_yolk": 102,
+      "caster_sugar": 158,
+      "vanilla_pod": 6,
+      "salt": 2
+    },
+    "recipe-11584": {
+      "oats": 260,
+      "lentil": 315,
+      "mushroom": 245,
+      "onion": 205,
+      "carrot": 160,
+      "vegetable_stock": 485,
+      "sunflower_seed": 65,
+      "cooking_oil": 44,
+      "ground_coriander": 9,
+      "allspice": 6,
+      "nutmeg": 4,
+      "white_pepper": 6,
+      "salt": 8
+    },
+    "recipe-1605": {
+      "basmati_rice": 360,
+      "cauliflower": 295,
+      "carrot": 205,
+      "green_beans": 185,
+      "potato": 285,
+      "onion": 300,
+      "vegetable_stock": 635,
+      "yogurt": 170,
+      "ghee": 58,
+      "ginger": 26,
+      "garlic": 19,
+      "garam_masala": 17,
+      "cumin_seed": 8,
+      "saffron": 0.3,
+      "mint": 17,
+      "fresh_coriander": 19,
+      "salt": 9
+    },
+    "recipe-12933": {
+      "chickpea": 355,
+      "carrot": 310,
+      "courgette": 275,
+      "sweet_potato": 320,
+      "onion": 220,
+      "canned_tomato": 510,
+      "vegetable_stock": 430,
+      "dried_apricot": 125,
+      "olive_oil": 44,
+      "garlic": 21,
+      "ginger": 19,
+      "cumin": 9,
+      "cinnamon": 7,
+      "ground_coriander": 8,
+      "fresh_coriander": 23,
+      "salt": 9
+    },
+    "recipe-10834": {
+      "black_bean": 465,
+      "mushroom": 300,
+      "beetroot": 185,
+      "quinoa": 155,
+      "oats": 105,
+      "onion": 130,
+      "egg": 55,
+      "olive_oil": 34,
+      "garlic": 14,
+      "smoked_paprika": 9,
+      "salt": 7,
+      "burger_bun": {
+        "grams": 295,
+        "optional": true
+      }
+    },
+    "recipe-271": {
+      "leek": 485,
+      "potato": 520,
+      "chicken_stock": 920,
+      "double_cream": 225,
+      "milk": 180,
+      "butter": 62,
+      "chives": 19,
+      "salt": 8,
+      "white_pepper": 3
+    },
+    "recipe-16757": {
+      "butter": 215,
+      "caster_sugar": 205,
+      "self_raising_flour": 220,
+      "egg": 207,
+      "raspberry_jam": 185,
+      "double_cream": 205,
+      "vanilla": 7,
+      "icing_sugar": 28,
+      "salt": 2
+    },
+    "recipe-9418": {
+      "pork": 760,
+      "coconut_water": 510,
+      "fish_sauce": 79,
+      "sugar": 92,
+      "shallot": 125,
+      "garlic": 22,
+      "red_chilli": 19,
+      "egg": 215,
+      "black_pepper": 5
+    },
+    "recipe-8079": {
+      "rice_paper": 120,
+      "prawn": 390,
+      "rice_noodle": 225,
+      "lettuce": 185,
+      "cucumber": 190,
+      "carrot": 170,
+      "mint": 29,
+      "fresh_coriander": 24,
+      "lime_juice": 50,
+      "fish_sauce": 35,
+      "caster_sugar": 26,
+      "garlic": 13,
+      "red_chilli": 16
+    },
+    "recipe-10769": {
+      "flour": 255,
+      "milk": 360,
+      "egg": 155,
+      "butter": 87,
+      "caster_sugar": 36,
+      "baking_powder": 11,
+      "vanilla": 6,
+      "salt": 4
+    },
+    "recipe-10568": {
+      "lettuce": 535,
+      "blue_cheese": 165,
+      "buttermilk": 100,
+      "mayonnaise": 96,
+      "soured_cream": 80,
+      "bacon": 125,
+      "tomato": 200,
+      "chives": 17,
+      "lemon_juice": 27,
+      "black_pepper": 4
+    },
+    "recipe-14797": {
+      "flour": 270,
+      "butter": 135,
+      "currant": 105,
+      "caster_sugar": 87,
+      "egg": 59,
+      "milk": 37,
+      "mixed_spice": 6,
+      "baking_powder": 6,
+      "salt": 3
+    },
+    "recipe-10141": {
+      "white_chocolate": 245,
+      "butter": 178,
+      "flour": 225,
+      "brown_sugar": 190,
+      "caster_sugar": 68,
+      "egg": 153,
+      "vanilla": 9,
+      "baking_powder": 4,
+      "salt": 4
+    },
+    "recipe-12558": {
+      "sourdough": 310,
+      "cauliflower": 440,
+      "butternut_squash": 315,
+      "red_onion": 205,
+      "kale": 165,
+      "olive_oil": 79,
+      "anchovy": 24,
+      "lemon_juice": 61,
+      "caper": 39,
+      "raisins": 75,
+      "parsley": 20,
+      "salt": 5
+    },
+    "recipe-9836": {
+      "udon": 590,
+      "cabbage": 285,
+      "carrot": 155,
+      "shiitake": 160,
+      "minced_pork": 290,
+      "spring_onion": 58,
+      "soy_sauce": 62,
+      "mirin": 42,
+      "oyster_sauce": 48,
+      "cooking_oil": 36,
+      "sesame_oil": 18,
+      "garlic": 16,
+      "ginger": 18
+    }
+  }
+}

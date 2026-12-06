@@ -1,8 +1,8 @@
 # Ladle dish selection proposal
 
-The proposed catalogue has **365 guessable dishes**. It draws on the supplied recipe library and preserves selected variants under their dish names. Each entry in the [dish roster](../data/editorial/dishes.json) includes a representative source ID, any additional source IDs, and the names autocomplete will accept.
+The proposed catalogue has **362 guessable dishes**. Each entry in the [dish roster](../data/editorial/dishes.json) includes a representative source ID, any additional source IDs, and the names autocomplete will accept. The [Ladle ingredient profiles](../data/editorial/ingredient-profiles.json) set the proportions used in the game.
 
-The [preview schedule](../data/editorial/schedule.json) runs from 6 December 2026 through 4 January 2027 UTC. These dates anchor the playtest. The [30 puzzle drafts](../data/editorial/puzzles.json) each have a fixed reference recipe, three ingredient reveals, four selectable written clues, a final clue, and educational reveal copy.
+The [preview schedule](../data/editorial/schedule.json) runs from 6 December 2026 through 4 January 2027 UTC. These dates anchor the playtest. The daily and practice [puzzle drafts](../data/editorial/puzzles.json) each have a Ladle profile, three ingredient reveals, four selectable written clues, a final clue, and educational reveal copy.
 
 | Puzzle | Dish | Reference ID | Difficulty |
 | --- | --- | ---: | --- |

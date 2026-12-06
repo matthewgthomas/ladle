@@ -4,7 +4,7 @@
   "ingredientMeasures": { "exactIngredient": 0.50, "familyIngredient": 0.25, "distinctiveIngredient": 0.25 },
   "idfCap": 3,
   "incidentalWeights": { "seasoning": 0.45, "garnish": 0.25, "optional": 0.35 },
-  "liquidMassWeights": { "water": 0.3, "stock": 0.55, "chicken_stock": 0.55, "vegetable_stock": 0.55, "fish_stock": 0.55, "beef_stock": 0.55 },
+  "liquidMassWeights": { "water": 0.3, "stock_group": 0.55, "stock": 0.55, "chicken_stock": 0.55, "vegetable_stock": 0.55, "fish_stock": 0.55, "beef_stock": 0.55 },
   "techniqueParents": {
     "baking": "dry_heat", "roasting": "dry_heat", "grilling": "dry_heat", "griddling": "dry_heat",
     "boiling": "moist_heat", "simmering": "moist_heat", "poaching": "moist_heat", "steaming": "moist_heat", "braising": "moist_heat",

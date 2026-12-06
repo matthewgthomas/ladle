@@ -14,7 +14,7 @@ npm run dev
 
 Open [Ladle on localhost](http://localhost:4173/). The game has no server-side application or runtime dependencies. The dev command builds the static site and serves it over loopback.
 
-The preview includes 365 guessable dishes, 30 daily puzzle drafts scheduled from 6 December 2026 through 4 January 2027 UTC, and a separate practice puzzle. Outside that window, use the archive or practice link. The [dish selection proposal](docs/dish-selection.md) is ready for owner review.
+The preview includes 362 guessable dishes, 30 daily puzzle drafts scheduled from 6 December 2026 through 4 January 2027 UTC, and a separate practice puzzle. Outside that window, use the archive or practice link. The [dish selection proposal](docs/dish-selection.md) is ready for owner review.
 
 ## Import and review recipes
 
@@ -27,9 +27,9 @@ Search the roster to edit dish details, or search the library by recipe title or
 1. Put the supplied CSVs and optional recipe text in `recipes/`, or pass another directory with `python3 scripts/ingest.py --source /path/to/recipes`. The [dish roster](data/editorial/dishes.json) maps canonical dish IDs to source recipe IDs. Set a representative recipe and add additional source IDs for variants.
 2. Inspect `data/work/quality.json` for ambiguous quantities, low-confidence measurements, unmapped ingredients, duplicates and missing metadata. The [ingestion reference](docs/recipe-ingestion.md) explains the working files and conversion policy.
 3. Correct shared aliases, unit conversions and ingredient taxonomy in [the ontology](data/ontology.json). Put recipe-specific corrections in [ingredient overrides](data/overrides/ingredients.json). Enrich dish names, aliases, techniques, formats, flavours, associations and attribution in the dish roster. Re-run ingestion after an edit.
-4. Recalculate relationships with `node scripts/export-game.mjs --report data/work/neighbours.json`. Review near misses and candidate metrics in the report. [Similarity and calibration](docs/similarity.md) describes the dimensions, weighting and temperature bands.
+4. Maintain the [Ladle ingredient profiles](data/editorial/ingredient-profiles.json) for every playable representative and puzzle reference. Recalculate with `node scripts/export-game.mjs --report data/work/neighbours.json`, then review near misses and candidate metrics. [Recipe ingestion](docs/recipe-ingestion.md#author-ladle-ingredient-profiles) covers the profiles. [Similarity and calibration](docs/similarity.md) describes the comparison engine.
 
-Raw recipe text and methods belong in the local working directory. The game exporter reads a compact analytical projection and publishes only the playable fields, approved attribution and original editorial copy.
+Raw recipe text and methods belong in the local working directory. The game exporter combines the analytical projection with Ladle’s own ingredient profiles, keeps the recipe links, and outputs the playable fields and editorial copy.
 
 ## Preview and schedule puzzles
 

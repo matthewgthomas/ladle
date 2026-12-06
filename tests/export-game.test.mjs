@@ -7,15 +7,16 @@ import test from 'node:test';
 
 async function fixture(callback) {
   const directory = await mkdtemp(join(tmpdir(), 'ladle-export-test-'));
-  const paths = Object.fromEntries(['recipes', 'puzzles', 'schedule'].map(key => [key, join(directory, `${key}.json`)]));
+  const paths = Object.fromEntries(['recipes', 'profiles', 'puzzles', 'schedule'].map(key => [key, join(directory, `${key}.json`)]));
   const site = join(directory, 'site');
   const recipe = {
     id: 'reference', dish_id: 'test-dish', source_rights: 'approved',
+    source_url: 'https://example.test/recipes/test-dish', source_name: 'Example Kitchen',
     ingredients: [
-      { id: 'a', name: 'A', family: 'vegetables', grams: 250 },
-      { id: 'b', name: 'B', family: 'grains', grams: 200 },
-      { id: 'c', name: 'C', family: 'dairy', grams: 100 },
-      { id: 'd', name: 'D', family: 'herbs', grams: 20 },
+      { id: 'tomato', name: 'Tomatoes', family: 'vegetables', grams: 250 },
+      { id: 'flour', name: 'Plain flour', family: 'grains', grams: 200 },
+      { id: 'mozzarella', name: 'Mozzarella', family: 'dairy', grams: 100 },
+      { id: 'basil', name: 'Basil', family: 'herbs', grams: 20 },
     ],
     techniques: ['baking'], formats: ['bread'], flavours: ['rich'],
   };
@@ -24,9 +25,10 @@ async function fixture(callback) {
     { id: 'other', name: 'Other dish', representative_recipe_id: 'other-reference' },
   ];
   const other = { ...recipe, id: 'other-reference', dish_id: 'other', ingredients: recipe.ingredients.slice(1) };
+  const alternate = { ...recipe, id: 'alternate-reference' };
   const puzzle = {
     id: 'test-puzzle', version: 1, dish_id: 'test-dish', reference_recipe_id: recipe.id,
-    difficulty: 'Easy', initial_reveals: ['a'], automatic_reveal_order: ['b', 'c'],
+    difficulty: 'Easy', initial_reveals: ['tomato'], automatic_reveal_order: ['flour', 'mozzarella'],
     starting_characteristics: ['Baked', 'Savoury'],
     hint_pools: {
       technique: [{ id: 'technique-test', text: 'Work the ingredients into dough.' }],
@@ -42,8 +44,12 @@ async function fixture(callback) {
   const run = (...opts) => spawnSync(process.execPath, ['scripts/export-game.mjs', '--recipes', paths.recipes,
     '--puzzles', paths.puzzles, '--schedule', paths.schedule, '--output', site, '--through', '2026-12-06', ...opts], { encoding: 'utf8' });
   try {
-    await Promise.all([write('recipes', { dishes, recipes: [recipe, other] }), write('puzzles', { puzzles: [puzzle] }), write('schedule', schedule)]);
-    await callback({ site, puzzle, schedule, write, run });
+    await Promise.all([
+      write('recipes', { dishes, recipes: [recipe, other, alternate] }),
+      write('puzzles', { puzzles: [puzzle] }),
+      write('schedule', schedule),
+    ]);
+    await callback({ paths, site, puzzle, schedule, write, run });
   } finally {
     await rm(directory, { recursive: true, force: true });
   }
@@ -64,6 +70,61 @@ test('exporter builds and verifies a deterministic preview from versioned source
     assert.equal(await readFile(path, 'utf8'), snapshot);
     const verify = run('--validate-snapshot');
     assert.equal(verify.status, 0, verify.stderr);
+  });
+});
+
+test('Ladle profiles change the fingerprint and comparisons while preserving recipe attribution', async () => {
+  await fixture(async ({ paths, site, puzzle, schedule, write, run }) => {
+    const baseline = run();
+    assert.equal(baseline.status, 0, baseline.stderr);
+    const puzzlePath = join(site, 'puzzles', 'test-puzzle-v1.json');
+    const cataloguePath = join(site, 'catalogue.json');
+    const before = JSON.parse(await readFile(puzzlePath, 'utf8'));
+    const catalogueBefore = JSON.parse(await readFile(cataloguePath, 'utf8'));
+
+    const reference = {
+      tomato: 480, flour: 150, mozzarella: 70, basil: 12,
+      anchovy: { grams: 90, optional: true }, water: 500,
+    };
+    const rival = { tomato: 500, mozzarella: 100 };
+    const edit = profiles => write('profiles', { version: 1, profiles });
+    await edit({ reference });
+    const missing = run('--profiles', paths.profiles);
+    assert.equal(missing.status, 1);
+    assert.match(missing.stderr, /other-reference.*missing Ladle ingredient profile/);
+
+    await edit({ reference, 'other-reference': { inventedingredient: 200 } });
+    const unknown = run('--profiles', paths.profiles);
+    assert.equal(unknown.status, 1);
+    assert.match(unknown.stderr, /inventedingredient.*unknown canonical ingredient/);
+
+    await edit({ reference, 'other-reference': { tomato: -10 } });
+    const negative = run('--profiles', paths.profiles);
+    assert.equal(negative.status, 1);
+    assert.match(negative.stderr, /tomato needs a positive finite weight/);
+
+    assert.deepEqual(JSON.parse(await readFile(puzzlePath, 'utf8')), before);
+    await edit({ reference, 'other-reference': rival });
+    const adapted = run('--profiles', paths.profiles);
+    assert.equal(adapted.status, 0, adapted.stderr);
+    const after = JSON.parse(await readFile(puzzlePath, 'utf8'));
+    const catalogueAfter = JSON.parse(await readFile(cataloguePath, 'utf8'));
+    assert.equal(after.blocks.find(block => block.id === 'tomato').proportion, 480 / 712);
+    assert.notDeepEqual(after.blocks, before.blocks);
+    assert.notEqual(after.comparisons.other.overall, before.comparisons.other.overall);
+    assert.equal(after.comparisons['test-dish'].overall, 1);
+    assert.equal(after.dish.source_url, 'https://example.test/recipes/test-dish');
+    assert.equal(after.dish.source_name, 'Example Kitchen');
+    assert.notEqual(catalogueAfter.dataset_version, catalogueBefore.dataset_version);
+
+    const practice = { ...puzzle, id: 'practice-puzzle', reference_recipe_id: 'alternate-reference' };
+    await Promise.all([
+      write('puzzles', { puzzles: [puzzle, practice] }),
+      write('schedule', { ...schedule, practice: { puzzle_id: practice.id, version: practice.version } }),
+    ]);
+    const missingPractice = run('--profiles', paths.profiles);
+    assert.equal(missingPractice.status, 1);
+    assert.match(missingPractice.stderr, /alternate-reference.*missing Ladle ingredient profile/);
   });
 });
 

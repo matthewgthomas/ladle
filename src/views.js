@@ -92,11 +92,17 @@ function renderHistory(game, expandedIds) {
   </section>`;
 }
 
+function recipeLink(puzzle, fallbackLabel) {
+  const {dish} = puzzle;
+  const source = externalUrl(puzzle.source_url ?? dish.source_url ?? dish.recipe_url);
+  const label = dish.source_name ? 'See recipe on ' + dish.source_name : fallbackLabel;
+  return source ? `<a class="text-button" href="${e(source)}" target="_blank" rel="noopener noreferrer">${e(label)} ${icon('external')}</a>` : '';
+}
+
 function renderReveal(puzzle, state, game, fresh, related) {
   const {dish} = puzzle;
   const image = dish.image ?? puzzle.image;
   const illustration = typeof image?.src === 'string' && /^images\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/i.test(image.src);
-  const source = externalUrl(puzzle.source_url ?? dish.source_url ?? dish.recipe_url);
   const description = dish.description ?? puzzle.description;
   const pieces = revealNotes(puzzle);
   const success = game.status === 'solved';
@@ -109,9 +115,9 @@ function renderReveal(puzzle, state, game, fresh, related) {
       ${dish.culinary_associations?.length ? `<p><strong>Culinary associations</strong> ${e(dish.culinary_associations.join(', '))}</p>` : ''}
       ${related.length ? `<p><strong>Also in your Passport</strong> ${e(related.join(', '))}</p>` : ''}
       <div class="reveal-score"><strong>${success ? state.guesses.length + ' of ' + MAX_GUESSES + ' guesses' : 'All 6 guesses used'}</strong><span>${game.score.toLocaleString('en-GB')} points</span></div>
-      <p class="section-note">The fingerprint shows the estimated ingredient weights of one reference recipe. Other versions may look different.</p>
+      <p class="section-note">This fingerprint shows Ladle’s estimated ingredient proportions for one version of the dish.</p>
       <div class="reveal-actions">${state.mode !== 'practice' ? `<button type="button" class="button" data-action="share">${icon('share')} Share result</button>` : '<a href="#today" class="button">Play today’s Ladle</a>'}
-        ${source ? `<a class="text-button" href="${e(source)}" target="_blank" rel="noopener noreferrer">${dish.source_name ? 'See recipe on ' + e(dish.source_name) : 'View reference recipe'} ${icon('external')}</a>` : ''}
+        ${recipeLink(puzzle, 'View reference recipe')}
       </div>
     </div>
     ${illustration ? `<img src="./${e(image.src)}" alt="${e(image.alt)}" loading="lazy" decoding="async">` : ''}
@@ -171,14 +177,13 @@ export function renderArchive(entries, states) {
 export function renderPassport(puzzles, loadError) {
   const entries = puzzles.map(puzzle => {
     const {dish} = puzzle;
-    const source = externalUrl(puzzle.source_url ?? dish.source_url ?? dish.recipe_url);
     return `<li class="passport-entry">
       ${renderTreemap(puzzle.blocks.map(block => ({...block, revealed: true})), {decorative: true})}
       <h2>${e(dish.name)}</h2>
       ${dish.culinary_associations?.length ? `<p><strong>${e(dish.culinary_associations.join(', '))}</strong></p>` : ''}
       ${dish.description ? `<p>${e(dish.description)}</p>` : ''}
       ${revealNotes(puzzle).map(note => `<p>${e(note)}</p>`).join('')}
-      ${source ? `<a class="text-button" href="${e(source)}" target="_blank" rel="noopener noreferrer">Reference recipe ${icon('external')}</a>` : ''}
+      ${recipeLink(puzzle, 'Reference recipe')}
     </li>`;
   }).join('');
   return secondaryPage('Culinary Passport', 'Your collection of discovered dishes.',

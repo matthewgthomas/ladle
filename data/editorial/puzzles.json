@@ -72,7 +72,10 @@
             "ingredient_ids": [
               "garlic",
               "caster_sugar",
-              "fresh_coriander"
+              "fresh_coriander",
+              "cumin",
+              "paprika",
+              "salt"
             ]
           }
         ]
@@ -258,7 +261,7 @@
         "flavour": [
           {
             "id": "flavour-1",
-            "text": "This reference gets a savoury contrast from prawns and bacon."
+            "text": "Crisp bacon adds a salty edge to the tender cabbage."
           }
         ],
         "context": [
@@ -725,7 +728,7 @@
           },
           {
             "id": "technique-2",
-            "text": "This recipe softens onion in butter before mixing it through the batter."
+            "text": "A hot buttered skillet gives the batter crisp edges."
           }
         ],
         "flavour": [
@@ -747,7 +750,7 @@
       },
       "accepted_dish_ids": [],
       "editorial_explanation": {
-        "description": "Cornbread is a quick bread that uses ground maize. This savoury variation includes a little onion.",
+        "description": "Cornbread is a quick bread that gets its golden colour from ground maize.",
         "technique": "The buttermilk and baking powder help produce lift. Cornmeal gives the crumb a more granular texture than all-wheat bread.",
         "related_dish_ids": [
           "irish-soda-bread",
@@ -815,7 +818,7 @@
       },
       "accepted_dish_ids": [],
       "editorial_explanation": {
-        "description": "Guacamole is an avocado dip seasoned here with lime, chilli, garlic and coriander.",
+        "description": "Guacamole is an avocado dip seasoned here with lime, chilli, red onion and coriander.",
         "technique": "As ripe avocado is crushed, its soft flesh binds the dip without cream or mayonnaise. Lime balances the richness.",
         "related_dish_ids": [
           "pico-de-gallo",
@@ -1011,7 +1014,7 @@
         "flavour": [
           {
             "id": "flavour-1",
-            "text": "Basil, ripe tomatoes and a little vinegar make a bright finish."
+            "text": "Basil and thyme bring fresh herbal notes to the ripe tomatoes."
           }
         ],
         "context": [
@@ -1163,7 +1166,7 @@
       },
       "accepted_dish_ids": [],
       "editorial_explanation": {
-        "description": "Nasi goreng is Indonesian fried rice. This variation seasons the grains with sweet soy sauce and a Balinese spice paste.",
+        "description": "Nasi goreng is Indonesian fried rice. This version seasons the grains with sweet soy sauce and a paste of shallots, chilli, garlic and shrimp paste.",
         "technique": "Cool, dry cooked rice separates in the hot pan so the grains fry and pick up the sauce.",
         "related_dish_ids": [
           "egg-fried-rice",
@@ -1705,7 +1708,7 @@
       },
       "accepted_dish_ids": [],
       "editorial_explanation": {
-        "description": "Spanakopita is a Greek spinach pie in filo pastry. This version includes feta and a little sun-dried tomato.",
+        "description": "Spanakopita is a Greek spinach pie in filo pastry. This version pairs feta with leeks, dill and parsley.",
         "technique": "Squeezing out moisture from the spinach keeps the filo from steaming through during the bake.",
         "related_dish_ids": [
           "baklava",
@@ -1777,7 +1780,7 @@
       },
       "accepted_dish_ids": [],
       "editorial_explanation": {
-        "description": "Gazpacho is a cold blended vegetable soup. This version combines fresh tomatoes and peppers with bread, passata and stock.",
+        "description": "Gazpacho is a cold blended vegetable soup. This version combines fresh tomatoes, peppers and cucumber with bread, olive oil and wine vinegar.",
         "technique": "Bread thickens as it takes up liquid. Blending it through with the olive oil helps give the soup an even texture.",
         "related_dish_ids": [
           "tomato-soup",
@@ -1901,7 +1904,7 @@
         "flavour": [
           {
             "id": "flavour-1",
-            "text": "Yogurt provides a gentle acidity and mint keeps the finish fresh."
+            "text": "Yogurt brings a gentle tang and fresh dill perfumes the dip."
           }
         ],
         "context": [
@@ -2100,7 +2103,7 @@
         "flavour": [
           {
             "id": "flavour-1",
-            "text": "This version has a simple icing and dried fruit chips on top."
+            "text": "Brown sugar gives the moist crumb a light caramel flavour."
           }
         ],
         "context": [

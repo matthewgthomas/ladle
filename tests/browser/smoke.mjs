@@ -121,6 +121,11 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
   await page.getByText('3 of 6 guesses', {exact: true}).waitFor();
   await page.getByText('630 points', {exact: true}).waitFor();
+  await page.getByText('This fingerprint shows Ladle’s estimated ingredient proportions for one version of the dish.').waitFor();
+  const sourceLabel = puzzle.dish.source_name ? 'See recipe on ' + puzzle.dish.source_name : 'View reference recipe';
+  if (puzzle.dish.source_url) {
+    assert.equal(await page.getByRole('link', {name: sourceLabel}).getAttribute('href'), puzzle.dish.source_url);
+  }
   if (process.env.LADLE_SCREENSHOTS) {
     await page.screenshot({path: process.env.LADLE_SCREENSHOTS + '/reveal.png', fullPage: true});
   }
@@ -135,6 +140,10 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   assert.equal(await page.getByText('1', {exact: true}).count() > 1, true);
   await page.getByRole('link', {name: 'Culinary Passport', exact: true}).click();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  if (puzzle.dish.source_url) {
+    const passportLabel = puzzle.dish.source_name ? sourceLabel : 'Reference recipe';
+    assert.equal(await page.getByRole('link', {name: passportLabel}).getAttribute('href'), puzzle.dish.source_url);
+  }
 
   await page.goto(url + '#today');
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();

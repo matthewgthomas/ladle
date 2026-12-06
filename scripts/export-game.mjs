@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, readdir, rename, rm, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import {
   CLUE_CATEGORIES, chooseClue, compareDishes, createSimilarityContext, fingerprintForRecipe, freshState,
@@ -11,10 +11,13 @@ const SCHEMA_VERSION = 1;
 const DAY = 86_400_000;
 const RIGHT_STATUSES = new Set(['approved', 'public-domain', 'licensed', 'permission-confirmed', 'permission_confirmed']);
 const SAFE_ID = /^[a-z0-9][a-z0-9_-]*$/;
+const DEFAULT_PROJECTION = 'data/work/projection.json';
+const PROFILE_ROLES = new Set(['main', 'seasoning', 'garnish', 'process']);
 
 const { values: options } = parseArgs({
   options: {
-    recipes: { type: 'string', default: 'data/work/projection.json' },
+    recipes: { type: 'string', default: DEFAULT_PROJECTION },
+    profiles: { type: 'string' },
     dishes: { type: 'string', default: 'data/editorial/dishes.json' },
     puzzles: { type: 'string', default: 'data/editorial/puzzles.json' },
     schedule: { type: 'string', default: 'data/editorial/schedule.json' },
@@ -29,6 +32,9 @@ const { values: options } = parseArgs({
 });
 
 options.output ??= options.mode === 'release' ? 'public/data' : 'data/work/preview';
+if (resolve(options.recipes) === resolve(DEFAULT_PROJECTION)) {
+  options.profiles ??= 'data/editorial/ingredient-profiles.json';
+}
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -177,6 +183,57 @@ function hash(value) {
     ? Object.fromEntries(Object.keys(item).sort().map(key => [key, item[key]]))
     : item);
   return createHash('sha256').update(canonicalJson).digest('hex').slice(0, 16);
+}
+
+function isRecord(value) {
+  return value !== null && typeof value === 'object' && !Array.isArray(value);
+}
+
+function profileIngredients(recipeId, profile, ontology) {
+  assert(isRecord(profile), `${recipeId}: invalid Ladle ingredient profile.`);
+  const ingredients = Object.entries(profile).map(([id, value]) => {
+    const label = `${recipeId}: ${id}`;
+    assert(Object.hasOwn(ontology, id), `${label} is an unknown canonical ingredient.`);
+    const ingredient = ontology[id];
+    const specification = isRecord(value) ? value : { grams: value };
+    const { grams, role = ingredient.default_role ?? 'main', optional = false } = specification;
+    assert(Object.keys(specification).every(key => ['grams', 'role', 'optional'].includes(key)),
+      `${label} has an unknown profile field.`);
+    assert(grams === null || (Number.isFinite(grams) && grams > 0), `${label} needs a positive finite weight or null.`);
+    assert(PROFILE_ROLES.has(role) && typeof optional === 'boolean', `${label} has an invalid role or optional flag.`);
+    return {
+      id, name: ingredient.name, family: ingredient.family, parent: ingredient.parent ?? null,
+      distinctiveness_weight: ingredient.distinctiveness_weight ?? null,
+      grams, role, optional, include_in_mass: grams !== null && !optional && role !== 'process',
+      confidence: grams === null ? 'unknown' : 'estimated',
+    };
+  });
+  const includedMass = ingredients.reduce((total, row) => total + (row.include_in_mass ? row.grams : 0), 0);
+  assert(Number.isFinite(includedMass) && includedMass > 0, `${recipeId}: profile has no positive finite included mass.`);
+  return { ingredients, included_ingredient_mass_g: includedMass };
+}
+
+async function applyIngredientProfiles(recipes, requiredIds, datasetVersion) {
+  const [editorial, ontology] = await Promise.all([
+    readJson(options.profiles), readJson('data/ontology.json'),
+  ]);
+  assert(editorial?.version === SCHEMA_VERSION && isRecord(editorial.profiles), 'Unsupported ingredient profile schema.');
+  const profiles = new Map(Object.entries(editorial.profiles).map(([id, profile]) => {
+    assert(safeId(id), `${id}: invalid ingredient profile recipe ID.`);
+    return [id, profileIngredients(id, profile, ontology.ingredients)];
+  }));
+  const adapted = {};
+  for (const id of requiredIds) {
+    const recipe = recipes.get(id);
+    assert(recipe, `${id}: missing analytical recipe for ingredient profile.`);
+    const weights = profiles.get(id);
+    assert(weights, `${id}: missing Ladle ingredient profile.`);
+    recipes.set(id, {
+      ...recipe, ...weights, mass_policy: 'Ladle editorial estimates of edible ingredient weights before preparation',
+    });
+    adapted[id] = weights.ingredients;
+  }
+  return `recipes-${hash([datasetVersion, adapted])}`;
 }
 
 function compilePuzzle(editorial, analytical, catalogue, context) {
@@ -433,6 +490,15 @@ async function exportGame() {
     ? { ...practiceSelection, file: `puzzles/${versionKey(practiceSelection)}.json` }
     : options.mode === 'preview' ? active[0] : undefined;
   if (practice) verifyPuzzlePath(practice);
+  let datasetVersion = source.dataset_version;
+  if (options.profiles) {
+    const profiledEntries = practice ? [...entries, practice] : entries;
+    const requiredIds = new Set([
+      ...searchable.map(dish => String(dish.representative_recipe_id)),
+      ...profiledEntries.map(entry => String(puzzles.get(versionKey(entry)).reference_recipe_id)),
+    ]);
+    datasetVersion = await applyIngredientProfiles(analytical.recipes, requiredIds, datasetVersion ?? hash(source));
+  }
   if (options.mode === 'release') {
     const missingRights = catalogue.filter(dish => !RIGHT_STATUSES.has(dish.source_rights));
     assert(catalogue.length && !missingRights.length,
@@ -451,7 +517,7 @@ async function exportGame() {
   const activeKeys = new Set(active.map(versionKey));
   const retained = [...new Map(previouslyPublished
     .filter(entry => !activeKeys.has(versionKey(entry))).map(entry => [versionKey(entry), entry])).values()];
-  const corpus = selectReferenceCorpus({ ...source, dishes: searchable });
+  const corpus = selectReferenceCorpus({ recipes: [...analytical.recipes.values()], dishes: searchable });
   const context = createSimilarityContext(corpus, config);
   const output = new Map();
   for (const entry of retained) {
@@ -490,7 +556,7 @@ async function exportGame() {
   if (options.report) await writeJson(options.report, nearestNeighbours(corpus, context, [...output.values()]), true);
   await Promise.all([
     writeJson(join(options.output, 'catalogue.json'), {
-      schema_version: SCHEMA_VERSION, dataset_version: source.dataset_version ?? `corpus-${hash(corpus)}`, dishes: catalogue,
+      schema_version: SCHEMA_VERSION, dataset_version: datasetVersion ?? `corpus-${hash(corpus)}`, dishes: catalogue,
     }),
     writeJson(join(options.output, 'schedule.json'), {
       schema_version: SCHEMA_VERSION, mode: options.mode, entries: active, practice,
