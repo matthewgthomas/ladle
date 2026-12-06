@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+dist/
+/recipes/
+/data/work/
+/output/
+__pycache__/
+.playwright-cli/

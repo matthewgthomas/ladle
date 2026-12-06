@@ -1,0 +1,74 @@
+# Ladle
+
+A daily dollop of deduction. Read a mystery dish’s ingredient fingerprint, compare your guesses and discover the dish in six attempts.
+
+## Play locally
+
+Use Node.js 22 or newer and Python 3.12 or newer. From this directory, run:
+
+```sh
+python3 scripts/ingest.py
+node scripts/export-game.mjs --report data/work/neighbours.json
+npm run dev
+```
+
+Open [Ladle on localhost](http://localhost:4173/). The game has no server-side application or runtime dependencies. The dev command builds the static site and serves it over loopback.
+
+The preview includes 365 guessable dishes, 30 daily puzzle drafts scheduled from 6 December 2026 through 4 January 2027 UTC, and a separate practice puzzle. Outside that window, use the archive or practice link. The [dish selection proposal](docs/dish-selection.md) is ready for owner review.
+
+## Import and review recipes
+
+1. Put the supplied CSVs and optional recipe text in `recipes/`, or pass another directory with `python3 scripts/ingest.py --source /path/to/recipes`. The [dish roster](data/editorial/dishes.json) maps canonical dish IDs to source recipe IDs. Set a representative recipe and add additional source IDs for variants.
+2. Inspect `data/work/quality.json` for ambiguous quantities, low-confidence measurements, unmapped ingredients, duplicates and missing metadata. The [ingestion reference](docs/recipe-ingestion.md) explains the working files and conversion policy.
+3. Correct shared aliases, unit conversions and ingredient taxonomy in [the ontology](data/ontology.json). Put recipe-specific corrections in [ingredient overrides](data/overrides/ingredients.json). Enrich dish names, aliases, techniques, formats, flavours, associations and attribution in the dish roster. Re-run ingestion after an edit.
+4. Recalculate relationships with `node scripts/export-game.mjs --report data/work/neighbours.json`. Review near misses and candidate metrics in the report. [Similarity and calibration](docs/similarity.md) describes the dimensions, weighting and temperature bands.
+
+Raw recipe text and methods belong in the local working directory. The game exporter reads a compact analytical projection and publishes only the playable fields, approved attribution and original editorial copy.
+
+## Preview and schedule puzzles
+
+Edit [puzzle drafts](data/editorial/puzzles.json) to select a reference recipe, reveal order, free clue pools, final clue and educational reveal. Use the puzzle’s `treemap_configuration` to group small ingredients or document exclusions. Edit the [schedule](data/editorial/schedule.json) to assign dates and puzzle numbers. Keep dates and numbers consecutive and dates in UTC. The practice entry points to an independent puzzle.
+
+Regenerate the preview and visit the puzzle’s scheduled date or its archive link. To preview a draft scheduled for the future without changing the live schedule, put its ID and version in the practice slot of a temporary schedule file, then export with `--schedule /path/to/temporary-schedule.json` and open `#practice`. The compiler validates hint availability, canonical IDs, normalized mass totals, and per-puzzle comparisons. The preview can also be exercised with the Playwright clock used in [the browser tests](tests/browser/smoke.mjs).
+
+Start a public schedule after the owner approves the selection, mass estimates, clues and educational copy. Update each puzzle’s `review_status` to `approved` and record real distribution clearance on the representative recipes and puzzle references. Keep the draft snapshot under `data/work/preview/`. Use a new puzzle version when correcting a published recipe, clue order, accepted answer or score data.
+
+## Build and deploy
+
+```sh
+npm run build
+```
+
+The build writes `dist/`. Its relative asset paths and hash routes work under a GitHub Pages project subpath.
+
+For a rights-cleared, reviewed schedule, generate the release snapshot through the last approved date, then validate the release build:
+
+```sh
+node scripts/export-game.mjs --mode release --through YYYY-MM-DD --report data/work/neighbours.json
+npm run build -- --release
+```
+
+Commit the approved files in `public/data/` and enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/deploy.yml) runs after validation on `main`, with a daily scheduled build to include puzzles that have become playable. It deploys only the pages build, including puzzle files up to the current UTC date. Approved future answers in a public repository remain inspectable in source. The workspace’s local draft export is excluded from version control.
+
+## Verify
+
+```sh
+npm ci
+npm test
+npm run test:pipeline
+node scripts/export-game.mjs --validate-editorial
+npm run validate:data
+npx playwright install chromium firefox webkit
+npm run build
+npm run test:browser
+LADLE_BROWSER=firefox npm run test:browser
+LADLE_BROWSER=webkit npm run test:browser
+```
+
+Pull requests run data and game tests and exercise all three browser engines against [a synthetic fixture](tests/fixtures/ci/), which needs no copy of the recipe library. The browser checks cover the Pages subpath, keyboard guessing, mobile layout, clues, refresh, sharing, archive rollover, unavailable browser storage and recovery from failed data requests.
+
+## Interface
+
+The signature treemap uses a consistent culinary palette and a fixed layout within each puzzle. Newsreader sets headlines, DM Sans sets gameplay text, and both are self-hosted under their included licenses. Theme tokens and responsive styles live in `src/styles.css`. Reusable templates live in `src/views.js`, and the ingredient palette and tile renderer live in `src/fingerprint.js`. The DOM-independent game, search, treemap and similarity functions live in `src/core/`.
+
+The [Shakshuka reveal illustration](public/images/shakshuka.webp) was made with the built-in ImageGen tool. The prompt called for an overhead skillet with four poached eggs in cherry tomato sauce, coriander, and mid-century cut-paper cookbook printmaking in tomato red, mustard, botanical green, aubergine and oat.

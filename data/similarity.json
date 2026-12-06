@@ -1,0 +1,25 @@
+{
+  "algorithmVersion": "ladle-similarity-1",
+  "dimensions": { "ingredients": 0.55, "technique": 0.20, "format": 0.15, "flavour": 0.10 },
+  "ingredientMeasures": { "exactIngredient": 0.50, "familyIngredient": 0.25, "distinctiveIngredient": 0.25 },
+  "idfCap": 3,
+  "incidentalWeights": { "seasoning": 0.45, "garnish": 0.25, "optional": 0.35 },
+  "liquidMassWeights": { "water": 0.3, "stock": 0.55, "chicken_stock": 0.55, "vegetable_stock": 0.55, "fish_stock": 0.55, "beef_stock": 0.55 },
+  "techniqueParents": {
+    "baking": "dry_heat", "roasting": "dry_heat", "grilling": "dry_heat", "griddling": "dry_heat",
+    "boiling": "moist_heat", "simmering": "moist_heat", "poaching": "moist_heat", "steaming": "moist_heat", "braising": "moist_heat",
+    "shallow_frying": "fat_based", "deep_frying": "fat_based", "stir_frying": "fat_based", "sauteing": "fat_based", "frying": "fat_based",
+    "blending": "no_heat", "chilling": "no_heat", "marinating": "no_heat", "assembling": "no_heat",
+    "fermentation": "transformation", "curing": "transformation", "smoking": "transformation", "emulsification": "transformation"
+  },
+  "formatParents": {
+    "soup": "spoonable", "stew": "spoonable", "broth": "spoonable", "eggs_in_sauce": "spoonable",
+    "filled_pastry": "filled", "dumpling": "filled", "savory_pie": "filled", "savoury_pie": "filled",
+    "bread": "dough", "flatbread": "dough", "pancake": "batter", "fritter": "batter",
+    "layered_dessert": "dessert", "custard": "dessert", "pudding": "dessert", "cake": "dessert", "sweet_pastry": "dessert",
+    "noodle_dish": "starch_dish", "rice_dish": "starch_dish", "pasta": "starch_dish",
+    "sauce": "accompaniment", "dip": "accompaniment", "dressing": "accompaniment"
+  },
+  "hierarchyCredit": 0.4,
+  "thresholds": { "cold": 10, "warm": 20, "hot": 35, "sizzling": 55 }
+}

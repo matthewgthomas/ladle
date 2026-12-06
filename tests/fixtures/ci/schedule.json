@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "date": "2026-12-06",
+      "number": 1,
+      "puzzle_id": "pear-oat-crumble",
+      "version": 1
+    },
+    {
+      "date": "2026-12-07",
+      "number": 2,
+      "puzzle_id": "carrot-lentil-soup",
+      "version": 1
+    }
+  ],
+  "practice": {
+    "puzzle_id": "spinach-corn-fritters",
+    "version": 1
+  }
+}

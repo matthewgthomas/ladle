@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "puzzles": [
+    {
+      "id": "pear-oat-crumble",
+      "version": 1,
+      "dish_id": "pear-oat-crumble",
+      "reference_recipe_id": "ci-pear-oat-crumble",
+      "difficulty": "Easy",
+      "starting_characteristics": [
+        "Sweet",
+        "Served warm",
+        "Baked"
+      ],
+      "initial_reveals": [
+        "pear"
+      ],
+      "automatic_reveal_order": [
+        "oats",
+        "butter"
+      ],
+      "hint_pools": {
+        "technique": [
+          {
+            "id": "technique",
+            "text": "Rub the topping ingredients together so they have a loose, sandy texture."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour",
+            "text": "Toasted nuts bring out the warmth of the brown sugar."
+          }
+        ],
+        "context": [
+          {
+            "id": "context",
+            "text": "Spoon portions straight out of the baking dish."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "The pear filling bubbles up at the edges of the oat topping."
+      },
+      "editorial_explanation": {
+        "description": "Soft pears sit under a crisp topping of oats and almonds in this test kitchen bake.",
+        "related_dish_ids": [
+          "apple-breakfast-oats",
+          "banana-almond-muffins"
+        ]
+      },
+      "accepted_dish_ids": [],
+      "review_status": "approved",
+      "source_rights": "approved"
+    },
+    {
+      "id": "carrot-lentil-soup",
+      "version": 1,
+      "dish_id": "carrot-lentil-soup",
+      "reference_recipe_id": "ci-carrot-lentil-soup",
+      "difficulty": "Easy",
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pot"
+      ],
+      "initial_reveals": [
+        "carrot"
+      ],
+      "automatic_reveal_order": [
+        "red_lentil",
+        "vegetable_stock"
+      ],
+      "hint_pools": {
+        "technique": [
+          {
+            "id": "technique",
+            "text": "A blender smooths the pot after the vegetables soften."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour",
+            "text": "Cumin brings an earthy note to the sweet roots."
+          }
+        ],
+        "context": [
+          {
+            "id": "context",
+            "text": "Serve in a bowl with bread for dipping."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Red lentils thicken the purée of orange vegetables."
+      },
+      "editorial_explanation": {
+        "description": "Carrots and red lentils simmer together in stock before they are blended into a smooth soup.",
+        "related_dish_ids": [
+          "green-pea-pilaf"
+        ]
+      },
+      "accepted_dish_ids": [],
+      "review_status": "approved",
+      "source_rights": "approved"
+    },
+    {
+      "id": "spinach-corn-fritters",
+      "version": 1,
+      "dish_id": "spinach-corn-fritters",
+      "reference_recipe_id": "ci-spinach-corn-fritters",
+      "difficulty": "Easy",
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Pan-fried"
+      ],
+      "initial_reveals": [
+        "sweetcorn"
+      ],
+      "automatic_reveal_order": [
+        "spinach",
+        "egg"
+      ],
+      "hint_pools": {
+        "technique": [
+          {
+            "id": "technique",
+            "text": "Flatten small scoops of batter in a frying pan."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour",
+            "text": "Crumbled feta brings a salty tang alongside the sweet kernels."
+          }
+        ],
+        "context": [
+          {
+            "id": "context",
+            "text": "Make them small enough to pick up and share."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Fold spinach and corn into a savoury batter and fry it in little rounds."
+      },
+      "editorial_explanation": {
+        "description": "The greens and corn give these pan-fried fritters two distinct textures.",
+        "related_dish_ids": [
+          "sesame-cucumber-yogurt"
+        ]
+      },
+      "accepted_dish_ids": [],
+      "review_status": "approved",
+      "source_rights": "approved"
+    }
+  ]
+}

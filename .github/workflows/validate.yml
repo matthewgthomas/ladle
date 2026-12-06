@@ -1,0 +1,52 @@
+name: Validate Ladle
+
+on:
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  data-and-unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:pipeline
+      - run: node scripts/export-game.mjs --validate-editorial
+      - name: Validate release data when present
+        run: |
+          if test -f public/data/schedule.json; then
+            node scripts/export-game.mjs --validate-snapshot --mode release
+          fi
+
+  browsers:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - name: Build from synthetic CI data
+        run: |
+          node scripts/export-game.mjs --recipes tests/fixtures/ci/projection.json --puzzles tests/fixtures/ci/puzzles.json --schedule tests/fixtures/ci/schedule.json --output data/work/ci
+          npm run build -- --data data/work/ci
+      - run: npm run test:browser
+        env:
+          LADLE_BROWSER: ${{ matrix.browser }}

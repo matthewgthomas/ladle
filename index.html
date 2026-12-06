@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f6f2">
+    <meta name="description" content="A daily dollop of deduction. Identify the mystery dish from its ingredient fingerprint in six guesses.">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./src/styles.css">
+    <title>Ladle — A daily dollop of deduction</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to puzzle</a>
+    <header id="header" class="site-header"></header>
+    <main id="main" class="wrap" tabindex="-1">
+      <p class="loading" role="status">Setting the table…</p>
+    </main>
+    <footer id="footer" class="site-footer"></footer>
+    <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+    <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+    <noscript>Ladle needs JavaScript to load the daily puzzle.</noscript>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ladle recipe analysis projection",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "dataset_version", "dishes", "recipes"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "dataset_version": {"type": "string", "pattern": "^recipes-[a-f0-9]{16}$"},
+    "dishes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/dish"}},
+    "recipes": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/recipe"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"},
+    "tags": {"type": "array", "items": {"type": "string", "minLength": 1}, "uniqueItems": true},
+    "dish": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "aliases", "representative_recipe_id", "recipe_ids", "techniques", "formats",
+        "flavours", "culinary_associations", "serving_temperature", "guess_eligible", "puzzle_eligible", "review_status"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string", "minLength": 1},
+        "aliases": {"$ref": "#/$defs/tags"},
+        "representative_recipe_id": {"$ref": "#/$defs/id"},
+        "recipe_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/id"}},
+        "techniques": {"$ref": "#/$defs/tags"},
+        "formats": {"$ref": "#/$defs/tags"},
+        "flavours": {"$ref": "#/$defs/tags"},
+        "culinary_associations": {"$ref": "#/$defs/tags"},
+        "serving_temperature": {"$ref": "#/$defs/tags"},
+        "guess_eligible": {"type": "boolean"},
+        "puzzle_eligible": {"type": "boolean"},
+        "review_status": {"type": "string"}
+      }
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "dish_id", "source_id", "source_url", "source_rights", "ingredients", "techniques", "formats",
+        "flavours", "included_ingredient_mass_g", "mass_policy", "review_status", "quality_flags"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "dish_id": {"$ref": "#/$defs/id"},
+        "source_id": {"type": "string", "pattern": "^[0-9]+$"},
+        "source_url": {"type": ["string", "null"], "pattern": "^https?://"},
+        "source_rights": {"type": "string"},
+        "ingredients": {"type": "array", "items": {"$ref": "#/$defs/ingredient"}},
+        "techniques": {"$ref": "#/$defs/tags"},
+        "formats": {"$ref": "#/$defs/tags"},
+        "flavours": {"$ref": "#/$defs/tags"},
+        "included_ingredient_mass_g": {"type": "number", "minimum": 0},
+        "mass_policy": {"type": "string"},
+        "review_status": {"type": "string"},
+        "quality_flags": {"$ref": "#/$defs/tags"}
+      }
+    },
+    "ingredient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "family", "parent", "grams", "include_in_mass", "role", "optional",
+        "distinctiveness_weight", "confidence"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"},
+        "name": {"type": "string", "minLength": 1},
+        "family": {"enum": ["vegetables", "fruit", "grains", "meat", "seafood", "dairy", "eggs", "legumes",
+          "nuts", "fats", "herbs", "liquids", "sweeteners", "other"]},
+        "parent": {"type": ["string", "null"]},
+        "grams": {"type": ["number", "null"], "minimum": 0},
+        "include_in_mass": {"type": "boolean"},
+        "role": {"enum": ["main", "seasoning", "garnish", "process"]},
+        "optional": {"type": "boolean"},
+        "distinctiveness_weight": {"type": ["number", "null"], "exclusiveMinimum": 0},
+        "confidence": {"enum": ["measured", "estimated", "reviewed", "unknown"]}
+      },
+      "if": {"properties": {"include_in_mass": {"const": true}}},
+      "then": {"properties": {"grams": {"type": "number"}}}
+    }
+  }
+}

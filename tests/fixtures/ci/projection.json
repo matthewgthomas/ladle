@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "dataset_version": "synthetic-ci-1",
+  "dishes": [
+    {
+      "id": "pear-oat-crumble",
+      "name": "Pear and oat crumble",
+      "aliases": [
+        "Pear crumble"
+      ],
+      "representative_recipe_id": "ci-pear-oat-crumble",
+      "recipe_ids": [
+        "ci-pear-oat-crumble"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "carrot-lentil-soup",
+      "name": "Carrot and lentil soup",
+      "aliases": [
+        "Carrot lentil soup"
+      ],
+      "representative_recipe_id": "ci-carrot-lentil-soup",
+      "recipe_ids": [
+        "ci-carrot-lentil-soup"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "spinach-corn-fritters",
+      "name": "Spinach and sweetcorn fritters",
+      "aliases": [
+        "Spinach corn fritters"
+      ],
+      "representative_recipe_id": "ci-spinach-corn-fritters",
+      "recipe_ids": [
+        "ci-spinach-corn-fritters"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "apple-breakfast-oats",
+      "name": "Apple breakfast oats",
+      "aliases": [
+        "Apple porridge"
+      ],
+      "representative_recipe_id": "ci-apple-breakfast-oats",
+      "recipe_ids": [
+        "ci-apple-breakfast-oats"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "beetroot-walnut-salad",
+      "name": "Beetroot and walnut salad",
+      "aliases": [],
+      "representative_recipe_id": "ci-beetroot-walnut-salad",
+      "recipe_ids": [
+        "ci-beetroot-walnut-salad"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "green-pea-pilaf",
+      "name": "Green pea pilaf",
+      "aliases": [],
+      "representative_recipe_id": "ci-green-pea-pilaf",
+      "recipe_ids": [
+        "ci-green-pea-pilaf"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "sesame-cucumber-yogurt",
+      "name": "Sesame cucumber yogurt",
+      "aliases": [],
+      "representative_recipe_id": "ci-sesame-cucumber-yogurt",
+      "recipe_ids": [
+        "ci-sesame-cucumber-yogurt"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    },
+    {
+      "id": "banana-almond-muffins",
+      "name": "Banana and almond muffins",
+      "aliases": [
+        "Banana muffins"
+      ],
+      "representative_recipe_id": "ci-banana-almond-muffins",
+      "recipe_ids": [
+        "ci-banana-almond-muffins"
+      ],
+      "culinary_associations": [
+        "Test kitchen"
+      ],
+      "guess_eligible": true,
+      "source_rights": "approved"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "ci-pear-oat-crumble",
+      "dish_id": "pear-oat-crumble",
+      "ingredients": [
+        {"id": "pear", "name": "Pear", "family": "fruit", "grams": 450},
+        {"id": "oats", "name": "Rolled oats", "family": "grains", "grams": 110},
+        {"id": "butter", "name": "Butter", "family": "dairy", "grams": 85},
+        {"id": "brown_sugar", "name": "Brown sugar", "family": "sweeteners", "grams": 65},
+        {"id": "plain_flour", "name": "Plain flour", "family": "grains", "grams": 80},
+        {"id": "almond", "name": "Almonds", "family": "nuts", "grams": 45}
+      ],
+      "techniques": [
+        "baking"
+      ],
+      "formats": [
+        "baked-dessert"
+      ],
+      "flavours": [
+        "sweet",
+        "fruity",
+        "nutty"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-carrot-lentil-soup",
+      "dish_id": "carrot-lentil-soup",
+      "ingredients": [
+        {"id": "carrot", "name": "Carrot", "family": "vegetables", "grams": 360},
+        {"id": "red_lentil", "name": "Red lentils", "family": "legumes", "grams": 160},
+        {"id": "vegetable_stock", "name": "Vegetable stock", "family": "liquids", "grams": 400},
+        {"id": "onion", "name": "Onion", "family": "vegetables", "grams": 80},
+        {"id": "cumin", "name": "Cumin", "family": "herbs", "grams": 12},
+        {"id": "olive_oil", "name": "Olive oil", "family": "fats", "grams": 35}
+      ],
+      "techniques": [
+        "simmering",
+        "blending"
+      ],
+      "formats": [
+        "soup"
+      ],
+      "flavours": [
+        "savoury",
+        "earthy"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-spinach-corn-fritters",
+      "dish_id": "spinach-corn-fritters",
+      "ingredients": [
+        {"id": "spinach", "name": "Spinach", "family": "vegetables", "grams": 150},
+        {"id": "sweetcorn", "name": "Sweetcorn", "family": "vegetables", "grams": 180},
+        {"id": "plain_flour", "name": "Plain flour", "family": "grains", "grams": 110},
+        {"id": "egg", "name": "Eggs", "family": "eggs", "grams": 100},
+        {"id": "feta", "name": "Feta", "family": "dairy", "grams": 65},
+        {"id": "spring_onion", "name": "Spring onion", "family": "vegetables", "grams": 40}
+      ],
+      "techniques": [
+        "shallow-frying"
+      ],
+      "formats": [
+        "fritter"
+      ],
+      "flavours": [
+        "savoury",
+        "rich"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-apple-breakfast-oats",
+      "dish_id": "apple-breakfast-oats",
+      "ingredients": [
+        {"id": "apple", "name": "Apple", "family": "fruit", "grams": 180},
+        {"id": "oats", "name": "Rolled oats", "family": "grains", "grams": 100},
+        {"id": "milk", "name": "Milk", "family": "dairy", "grams": 360},
+        {"id": "honey", "name": "Honey", "family": "sweeteners", "grams": 15},
+        {"id": "almond", "name": "Almonds", "family": "nuts", "grams": 22}
+      ],
+      "techniques": [
+        "simmering"
+      ],
+      "formats": [
+        "porridge"
+      ],
+      "flavours": [
+        "sweet",
+        "fruity"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-beetroot-walnut-salad",
+      "dish_id": "beetroot-walnut-salad",
+      "ingredients": [
+        {"id": "beetroot", "name": "Beetroot", "family": "vegetables", "grams": 310},
+        {"id": "walnut", "name": "Walnuts", "family": "nuts", "grams": 65},
+        {"id": "feta", "name": "Feta", "family": "dairy", "grams": 100},
+        {"id": "lemon_juice", "name": "Lemon juice", "family": "fruit", "grams": 30},
+        {"id": "olive_oil", "name": "Olive oil", "family": "fats", "grams": 35}
+      ],
+      "techniques": [
+        "roasting",
+        "assembling"
+      ],
+      "formats": [
+        "salad"
+      ],
+      "flavours": [
+        "earthy",
+        "tangy"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-green-pea-pilaf",
+      "dish_id": "green-pea-pilaf",
+      "ingredients": [
+        {"id": "rice", "name": "Rice", "family": "grains", "grams": 250},
+        {"id": "green_pea", "name": "Garden peas", "family": "legumes", "grams": 160},
+        {"id": "vegetable_stock", "name": "Vegetable stock", "family": "liquids", "grams": 380},
+        {"id": "onion", "name": "Onion", "family": "vegetables", "grams": 90},
+        {"id": "basil", "name": "Basil", "family": "herbs", "grams": 20},
+        {"id": "olive_oil", "name": "Olive oil", "family": "fats", "grams": 25}
+      ],
+      "techniques": [
+        "sauteing",
+        "simmering"
+      ],
+      "formats": [
+        "rice-dish"
+      ],
+      "flavours": [
+        "savoury",
+        "herbal"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-sesame-cucumber-yogurt",
+      "dish_id": "sesame-cucumber-yogurt",
+      "ingredients": [
+        {"id": "yogurt", "name": "Yogurt", "family": "dairy", "grams": 250},
+        {"id": "cucumber", "name": "Cucumber", "family": "vegetables", "grams": 180},
+        {"id": "sesame", "name": "Sesame seeds", "family": "nuts", "grams": 35},
+        {"id": "lemon_juice", "name": "Lemon juice", "family": "fruit", "grams": 20},
+        {"id": "olive_oil", "name": "Olive oil", "family": "fats", "grams": 30}
+      ],
+      "techniques": [
+        "assembling"
+      ],
+      "formats": [
+        "dip"
+      ],
+      "flavours": [
+        "tangy",
+        "nutty"
+      ],
+      "source_rights": "approved"
+    },
+    {
+      "id": "ci-banana-almond-muffins",
+      "dish_id": "banana-almond-muffins",
+      "ingredients": [
+        {"id": "banana", "name": "Banana", "family": "fruit", "grams": 270},
+        {"id": "plain_flour", "name": "Plain flour", "family": "grains", "grams": 190},
+        {"id": "almond", "name": "Almonds", "family": "nuts", "grams": 85},
+        {"id": "butter", "name": "Butter", "family": "dairy", "grams": 75},
+        {"id": "brown_sugar", "name": "Brown sugar", "family": "sweeteners", "grams": 65},
+        {"id": "egg", "name": "Eggs", "family": "eggs", "grams": 100}
+      ],
+      "techniques": [
+        "baking"
+      ],
+      "formats": [
+        "cake"
+      ],
+      "flavours": [
+        "sweet",
+        "nutty"
+      ],
+      "source_rights": "approved"
+    }
+  ]
+}

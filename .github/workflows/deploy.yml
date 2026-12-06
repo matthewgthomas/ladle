@@ -1,0 +1,63 @@
+name: Publish Ladle to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '11 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ladle-pages
+  cancel-in-progress: false
+
+jobs:
+  release-status:
+    runs-on: ubuntu-latest
+    outputs:
+      ready: ${{ steps.snapshot.outputs.ready }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check for an approved release snapshot
+        id: snapshot
+        run: |
+          if test -f public/data/schedule.json; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "No release snapshot is checked in." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  validate:
+    needs: release-status
+    if: needs.release-status.outputs.ready == 'true'
+    uses: ./.github/workflows/validate.yml
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - run: npm run build -- --release
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - uses: actions/deploy-pages@v4
+        id: publish

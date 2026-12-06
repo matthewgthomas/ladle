@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ladle editorial dish selection",
+  "type": "object",
+  "required": ["dishes"],
+  "properties": {
+    "dishes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "source_ids"],
+        "properties": {
+          "id": {"$ref": "#/$defs/id"},
+          "name": {"type": "string", "minLength": 1},
+          "source_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"$ref": "#/$defs/source_id"}
+          },
+          "representative_source_id": {"$ref": "#/$defs/source_id"},
+          "source_url": {"type": "string", "pattern": "^https?://"},
+          "source_rights": {"type": "string"},
+          "review_status": {"type": "string"},
+          "aliases": {"$ref": "#/$defs/tags"},
+          "techniques": {"$ref": "#/$defs/tags"},
+          "formats": {"$ref": "#/$defs/tags"},
+          "flavours": {"$ref": "#/$defs/tags"},
+          "culinary_associations": {"$ref": "#/$defs/tags"},
+          "serving_temperature": {"$ref": "#/$defs/tags"},
+          "guess_eligible": {"type": "boolean"},
+          "puzzle_eligible": {"type": "boolean"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"},
+    "source_id": {"type": "string", "pattern": "^[0-9]+$"},
+    "tags": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+  }
+}

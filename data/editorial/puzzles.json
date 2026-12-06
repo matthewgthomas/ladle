@@ -1,0 +1,2132 @@
+{
+  "version": 1,
+  "puzzles": [
+    {
+      "id": "shakshuka",
+      "version": 1,
+      "dish_id": "shakshuka",
+      "reference_recipe_id": "recipe-16209",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        "cherry_tomato"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pan"
+      ],
+      "automatic_reveal_order": [
+        "egg",
+        "red_onion"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The sauce bubbles until it is thick enough to hold little wells."
+          },
+          {
+            "id": "technique-2",
+            "text": "A lid traps steam to set the tops of the eggs."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "A little sugar rounds out the tang of the tomato sauce."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is common to serve this North African and Middle Eastern favourite with bread for scooping."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Whole eggs poach in wells in the tomato sauce and are served straight from the pan."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Shakshuka is a dish of eggs cooked in a spiced tomato sauce. You can bring the whole pan to the table.",
+        "technique": "The sauce acts as the eggs’ poaching liquid. A lid traps enough steam to set the whites while the yolks stay soft.",
+        "related_dish_ids": [
+          "huevos-rancheros",
+          "tomato-baked-eggs",
+          "green-shakshuka"
+        ]
+      },
+      "review_status": "preview",
+      "treemap_configuration": {
+        "preferred": [
+          "olive_oil",
+          "red_chilli"
+        ],
+        "groups": [
+          {
+            "id": "seasonings",
+            "name": "Seasonings",
+            "family": "herbs",
+            "ingredient_ids": [
+              "garlic",
+              "caster_sugar",
+              "fresh_coriander"
+            ]
+          }
+        ]
+      },
+      "image": {
+        "src": "images/shakshuka.webp",
+        "alt": "Illustration of poached eggs in a skillet of spiced tomatoes"
+      },
+      "source_url": "https://www.bbcgoodfood.com/recipes/7573/spicy-tomato-baked-eggs",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "tiramisu",
+      "version": 1,
+      "dish_id": "tiramisu",
+      "reference_recipe_id": "recipe-16880",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "double_cream",
+          "cream"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served chilled",
+        "Layered"
+      ],
+      "automatic_reveal_order": [
+        "mascarpone",
+        "coffee"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "A brief dip softens the biscuits without turning them to mush."
+          },
+          {
+            "id": "technique-2",
+            "text": "This dessert sets as it rests in the fridge."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The top has a bitter dusting that contrasts with the soft cream."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Its Italian name is often translated as “pick me up.”"
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Coffee-dipped sponge fingers alternate with layers of mascarpone cream."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tiramisu layers coffee-soaked biscuits with mascarpone cream and a dusting of cocoa.",
+        "technique": "The biscuits soften as the dessert chills. Their structure supports the layers even after they have absorbed the coffee.",
+        "related_dish_ids": [
+          "panna-cotta",
+          "chocolate-mousse",
+          "eton-mess-trifle"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/9652/bestever-tiramisu",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "jollof-rice",
+      "version": 1,
+      "dish_id": "jollof-rice",
+      "reference_recipe_id": "recipe-15124",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "basmati_rice",
+          "rice"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pot"
+      ],
+      "automatic_reveal_order": [
+        [
+          "red_pepper",
+          "bell_pepper"
+        ],
+        [
+          "tomato_puree",
+          "tomato_paste"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "A blended pepper base cooks down before the grains go in."
+          },
+          {
+            "id": "technique-2",
+            "text": "In this recipe a covered casserole finishes cooking the grains in the oven."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The pepper base brings sweetness and a Scotch bonnet can add extra heat."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This dish has many regional expressions across West Africa."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "It is a reddish, pepper-and-tomato seasoned rice often served at West African celebrations."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Jollof is a family of West African rice dishes. In this reference recipe, the rice cooks in a pepper and tomato base.",
+        "technique": "Cooking the rice in the seasoning gives the grains colour and flavour throughout. Different cooks reach for different rice varieties and heat sources.",
+        "related_dish_ids": [
+          "vegetable-biryani",
+          "seafood-paella",
+          "nasi-goreng"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/4750/jollof-rice-with-chicken",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "okonomiyaki",
+      "version": 1,
+      "dish_id": "okonomiyaki",
+      "reference_recipe_id": "recipe-11152",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "cabbage",
+          "sweetheart_cabbage"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Griddled"
+      ],
+      "automatic_reveal_order": [
+        [
+          "plain_flour",
+          "wheat_flour",
+          "flour"
+        ],
+        "egg"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Shredded vegetables are stirred into a thick batter."
+          },
+          {
+            "id": "technique-2",
+            "text": "It is cooked as one broad round and turned to brown both surfaces."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "This reference gets a savoury contrast from prawns and bacon."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Osaka and Hiroshima are associated with different ways of making this dish."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "This Japanese savoury pancake gets its bulk and crunch from shredded cabbage."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Okonomiyaki is a Japanese savoury pancake. This variation mixes cabbage and spring onion into the batter instead of building separate layers.",
+        "technique": "The shredded cabbage gives the pancake structure while the egg and flour hold it together as it browns.",
+        "related_dish_ids": [
+          "courgette-fritters",
+          "american-pancakes",
+          "korean-fried-chicken"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/okonomiyaki",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "tarte-tatin",
+      "version": 1,
+      "dish_id": "tarte-tatin",
+      "reference_recipe_id": "recipe-10481",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "apple",
+          "dessert_apple"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served warm",
+        "Baked pastry"
+      ],
+      "automatic_reveal_order": [
+        "puff_pastry",
+        [
+          "unsalted_butter",
+          "butter"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The fruit is arranged in the pan before the pastry goes on."
+          },
+          {
+            "id": "technique-2",
+            "text": "It is turned out while the caramel is still soft enough to release."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Butter-rich caramel brings a toasted edge to the sweet fruit."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is a French dessert that can be served with a spoon of crème fraîche."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "The apple tart bakes upside down. The pastry underneath it at serving was on top in the oven."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tarte Tatin is a caramelised apple tart baked with the pastry over the fruit and flipped to serve.",
+        "technique": "The apples cook in the caramel under the pastry. Turning it out preserves a crisp base and puts the glossy fruit on show.",
+        "related_dish_ids": [
+          "apple-pie",
+          "apple-strudel",
+          "lemon-tart"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/tarte-tatin",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "hummus",
+      "version": 1,
+      "dish_id": "hummus",
+      "reference_recipe_id": "recipe-567",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "chickpea",
+          "chickpeas"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served at room temperature",
+        "Blended"
+      ],
+      "automatic_reveal_order": [
+        "tahini",
+        [
+          "lemon_juice",
+          "lemon"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The main ingredient is already cooked before it goes into the blender."
+          },
+          {
+            "id": "technique-2",
+            "text": "A little liquid helps the thick mixture blend to a smooth, spoonable texture."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Sesame gives the dip its nutty note."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This is a familiar part of a mezze spread."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "The classic combination is chickpeas, sesame paste, lemon, garlic and olive oil."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Hummus combines chickpeas, tahini and lemon in a smooth dip.",
+        "technique": "Tahini contributes toasted sesame flavour and blends with the lemon juice to give the chickpea purée a creamy texture.",
+        "related_dish_ids": [
+          "baba-ganoush",
+          "falafel",
+          "tzatziki"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2029/homemade-houmous",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "seafood-paella",
+      "version": 1,
+      "dish_id": "seafood-paella",
+      "reference_recipe_id": "recipe-9588",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "paella_rice",
+          "rice"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pan"
+      ],
+      "automatic_reveal_order": [
+        [
+          "mussel",
+          "mussels"
+        ],
+        [
+          "monkfish",
+          "king_prawn",
+          "prawn"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The grains simmer in a shallow layer to take up the cooking liquid."
+          },
+          {
+            "id": "technique-2",
+            "text": "Some of the shellfish cook right on top of the rice."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Smoked paprika and saffron season the rice."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The wide, shallow pan is closely associated with Valencian rice cookery."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "The saffron-seasoned Spanish rice is topped with prawns and mussels."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "This seafood paella cooks rice, monkfish and shellfish together in a wide, shallow pan.",
+        "technique": "The shallow layer encourages even absorption. Letting the grains settle can also create a toasted layer on the bottom.",
+        "related_dish_ids": [
+          "jollof-rice",
+          "jambalaya",
+          "mushroom-risotto"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/seafood-paella",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "creme-brulee",
+      "version": 1,
+      "dish_id": "creme-brulee",
+      "reference_recipe_id": "recipe-16980",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "double_cream",
+          "cream"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served chilled",
+        "Baked custard"
+      ],
+      "automatic_reveal_order": [
+        [
+          "egg_yolk",
+          "egg"
+        ],
+        [
+          "golden_caster_sugar",
+          "caster_sugar",
+          "sugar"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Individual dishes sit in a tray of water to set gently."
+          },
+          {
+            "id": "technique-2",
+            "text": "The custard cools before a high-heat finish."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The crisp surface tastes of toasted sugar and the middle carries vanilla."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The French name translates to “burnt cream.”"
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Tap the glassy caramel lid with a spoon and it cracks over the cold custard."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Crème brûlée pairs a soft vanilla custard with a thin crust of caramelised sugar.",
+        "technique": "A water bath slows the custard’s cooking. A fierce burst of heat later hardens the sugar while the chilled custard stays smooth.",
+        "related_dish_ids": [
+          "creme-caramel",
+          "panna-cotta",
+          "lemon-posset"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2745/ultimate-crme-brle-",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "pad-thai",
+      "version": 1,
+      "dish_id": "pad-thai",
+      "reference_recipe_id": "recipe-13486",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "rice_noodle",
+          "noodle"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Stir-fried"
+      ],
+      "automatic_reveal_order": [
+        "prawn",
+        "bean_sprouts"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The noodles soften before they are tossed over high heat."
+          },
+          {
+            "id": "technique-2",
+            "text": "An egg cooks in the same hot pan as the noodles."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Tamarind gives the sauce its sharp, fruity tang."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "In Thailand this noodle dish is often finished at the table with lime and peanuts."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "A Thai rice-noodle stir-fry with tamarind, fish sauce, bean sprouts and crushed peanuts."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Pad Thai is a Thai stir-fried noodle dish, often balanced with tamarind, fish sauce and sugar.",
+        "technique": "A fast toss lets the softened rice noodles pick up the sauce while the fresh sprouts retain some crunch.",
+        "related_dish_ids": [
+          "chow-mein",
+          "singapore-noodles",
+          "yaki-udon"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/4397/pad-thai",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "tabbouleh",
+      "version": 1,
+      "dish_id": "tabbouleh",
+      "reference_recipe_id": "recipe-16668",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "tomato"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served chilled",
+        "Chopped salad"
+      ],
+      "automatic_reveal_order": [
+        [
+          "bulgur_wheat",
+          "bulgur"
+        ],
+        [
+          "flat_leaf_parsley",
+          "parsley"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The grain softens before it joins the chopped vegetables."
+          },
+          {
+            "id": "technique-2",
+            "text": "Chopping the fresh herbs finely helps distribute them through each bite."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Lemon, mint and parsley do most of the seasoning."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It often shares a Levantine mezze table with hummus."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "This chopped tomato, parsley and mint salad usually contains bulgur."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tabbouleh is a Levantine herb salad with parsley, mint, tomatoes and bulgur.",
+        "technique": "Bulgur is wheat that has been parboiled, dried and cracked. Once softened, it takes up the lemon-and-oil dressing without weighing down the herbs.",
+        "related_dish_ids": [
+          "fattoush",
+          "couscous-salad",
+          "greek-salad"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/12287/tabbouleh",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "cornbread",
+      "version": 1,
+      "dish_id": "cornbread",
+      "reference_recipe_id": "recipe-10632",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "buttermilk"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Quick bread"
+      ],
+      "automatic_reveal_order": [
+        "cornmeal",
+        [
+          "plain_flour",
+          "wheat_flour",
+          "flour",
+          "egg"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "A chemical leavener does the work that yeast would do in a risen dough."
+          },
+          {
+            "id": "technique-2",
+            "text": "This recipe softens onion in butter before mixing it through the batter."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The grain brings a subtle sweetness alongside the buttery edge."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Versions of this side are well known in the southern United States."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "The main grain is ground maize, giving the loaf a yellow, slightly gritty crumb."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Cornbread is a quick bread that uses ground maize. This savoury variation includes a little onion.",
+        "technique": "The buttermilk and baking powder help produce lift. Cornmeal gives the crumb a more granular texture than all-wheat bread.",
+        "related_dish_ids": [
+          "irish-soda-bread",
+          "southern-fried-chicken",
+          "chilli-con-carne"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/cornbread",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "guacamole",
+      "version": 1,
+      "dish_id": "guacamole",
+      "reference_recipe_id": "recipe-16401",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        "avocado"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served at room temperature",
+        "Uncooked dip"
+      ],
+      "automatic_reveal_order": [
+        [
+          "lime_juice",
+          "lime"
+        ],
+        [
+          "fresh_coriander",
+          "coriander",
+          "cilantro"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The dominant fruit is mashed and can be left a little chunky."
+          },
+          {
+            "id": "technique-2",
+            "text": "The seasoning is chopped before it is folded into the soft base."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "It is creamy with a bright squeeze of citrus."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is often served alongside salsa in Mexican cooking."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Ripe avocado forms the entire creamy base of this Mexican dip."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Guacamole is an avocado dip seasoned here with lime, chilli, garlic and coriander.",
+        "technique": "As ripe avocado is crushed, its soft flesh binds the dip without cream or mayonnaise. Lime balances the richness.",
+        "related_dish_ids": [
+          "pico-de-gallo",
+          "hummus",
+          "tzatziki"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/1414640/great-guacamole",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "beef-rendang",
+      "version": 1,
+      "dish_id": "beef-rendang",
+      "reference_recipe_id": "recipe-9440",
+      "difficulty": "Hard",
+      "initial_reveals": [
+        [
+          "beef",
+          "beef_shin"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Slow cooked"
+      ],
+      "automatic_reveal_order": [
+        "coconut_milk",
+        [
+          "desiccated_coconut",
+          "shallot",
+          "lemongrass"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The meat cooks slowly as its aromatic sauce reduces."
+          },
+          {
+            "id": "technique-2",
+            "text": "The recipe toasts shredded coconut for a deeper flavour."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Tamarind lifts a rich coconut base scented with lemongrass and galangal."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The dish is closely associated with Minangkabau cooking in Indonesia."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Beef cooks with coconut and aromatics until the sauce coats it in a concentrated layer."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Rendang slowly cooks meat with coconut milk and aromatics until the sauce clings to the meat.",
+        "technique": "As water evaporates, the fat from the coconut remains and the sauce concentrates. A dry finish is important to many versions.",
+        "related_dish_ids": [
+          "beef-massaman-curry",
+          "beef-goulash",
+          "lamb-tagine"
+        ]
+      },
+      "review_status": "preview",
+      "treemap_configuration": {
+        "view_note": "The fingerprint covers the beef and its sauce. The rice served alongside is separate."
+      },
+      "source_url": "https://www.bbcgoodfood.com/recipes/beef-rendang-turmeric-rice",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "lemon-posset",
+      "version": 1,
+      "dish_id": "lemon-posset",
+      "reference_recipe_id": "recipe-7871",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "double_cream",
+          "cream"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served chilled",
+        "Set cream"
+      ],
+      "automatic_reveal_order": [
+        [
+          "golden_caster_sugar",
+          "caster_sugar",
+          "sugar"
+        ],
+        [
+          "lemon_juice",
+          "lemon"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The cream and sugar are heated together before the fruit juice is added."
+          },
+          {
+            "id": "technique-2",
+            "text": "The mixture thickens in small glasses as it chills."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The flavour is both creamy and sharply citrusy."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This British dessert is often brought to the table with shortbread."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Lemon juice sets sweetened cream without eggs or gelatine."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Lemon posset is a chilled dessert made by adding lemon juice to sweetened cream.",
+        "technique": "Acid changes how milk proteins interact. That is enough to thicken this mixture as it chills without the eggs used in custard.",
+        "related_dish_ids": [
+          "panna-cotta",
+          "creme-brulee",
+          "lemon-curd"
+        ]
+      },
+      "review_status": "preview",
+      "treemap_configuration": {
+        "view_note": "The fingerprint covers the lemon cream. The shortbread served alongside is separate."
+      },
+      "source_url": "https://www.bbcgoodfood.com/recipes/3090678/lemon-posset-with-sugaredalmond-shortbread",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "ratatouille",
+      "version": 1,
+      "dish_id": "ratatouille",
+      "reference_recipe_id": "recipe-1187",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "aubergine",
+          "eggplant"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Vegetable dish"
+      ],
+      "automatic_reveal_order": [
+        [
+          "courgette",
+          "zucchini"
+        ],
+        "tomato"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The larger vegetable pieces are browned in batches."
+          },
+          {
+            "id": "technique-2",
+            "text": "The vegetables finish together in a tomato-rich pan."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Basil, ripe tomatoes and a little vinegar make a bright finish."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is associated with the cookery of Provence."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Courgettes, aubergines, tomatoes and peppers form the core of this Provençal dish."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Ratatouille brings several summer vegetables together in a Provençal stew.",
+        "technique": "Browning the vegetables separately first lets each cook at its own pace and helps retain its texture in the final sauce.",
+        "related_dish_ids": [
+          "aubergine-parmigiana",
+          "shakshuka",
+          "moussaka"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2903/ratatouille",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "baklava",
+      "version": 1,
+      "dish_id": "baklava",
+      "reference_recipe_id": "recipe-11204",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "filo_pastry",
+          "phyllo"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served at room temperature",
+        "Layered pastry"
+      ],
+      "automatic_reveal_order": [
+        "pistachio",
+        [
+          "honey",
+          "golden_caster_sugar",
+          "caster_sugar"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Very thin pastry sheets are stacked with butter between them."
+          },
+          {
+            "id": "technique-2",
+            "text": "A fragrant syrup soaks into the baked layers."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Orange blossom, honey and cardamom scent the syrup."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This pastry has many related forms across the eastern Mediterranean and Middle East."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Paper-thin filo layers enclose nuts and absorb a sweet syrup after baking."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Baklava layers thin sheets of pastry and nuts, then adds syrup to the baked pastry.",
+        "technique": "Butter between the sheets helps them bake into distinct flakes. Scoring the pastry before baking makes the layers easier to portion.",
+        "related_dish_ids": [
+          "apple-strudel",
+          "spanakopita",
+          "galette-des-rois"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/nutty-baklava",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "nasi-goreng",
+      "version": 1,
+      "dish_id": "nasi-goreng",
+      "reference_recipe_id": "recipe-10899",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "long_grain_rice",
+          "rice"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Stir-fried"
+      ],
+      "automatic_reveal_order": [
+        "egg",
+        [
+          "shallot",
+          "chicken_breast",
+          "prawn"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The main grain is cooked and cooled before it hits the hot pan."
+          },
+          {
+            "id": "technique-2",
+            "text": "This reference cuts an omelette into strips to finish the dish."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Indonesian sweet soy sauce gives this version a savoury sweetness."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Its Indonesian name translates as “fried rice.”"
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "A spice paste and kecap manis coat the rice in this Indonesian stir-fry."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Nasi goreng is Indonesian fried rice. This variation seasons the grains with sweet soy sauce and a Balinese spice paste.",
+        "technique": "Cool, dry cooked rice separates in the hot pan so the grains fry and pick up the sauce.",
+        "related_dish_ids": [
+          "egg-fried-rice",
+          "bibimbap",
+          "jollof-rice"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/nasi-goreng-indonesian-stir-fried-rice",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "pesto-alla-genovese",
+      "version": 1,
+      "dish_id": "pesto-alla-genovese",
+      "reference_recipe_id": "recipe-15419",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        "olive_oil"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served at room temperature",
+        "Sauce"
+      ],
+      "automatic_reveal_order": [
+        "basil",
+        [
+          "pine_nut",
+          "parmesan"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The sauce is blended without simmering."
+          },
+          {
+            "id": "technique-2",
+            "text": "This version briefly toasts the nuts before blending."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Fresh herbs bring fragrance, while hard cheese gives it a salty edge."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is associated with Genoa and the surrounding region of Liguria."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Fresh basil, pine nuts, hard cheese, garlic and olive oil make this fragrant green sauce."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Pesto alla Genovese is a basil sauce with pine nuts, garlic, olive oil and hard cheese.",
+        "technique": "Crushing fresh basil releases its aroma into the oil. Since the blend is not heated again, its fresh herbal character stays apparent.",
+        "related_dish_ids": [
+          "chimichurri",
+          "salsa-verde",
+          "pesto-pasta"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/1507660/classic-pesto",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "saag-paneer",
+      "version": 1,
+      "dish_id": "saag-paneer",
+      "reference_recipe_id": "recipe-12116",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "spinach"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Leafy curry"
+      ],
+      "automatic_reveal_order": [
+        "paneer",
+        "onion"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Firm cubes are browned in the pan before being folded into the greens."
+          },
+          {
+            "id": "technique-2",
+            "text": "The greens wilt first and then get chopped for a softer base."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The spiced greens bring an earthy contrast to the mild cheese."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "In South Asian cooking, “saag” can refer to a preparation of leafy greens."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Firm paneer cubes sit in a mound of spiced greens, here spinach."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Saag paneer pairs spiced leafy greens with chunks of fresh, firm paneer. This recipe uses spinach.",
+        "technique": "Paneer holds its shape over heat. Browning the cubes separately gives them a crust before they join the soft greens.",
+        "related_dish_ids": [
+          "chana-masala",
+          "tarka-dhal",
+          "malai-kofta"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/saag-paneer",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "ceviche",
+      "version": 1,
+      "dish_id": "ceviche",
+      "reference_recipe_id": "recipe-15165",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "white_fish",
+          "fish"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served chilled",
+        "Seafood dish"
+      ],
+      "automatic_reveal_order": [
+        [
+          "lime_juice",
+          "lime"
+        ],
+        [
+          "red_onion",
+          "tomato"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Very fresh fish is thinly cut before a short bath in citrus."
+          },
+          {
+            "id": "technique-2",
+            "text": "The texture firms and turns opaque during marinating."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Sharp lime is the focus, with fresh chilli and coriander alongside."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Many Latin American coastal cuisines have their own versions. Ceviche is particularly associated with Peru."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "No pan is involved. Lime juice transforms the surface of the sliced fish."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Ceviche is a preparation of fish or seafood marinated in citrus. This version combines white fish, lime, red onion and chilli.",
+        "technique": "Acid changes how the fish proteins fold, so the flesh firms and turns opaque.",
+        "related_dish_ids": [
+          "salmon-gravlax",
+          "prawn-cocktail",
+          "vietnamese-prawn-summer-rolls"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/1853678/ceviche",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "irish-soda-bread",
+      "version": 1,
+      "dish_id": "irish-soda-bread",
+      "reference_recipe_id": "recipe-13190",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "buttermilk"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Quick bread"
+      ],
+      "automatic_reveal_order": [
+        [
+          "wholemeal_flour",
+          "plain_flour",
+          "wheat_flour"
+        ],
+        [
+          "porridge_oats",
+          "oat",
+          "oats"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The dough is ready for the oven immediately after mixing."
+          },
+          {
+            "id": "technique-2",
+            "text": "A cross is cut into the top before baking."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Buttermilk contributes a mild tang and this loaf uses wholemeal flour and oats."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This loaf is associated with Irish home baking."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Bicarbonate of soda reacts with the buttermilk to lift the dough without yeast."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Irish soda bread is a quick bread raised by bicarbonate of soda. This loaf mixes white and wholemeal flour with rolled oats.",
+        "technique": "Buttermilk supplies the acid that reacts with the bicarbonate of soda, creating bubbles as soon as the dough is mixed.",
+        "related_dish_ids": [
+          "cornbread",
+          "sourdough-bread",
+          "cheese-scones"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/1432/irish-soda-bread",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "tom-yum",
+      "version": 1,
+      "dish_id": "tom-yum",
+      "reference_recipe_id": "recipe-889",
+      "difficulty": "Hard",
+      "initial_reveals": [
+        [
+          "chicken_stock",
+          "stock"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Soup"
+      ],
+      "automatic_reveal_order": [
+        [
+          "prawn",
+          "king_prawn"
+        ],
+        [
+          "lime_juice",
+          "fish_sauce",
+          "galangal"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The aromatic roots and stalks steep in the cooking liquid first."
+          },
+          {
+            "id": "technique-2",
+            "text": "The prawns go in near the end, so they stay tender."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Lime juice and fresh chillies give the broth a distinctly hot and sour balance."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is a family of Thai soups. This one is the prawn version."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Galangal, lemongrass and makrut lime leaves scent this clear Thai prawn soup."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tom yum is a Thai hot-and-sour soup. This version adds prawns to a broth infused with fresh aromatics.",
+        "technique": "Bruising the lemongrass releases its scent. Lime juice added towards the end supplies the broth’s bright edge.",
+        "related_dish_ids": [
+          "prawn-and-coconut-laksa",
+          "miso-chicken-and-rice-soup",
+          "seafood-paella"
+        ]
+      },
+      "review_status": "preview",
+      "treemap_configuration": {
+        "view_note": "The broth is included because it is an essential part of this soup."
+      },
+      "source_url": "https://www.bbcgoodfood.com/recipes/1916646/tom-yum-hot-and-sour-soup-with-prawns",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "chocolate-mousse",
+      "version": 1,
+      "dish_id": "chocolate-mousse",
+      "reference_recipe_id": "recipe-12466",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "egg_white",
+          "egg"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served chilled",
+        "Aerated dessert"
+      ],
+      "automatic_reveal_order": [
+        "dark_chocolate",
+        [
+          "golden_caster_sugar",
+          "caster_sugar",
+          "sugar"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Whisking creates a foam before the main flavouring is added."
+          },
+          {
+            "id": "technique-2",
+            "text": "A gentle fold keeps bubbles in the mixture before it chills."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Dark chocolate gives a bittersweet taste to the light mixture."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The French name of the dessert also means “foam.”"
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Whipped egg whites give melted chocolate a spoonable, airy texture."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Chocolate mousse is aerated chocolate dessert. In this version, beaten egg whites create the bubbles.",
+        "technique": "Folding the chocolate through the egg whites keeps the mixture light. If it is stirred hard, the foam collapses.",
+        "related_dish_ids": [
+          "chocolate-souffle",
+          "chocolate-fondant",
+          "tiramisu"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/easy-chocolate-mousse-",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "chana-masala",
+      "version": 1,
+      "dish_id": "chana-masala",
+      "reference_recipe_id": "recipe-12113",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "chickpea",
+          "chickpeas"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Legume curry"
+      ],
+      "automatic_reveal_order": [
+        [
+          "tomato",
+          "canned_tomato"
+        ],
+        [
+          "onion",
+          "ginger",
+          "ghee"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "A base of blended onion and aromatics is cooked before the main ingredient."
+          },
+          {
+            "id": "technique-2",
+            "text": "The legume simmers in the spiced sauce until it is coated."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Tart amchoor or lemon can lift the earthy spices."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Versions of this chickpea curry are common in South Asian cooking."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Chickpeas simmer in a tomato sauce full of ginger, cumin and other spices."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Chana masala is a spiced chickpea dish. This version builds the sauce with onion, tomatoes and an optional pinch of dried mango powder.",
+        "technique": "Cooking the spice mixture before adding the legumes disperses fat-soluble aroma compounds into the sauce.",
+        "related_dish_ids": [
+          "hummus",
+          "tarka-dhal",
+          "saag-paneer"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/chana-masala",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "spanakopita",
+      "version": 1,
+      "dish_id": "spanakopita",
+      "reference_recipe_id": "recipe-13939",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "spinach"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Filled pastry"
+      ],
+      "automatic_reveal_order": [
+        "feta",
+        [
+          "filo_pastry",
+          "phyllo",
+          "egg"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The spinach is wilted and squeezed before it goes into the filling."
+          },
+          {
+            "id": "technique-2",
+            "text": "The filling bakes inside sheets of very thin pastry."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Salty, tangy cheese seasons the greens."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Versions of this Greek pie can be made as individual parcels or as one big pie."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Spinach and feta are folded inside flaky filo in this Greek pie."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Spanakopita is a Greek spinach pie in filo pastry. This version includes feta and a little sun-dried tomato.",
+        "technique": "Squeezing out moisture from the spinach keeps the filo from steaming through during the bake.",
+        "related_dish_ids": [
+          "baklava",
+          "quiche-lorraine",
+          "moussaka"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/4540/crispy-greekstyle-pie-",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "gazpacho",
+      "version": 1,
+      "dish_id": "gazpacho",
+      "reference_recipe_id": "recipe-1754",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "tomato",
+          "passata"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served chilled",
+        "Soup"
+      ],
+      "automatic_reveal_order": [
+        [
+          "red_pepper",
+          "bell_pepper"
+        ],
+        [
+          "white_bread",
+          "bread",
+          "red_onion",
+          "olive_oil"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The vegetables are blended rather than cooked to soften them."
+          },
+          {
+            "id": "technique-2",
+            "text": "A little bread helps give the soup body."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Ripe tomato and wine vinegar balance sweet fruit and sharp acidity."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The cold soup is associated with Andalusia, in southern Spain."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "It is a chilled Spanish soup of blended tomatoes, peppers, garlic and olive oil."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Gazpacho is a cold blended vegetable soup. This version combines fresh tomatoes and peppers with bread, passata and stock.",
+        "technique": "Bread thickens as it takes up liquid. Blending it through with the olive oil helps give the soup an even texture.",
+        "related_dish_ids": [
+          "tomato-soup",
+          "pico-de-gallo",
+          "ratatouille"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/1396636/gazpacho",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "mushroom-risotto",
+      "version": 1,
+      "dish_id": "mushroom-risotto",
+      "reference_recipe_id": "recipe-724",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "risotto_rice",
+          "arborio_rice",
+          "rice"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pan"
+      ],
+      "automatic_reveal_order": [
+        [
+          "mushroom",
+          "porcini_mushroom",
+          "chestnut_mushroom"
+        ],
+        [
+          "parmesan",
+          "onion",
+          "butter"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Hot cooking liquid goes in gradually as the grains absorb it."
+          },
+          {
+            "id": "technique-2",
+            "text": "The grains are stirred during cooking to create a soft, flowing texture."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Earthy fungi and hard Italian cheese give it a strong savoury note."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This creamy rice preparation is associated with northern Italy."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Starchy risotto rice absorbs stock, while mushrooms provide the defining flavour."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Mushroom risotto is a slow-cooked rice dish with mushrooms and hard cheese.",
+        "technique": "Stirring while the grains simmer releases starch into the liquid. The creamy consistency develops even before adding cheese.",
+        "related_dish_ids": [
+          "seafood-paella",
+          "mushroom-pilaf",
+          "jollof-rice"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2364/mushroom-risotto",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "tzatziki",
+      "version": 1,
+      "dish_id": "tzatziki",
+      "reference_recipe_id": "recipe-3274",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "greek_yogurt",
+          "yogurt"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served chilled",
+        "Uncooked dip"
+      ],
+      "automatic_reveal_order": [
+        "cucumber",
+        [
+          "olive_oil",
+          "garlic"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The watery vegetable is grated before it is stirred in."
+          },
+          {
+            "id": "technique-2",
+            "text": "Letting the mixture rest helps the garlic flavour spread."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Yogurt provides a gentle acidity and mint keeps the finish fresh."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is a familiar accompaniment to Greek grilled meats and a common dip with bread."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Grated cucumber and garlic are stirred into thick Greek yogurt."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tzatziki is a cold yogurt sauce flavoured with cucumber, garlic and herbs.",
+        "technique": "Thick yogurt lets the sauce hold a spoonable texture despite the water in the cucumber. Draining or squeezing the cucumber helps too.",
+        "related_dish_ids": [
+          "raita",
+          "hummus",
+          "guacamole"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/383616/tzatziki",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "falafel",
+      "version": 1,
+      "dish_id": "falafel",
+      "reference_recipe_id": "recipe-13599",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "chickpea",
+          "chickpeas"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served warm",
+        "Pan-fried"
+      ],
+      "automatic_reveal_order": [
+        "egg",
+        [
+          "onion",
+          "plain_flour",
+          "wheat_flour"
+        ]
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The paste is shaped into small patties before going into hot oil."
+          },
+          {
+            "id": "technique-2",
+            "text": "This reference uses cooked beans and a binder to keep the patties together."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Cumin and ground coriander bring an earthy spice note."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "A familiar street-food serving is inside flatbread with vegetables and sauce."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "This version makes the fried patties from chickpeas. Egyptian versions often use fava beans."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Falafel are fried patties or balls made with ground legumes and spices. This version uses chickpeas and an egg binder.",
+        "technique": "A browned crust holds the softer centre. Recipes using soaked, uncooked chickpeas use a different grinding and mixing approach to give structure.",
+        "related_dish_ids": [
+          "hummus",
+          "courgette-fritters",
+          "spicy-bean-burgers"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2589/spicy-falafels",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "moussaka",
+      "version": 1,
+      "dish_id": "moussaka",
+      "reference_recipe_id": "recipe-10125",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        [
+          "aubergine",
+          "eggplant"
+        ]
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Layered bake"
+      ],
+      "automatic_reveal_order": [
+        "minced_lamb",
+        "potato"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "The filling is cooked on the hob before the layers are assembled."
+          },
+          {
+            "id": "technique-2",
+            "text": "The creamy top browns in the oven over slices of vegetable."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "A lightly spiced meat filling sits between soft vegetables and a rich top."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "There are many versions around the eastern Mediterranean. This one follows the Greek-style layered bake."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Aubergine, lamb and a creamy topping are the three characteristic layers in this version."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "This Greek-style moussaka layers aubergine, seasoned lamb and potatoes with a creamy topping.",
+        "technique": "Pre-cooking the vegetable slices softens them and helps control the moisture of the assembled bake.",
+        "related_dish_ids": [
+          "ratatouille",
+          "aubergine-parmigiana",
+          "lasagne"
+        ]
+      },
+      "review_status": "preview",
+      "source_url": "https://www.bbcgoodfood.com/recipes/cheats-moussaka",
+      "source_name": "Good Food"
+    },
+    {
+      "id": "banana-bread",
+      "version": 1,
+      "dish_id": "banana-bread",
+      "reference_recipe_id": "recipe-7529",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        [
+          "butter",
+          "unsalted_butter"
+        ]
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served at room temperature",
+        "Baked loaf"
+      ],
+      "automatic_reveal_order": [
+        [
+          "self_raising_flour",
+          "flour"
+        ],
+        "banana"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Softened butter is beaten with sugar until it holds tiny air bubbles."
+          },
+          {
+            "id": "technique-2",
+            "text": "The fruit is mashed into the batter before it goes in the oven."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "This version has a simple icing and dried fruit chips on top."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "It is a popular way to use overripe fruit from the fruit bowl."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Very ripe bananas keep this sweet, sliced loaf moist."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Banana bread is a sweet loaf that gets its flavour and much of its moisture from mashed ripe bananas.",
+        "technique": "Creaming the butter and sugar traps small air bubbles. Baking powder helps them expand in the oven, so the ripe fruit can add moisture without weighing the crumb down.",
+        "related_dish_ids": [
+          "pumpkin-bread",
+          "lemon-drizzle-cake",
+          "carrot-cake"
+        ]
+      },
+      "source_url": "https://www.bbcgoodfood.com/recipes/8469/banana-bread",
+      "source_name": "Good Food",
+      "review_status": "preview"
+    }
+  ]
+}

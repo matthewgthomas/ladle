@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "date": "2026-12-06",
+      "puzzle_id": "shakshuka",
+      "version": 1,
+      "number": 1
+    },
+    {
+      "date": "2026-12-07",
+      "puzzle_id": "tiramisu",
+      "version": 1,
+      "number": 2
+    },
+    {
+      "date": "2026-12-08",
+      "puzzle_id": "jollof-rice",
+      "version": 1,
+      "number": 3
+    },
+    {
+      "date": "2026-12-09",
+      "puzzle_id": "okonomiyaki",
+      "version": 1,
+      "number": 4
+    },
+    {
+      "date": "2026-12-10",
+      "puzzle_id": "tarte-tatin",
+      "version": 1,
+      "number": 5
+    },
+    {
+      "date": "2026-12-11",
+      "puzzle_id": "hummus",
+      "version": 1,
+      "number": 6
+    },
+    {
+      "date": "2026-12-12",
+      "puzzle_id": "seafood-paella",
+      "version": 1,
+      "number": 7
+    },
+    {
+      "date": "2026-12-13",
+      "puzzle_id": "creme-brulee",
+      "version": 1,
+      "number": 8
+    },
+    {
+      "date": "2026-12-14",
+      "puzzle_id": "pad-thai",
+      "version": 1,
+      "number": 9
+    },
+    {
+      "date": "2026-12-15",
+      "puzzle_id": "tabbouleh",
+      "version": 1,
+      "number": 10
+    },
+    {
+      "date": "2026-12-16",
+      "puzzle_id": "cornbread",
+      "version": 1,
+      "number": 11
+    },
+    {
+      "date": "2026-12-17",
+      "puzzle_id": "guacamole",
+      "version": 1,
+      "number": 12
+    },
+    {
+      "date": "2026-12-18",
+      "puzzle_id": "beef-rendang",
+      "version": 1,
+      "number": 13
+    },
+    {
+      "date": "2026-12-19",
+      "puzzle_id": "lemon-posset",
+      "version": 1,
+      "number": 14
+    },
+    {
+      "date": "2026-12-20",
+      "puzzle_id": "ratatouille",
+      "version": 1,
+      "number": 15
+    },
+    {
+      "date": "2026-12-21",
+      "puzzle_id": "baklava",
+      "version": 1,
+      "number": 16
+    },
+    {
+      "date": "2026-12-22",
+      "puzzle_id": "nasi-goreng",
+      "version": 1,
+      "number": 17
+    },
+    {
+      "date": "2026-12-23",
+      "puzzle_id": "pesto-alla-genovese",
+      "version": 1,
+      "number": 18
+    },
+    {
+      "date": "2026-12-24",
+      "puzzle_id": "saag-paneer",
+      "version": 1,
+      "number": 19
+    },
+    {
+      "date": "2026-12-25",
+      "puzzle_id": "ceviche",
+      "version": 1,
+      "number": 20
+    },
+    {
+      "date": "2026-12-26",
+      "puzzle_id": "irish-soda-bread",
+      "version": 1,
+      "number": 21
+    },
+    {
+      "date": "2026-12-27",
+      "puzzle_id": "tom-yum",
+      "version": 1,
+      "number": 22
+    },
+    {
+      "date": "2026-12-28",
+      "puzzle_id": "chocolate-mousse",
+      "version": 1,
+      "number": 23
+    },
+    {
+      "date": "2026-12-29",
+      "puzzle_id": "chana-masala",
+      "version": 1,
+      "number": 24
+    },
+    {
+      "date": "2026-12-30",
+      "puzzle_id": "spanakopita",
+      "version": 1,
+      "number": 25
+    },
+    {
+      "date": "2026-12-31",
+      "puzzle_id": "gazpacho",
+      "version": 1,
+      "number": 26
+    },
+    {
+      "date": "2027-01-01",
+      "puzzle_id": "mushroom-risotto",
+      "version": 1,
+      "number": 27
+    },
+    {
+      "date": "2027-01-02",
+      "puzzle_id": "tzatziki",
+      "version": 1,
+      "number": 28
+    },
+    {
+      "date": "2027-01-03",
+      "puzzle_id": "falafel",
+      "version": 1,
+      "number": 29
+    },
+    {
+      "date": "2027-01-04",
+      "puzzle_id": "moussaka",
+      "version": 1,
+      "number": 30
+    }
+  ],
+  "practice": {
+    "puzzle_id": "banana-bread",
+    "version": 1
+  }
+}
