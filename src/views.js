@@ -1,4 +1,4 @@
-import {MAX_GUESSES, SPOONFUL_COST} from './core/index.js';
+import {MAX_GUESSES, MAX_SPOONFULS, SPOONFUL_COST} from './core/index.js';
 import {blockLabel, renderTreemap} from './fingerprint.js';
 import {dateLabel, escapeHtml as e, externalUrl, issueLabel, percent} from './html.js';
 import {icon} from './icons.js';
@@ -158,6 +158,45 @@ export function renderGame({puzzle, state, game, entry, selectedBlock, expandedI
 export function secondaryPage(title, description, body) {
   return `<article class="secondary-page"><header class="secondary-head"><h1>${e(title)}</h1>
     ${description ? `<p>${e(description)}</p>` : ''}</header>${body}</article>`;
+}
+
+export function renderHelp(hasPractice) {
+  const example = [
+    {name: 'Carrots', family: 'vegetables', proportion: .65, revealed: true},
+    {family: 'liquids', proportion: .25},
+    {family: 'legumes', proportion: .10},
+  ];
+  return secondaryPage('How to play',
+    `You have ${MAX_GUESSES} guesses to name the mystery dish. Start with the coloured blocks and the clues below them.`,
+    `<div class="prose">
+      <h2>Read the blocks</h2>
+      <p>The coloured blocks make up the <strong>ingredient fingerprint</strong>. Each block stands for an ingredient or a group of ingredients. A bigger block means that ingredient makes up more of the recipe by weight.</p>
+      <figure class="help-example">
+        ${renderTreemap(example, {interactive: false})}
+        <figcaption>In this example, <strong>carrots make up 65%</strong> of the recipe by weight. The blue block is a liquid (25%) and the brown block is a legume (10%). Both names are hidden.</figcaption>
+      </figure>
+      <p>In the puzzle, select a block to see its percentage and what kind of ingredient it is, even if its name is hidden. Open <strong>Colour key</strong> to see what each colour means.</p>
+
+      <h2>Make a guess</h2>
+      <p>Read the starting clues under <strong>Clues</strong>. If the biggest block is carrots and the dish is served hot, you might start by looking for a soup.</p>
+      <p>Type a dish name, pick it from the suggestions, then press <strong>Guess</strong>.</p>
+      <p>A wrong guess tells you how close you were, from <strong>Freezing</strong> to <strong>Sizzling</strong>. The higher the percentage, the closer the match. Open a guess under <strong>Your guesses</strong> to see how the ingredients, cooking methods, flavours and type of dish compare.</p>
+
+      <h2>Use your clues</h2>
+      <ul class="help-clues">
+        <li><strong>After your first and third wrong guesses,</strong> Ladle reveals another ingredient.</li>
+        <li><strong>After your second and fourth,</strong> choose a free clue before guessing again. Ask about the ingredients, how the dish is cooked, what it tastes like or where and when people eat it.</li>
+        <li><strong>After your fifth,</strong> you get one last clue.</li>
+      </ul>
+      <p>For an extra clue, choose <strong>Take a Spoonful</strong>. It costs ${SPOONFUL_COST} points and uses no guess. You can take up to ${MAX_SPOONFULS} per puzzle.</p>
+
+      <h2>Scores and new puzzles</h2>
+      <p>A correct answer earns up to 1,000 points. Each wrong guess costs 140 points. If you miss all ${MAX_GUESSES}, you score zero and Ladle shows you the dish.</p>
+      <p>A new puzzle arrives every day at midnight UTC.</p>
+      <a class="button" href="${hasPractice ? '#practice' : '#today'}">${hasPractice ? 'Try a practice puzzle' : 'Play today’s Ladle'}</a>
+
+      <p class="help-credit">Ladle was made by <a href="https://matthewgthomas.co.uk/">Matthew Gwynfryn Thomas</a>. <a href="https://github.com/matthewgthomas/ladle">View the source on GitHub</a>.</p>
+    </div>`);
 }
 
 export function renderArchive(entries, states) {

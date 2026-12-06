@@ -49,16 +49,16 @@ function ingredientPercent(block) {
   return rounded || (block.proportion > 0 ? '<1' : 0);
 }
 
-export function renderTreemap(blocks, options = {}) {
+export function renderTreemap(blocks, {selected, decorative = false, interactive = true} = {}) {
   if (blocks.length === 0) return '<p class="section-note">Ingredient proportions are unavailable.</p>';
   const sizes = layoutTreemap(blocks, {width: 100, height: 56});
-  return `<div class="treemap" ${options.decorative ? 'aria-hidden="true"' : 'role="group" aria-label="Ingredient proportions"'}>${sizes.map((block, index) => {
+  return `<div class="treemap" ${decorative || !interactive ? 'aria-hidden="true"' : 'role="group" aria-label="Ingredient proportions"'}>${sizes.map((block, index) => {
     const family = familyFor(block.family);
     const {x, y, width, height} = block;
     const horizontalGap = x + width < 99.99 ? 'var(--tile-gap)' : '0px';
     const verticalGap = y + height < 55.99 ? 'var(--tile-gap)' : '0px';
     const style = `--tile:${family.color};--tile-ink:${family.ink};left:${x}%;top:${y / .56}%;width:calc(${width}% - ${horizontalGap});height:calc(${height / .56}% - ${verticalGap})`;
-    if (options.decorative) return `<div class="tile" style="${style}"></div>`;
+    if (decorative) return `<div class="tile" style="${style}"></div>`;
 
     const featured = index === 0 && width > 30 && height > 30;
     const tileType = featured ? 'featured' : width < 5.7 || height < 5 ? 'mini' : width < 17 || height < 14 ? 'compact' : '';
@@ -66,7 +66,8 @@ export function renderTreemap(blocks, options = {}) {
     const inner = `${featured ? `<svg class="tile-motif" viewBox="0 0 125 104" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">${motif}</svg>` : ''}
       <span class="tile-inner" aria-hidden="true"><strong>${e(ingredientPercent(block))}<span>%</span></strong>
       <span class="tile-name">${block.revealed ? '' : icon('lock')}<span>${e(block.revealed ? block.name : 'Hidden')}</span></span></span>`;
-    return `<button type="button" class="tile ${tileType}" data-block="${e(block.id)}" aria-pressed="${String(options.selected === block.id)}" aria-label="${e(blockLabel(block))}" style="${style}">${inner}</button>`;
+    if (!interactive) return `<div class="tile ${tileType}" style="${style}">${inner}</div>`;
+    return `<button type="button" class="tile ${tileType}" data-block="${e(block.id)}" aria-pressed="${String(selected === block.id)}" aria-label="${e(blockLabel(block))}" style="${style}">${inner}</button>`;
   }).join('')}</div>`;
 }
 

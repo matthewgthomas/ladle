@@ -7,7 +7,7 @@ import {blockLabel, renderKey} from './fingerprint.js';
 import {escapeHtml as e} from './html.js';
 import {icon} from './icons.js';
 import {
-  renderArchive, renderFooter, renderGame, renderHeader, renderPassport, renderStats, secondaryPage,
+  renderArchive, renderFooter, renderGame, renderHeader, renderHelp, renderPassport, renderStats, secondaryPage,
 } from './views.js';
 
 const main = document.querySelector('#main');
@@ -120,19 +120,6 @@ function renderUnavailable(practice = false) {
     '<div class="prose"><a class="button" href="#archive">Browse the archive</a></div>');
 }
 
-function renderHelp() {
-  const practice = staticData.manifest.practice;
-  return secondaryPage('How to play', 'Use the ingredient fingerprint and clues to name the mystery dish in six guesses.',
-    `<div class="prose"><ol>
-      <li><strong>Read the fingerprint.</strong> Each block is an ingredient or group. Its size tells you its share by weight. Select a block to inspect its family.</li>
-      <li><strong>Pick a dish.</strong> Start typing and choose a suggestion. Every guess shows how similar it is in ingredients, technique, format and flavour.</li>
-      <li><strong>Use your clues.</strong> Ingredients unlock after the first and third misses. Pick a free clue after the second and fourth. The fifth miss reveals a final clue.</li>
-    </ol>
-    <p>A Spoonful adds a clue without using a guess. You can take two, at 90 points each.</p>
-    <p>Solving earns up to 1,000 points. Each miss costs 140 points. New daily puzzles arrive at midnight UTC.</p>
-    <a class="button" href="${practice ? '#practice' : '#today'}">${practice ? 'Try a practice puzzle' : 'Play today’s Ladle'}</a></div>`);
-}
-
 function renderAbout() {
   const preview = staticData.manifest.mode === 'preview';
   return secondaryPage('About Ladle', 'A daily culinary deduction game.',
@@ -232,7 +219,7 @@ async function navigate({focus = false} = {}) {
     } else if (page === 'stats') {
       main.innerHTML = renderStats(loadStatistics(storage), limitedStorage);
     } else if (page === 'help') {
-      main.innerHTML = renderHelp();
+      main.innerHTML = renderHelp(Boolean(manifest.practice));
     } else {
       main.innerHTML = renderAbout();
     }
