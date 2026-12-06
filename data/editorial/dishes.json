@@ -15,7 +15,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "aioli",
@@ -31,7 +31,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "almond-biscotti",
@@ -48,7 +48,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "aloo-gobi",
@@ -65,7 +65,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "american-pancakes",
@@ -83,7 +83,7 @@
       "formats": [
         "pancake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "anzac-biscuits",
@@ -99,7 +99,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "oaty-apple-crumble",
@@ -116,7 +116,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "apple-pie",
@@ -130,7 +130,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "apple-strudel",
@@ -146,7 +146,7 @@
       "formats": [
         "layered-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "arancini-al-ragu",
@@ -169,7 +169,7 @@
         "fried-snack",
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "aubergine-parmigiana",
@@ -187,7 +187,7 @@
       "formats": [
         "layered-bake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "baba-ganoush",
@@ -206,7 +206,7 @@
       "formats": [
         "dip"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bagels",
@@ -222,7 +222,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "baguette",
@@ -239,7 +239,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "baked-alaska",
@@ -253,7 +253,7 @@
       "formats": [
         "meringue-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "baked-lemon-cheesecake",
@@ -269,7 +269,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "baklava",
@@ -307,7 +307,7 @@
       "serving_temperature": [
         "at room temperature"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "chicken-satay",
@@ -324,7 +324,7 @@
       "formats": [
         "grilled-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "banana-bread",
@@ -338,7 +338,7 @@
       "formats": [
         "quick-bread"
       ],
-      "review_status": "proposed",
+      "review_status": "approved",
       "techniques": [
         "baking",
         "creaming"
@@ -366,7 +366,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "banoffee-pie",
@@ -382,7 +382,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bara-brith",
@@ -396,7 +396,7 @@
       "formats": [
         "quick-bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "battenberg-cake",
@@ -412,7 +412,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bearnaise-sauce",
@@ -428,7 +428,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bechamel",
@@ -445,7 +445,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "empanadas",
@@ -462,7 +462,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-bourguignon",
@@ -479,7 +479,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-cobbler",
@@ -493,7 +493,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-goulash",
@@ -510,7 +510,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-massaman-curry",
@@ -527,7 +527,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-pho",
@@ -544,7 +544,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-rendang",
@@ -581,7 +581,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "beef-stroganoff",
@@ -597,7 +597,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "beef-wellington",
@@ -611,7 +611,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bhaji-frittata",
@@ -625,7 +625,7 @@
       "formats": [
         "omelette"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bibimbap",
@@ -641,7 +641,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bircher-muesli",
@@ -657,7 +657,7 @@
       "formats": [
         "porridge"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "black-bean-tostadas",
@@ -673,7 +673,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "black-forest-gateau",
@@ -690,7 +690,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "black-olive-tapenade",
@@ -707,7 +707,7 @@
       "formats": [
         "dip"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "blackberry-doughnuts",
@@ -724,7 +724,7 @@
       "formats": [
         "fried-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "blackcurrant-queen-of-puddings",
@@ -739,7 +739,7 @@
       "formats": [
         "layered-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "blt",
@@ -755,7 +755,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bobotie",
@@ -769,7 +769,7 @@
       "formats": [
         "casserole"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bouillabaisse",
@@ -783,7 +783,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "braised-red-cabbage",
@@ -797,7 +797,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bread-and-butter-pudding",
@@ -811,7 +811,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bread-pudding",
@@ -825,7 +825,7 @@
       "formats": [
         "pudding"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "brioche-buns",
@@ -841,7 +841,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "buffalo-wings",
@@ -855,7 +855,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "bulgogi",
@@ -869,7 +869,7 @@
       "formats": [
         "grilled-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "butter-chicken",
@@ -885,7 +885,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "butter-fudge",
@@ -901,7 +901,7 @@
       "formats": [
         "confection"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cacio-e-pepe",
@@ -917,7 +917,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "caesar-salad",
@@ -931,7 +931,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "calzone",
@@ -945,7 +945,7 @@
       "formats": [
         "pizza"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "caramel-sauce",
@@ -959,7 +959,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "carrot-cake",
@@ -973,7 +973,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "celeriac-remoulade",
@@ -989,7 +989,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "ceviche",
@@ -1023,7 +1023,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "chana-masala",
@@ -1062,7 +1062,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "char-siu",
@@ -1079,7 +1079,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cheese-scones",
@@ -1095,7 +1095,7 @@
       "formats": [
         "quick-bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cheese-souffle",
@@ -1111,7 +1111,7 @@
       "formats": [
         "baked-egg"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cheeseburger",
@@ -1127,7 +1127,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chelsea-buns",
@@ -1143,7 +1143,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicago-deep-dish-pizza",
@@ -1164,7 +1164,7 @@
       "formats": [
         "pizza"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-adobo",
@@ -1180,7 +1180,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-enchiladas",
@@ -1199,7 +1199,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-arrabbiata",
@@ -1215,7 +1215,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-balti",
@@ -1231,7 +1231,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-biryani",
@@ -1247,7 +1247,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-cacciatore",
@@ -1263,7 +1263,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-chasseur",
@@ -1279,7 +1279,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-fajitas",
@@ -1295,7 +1295,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-gumbo",
@@ -1311,7 +1311,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-jalfrezi",
@@ -1327,7 +1327,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-katsu-curry",
@@ -1344,7 +1344,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-korma",
@@ -1360,7 +1360,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-kyiv",
@@ -1380,7 +1380,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-laksa",
@@ -1394,7 +1394,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-madras",
@@ -1410,7 +1410,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-matzo-ball-soup",
@@ -1427,7 +1427,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-leek-mushroom-pie",
@@ -1444,7 +1444,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-noodle-soup",
@@ -1458,7 +1458,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-parmesan",
@@ -1475,7 +1475,7 @@
       "formats": [
         "layered-bake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-provencal",
@@ -1491,7 +1491,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-quesadillas",
@@ -1508,7 +1508,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-ramen",
@@ -1524,7 +1524,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-schnitzel",
@@ -1538,7 +1538,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-shawarma",
@@ -1554,7 +1554,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-souvlaki",
@@ -1570,7 +1570,7 @@
       "formats": [
         "kebab"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-tacos",
@@ -1584,7 +1584,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-tagine",
@@ -1600,7 +1600,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chicken-tikka-masala",
@@ -1616,7 +1616,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chilaquiles",
@@ -1630,7 +1630,7 @@
       "formats": [
         "one-pan"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chilled-cheesecake",
@@ -1646,7 +1646,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chilli-chicken-and-peanut-noodles",
@@ -1662,7 +1662,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chilli-con-carne",
@@ -1679,7 +1679,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chimichurri",
@@ -1695,7 +1695,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-cake",
@@ -1709,7 +1709,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-eclairs",
@@ -1726,7 +1726,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-fondant",
@@ -1743,7 +1743,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-mousse",
@@ -1778,7 +1778,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-orange-tart",
@@ -1794,7 +1794,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-rice-crispy-cakes",
@@ -1810,7 +1810,7 @@
       "formats": [
         "no-bake-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-souffle",
@@ -1826,7 +1826,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chocolate-truffles",
@@ -1840,7 +1840,7 @@
       "formats": [
         "confection"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "chow-mein",
@@ -1856,7 +1856,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "christmas-pudding",
@@ -1872,7 +1872,7 @@
       "formats": [
         "pudding"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "churros",
@@ -1888,7 +1888,7 @@
       "formats": [
         "fried-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "ciabatta",
@@ -1902,7 +1902,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cinnamon-rolls",
@@ -1919,7 +1919,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "clam-chowder",
@@ -1935,7 +1935,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "club-sandwich",
@@ -1949,7 +1949,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cobb-salad",
@@ -1963,7 +1963,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cock-a-leekie-soup",
@@ -1979,7 +1979,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "coffee-semifreddo",
@@ -1995,7 +1995,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "colcannon",
@@ -2009,7 +2009,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "coleslaw",
@@ -2025,7 +2025,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "congee-with-soy-eggs",
@@ -2041,7 +2041,7 @@
       "formats": [
         "porridge"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "coq-au-vin",
@@ -2055,7 +2055,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "corn-chowder",
@@ -2069,7 +2069,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cornbread",
@@ -2103,7 +2103,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "cornish-pasty",
@@ -2119,7 +2119,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cottage-pie",
@@ -2133,7 +2133,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "courgette-fritters",
@@ -2149,7 +2149,7 @@
       "formats": [
         "fritter"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "couscous-salad",
@@ -2163,7 +2163,7 @@
       "formats": [
         "grain-salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "crab-cakes",
@@ -2179,7 +2179,7 @@
       "formats": [
         "fried-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "crab-ravioli",
@@ -2195,7 +2195,7 @@
       "formats": [
         "dumpling"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "creme-brulee",
@@ -2231,7 +2231,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "creme-caramel",
@@ -2248,7 +2248,7 @@
       "formats": [
         "custard"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "crepes",
@@ -2266,7 +2266,7 @@
       "formats": [
         "pancake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "crepes-suzette",
@@ -2282,7 +2282,7 @@
       "formats": [
         "pancake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "croissants",
@@ -2298,7 +2298,7 @@
       "formats": [
         "layered-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "croque-madame",
@@ -2312,7 +2312,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "croque-monsieur",
@@ -2326,7 +2326,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "crumpets",
@@ -2342,7 +2342,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "cullen-skink",
@@ -2359,7 +2359,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "dauphinoise-potatoes",
@@ -2376,7 +2376,7 @@
       "formats": [
         "layered-bake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "eccles-cakes",
@@ -2392,7 +2392,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "egg-drop-chicken-soup",
@@ -2408,7 +2408,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "egg-fried-rice",
@@ -2424,7 +2424,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "eggs-benedict",
@@ -2440,7 +2440,7 @@
       "formats": [
         "eggs-in-sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "eton-mess",
@@ -2454,7 +2454,7 @@
       "formats": [
         "layered-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "eton-mess-trifle",
@@ -2470,7 +2470,7 @@
       "formats": [
         "layered-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "falafel",
@@ -2505,7 +2505,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "fattoush",
@@ -2519,7 +2519,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "feijoada",
@@ -2535,7 +2535,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fettuccine-alfredo",
@@ -2551,7 +2551,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fish-and-chips",
@@ -2565,7 +2565,7 @@
       "formats": [
         "fried-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fish-pie",
@@ -2579,7 +2579,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fish-tacos",
@@ -2593,7 +2593,7 @@
       "formats": [
         "taco"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "french-cassoulet",
@@ -2609,7 +2609,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "french-onion-soup",
@@ -2623,7 +2623,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "french-toast",
@@ -2640,7 +2640,7 @@
       "formats": [
         "breakfast"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fried-calamari",
@@ -2656,7 +2656,7 @@
       "formats": [
         "fried-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "frittata",
@@ -2670,7 +2670,7 @@
       "formats": [
         "omelette"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "fruitcake",
@@ -2686,7 +2686,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "gado-gado",
@@ -2702,7 +2702,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "galbi",
@@ -2726,7 +2726,7 @@
         "grilled-meat",
         "barbecue"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "galette-des-rois",
@@ -2742,7 +2742,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "garlic-bread",
@@ -2756,7 +2756,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "gazpacho",
@@ -2792,7 +2792,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "ginger-cake",
@@ -2806,7 +2806,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "gingerbread",
@@ -2822,7 +2822,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "gooseberry-fool",
@@ -2838,7 +2838,7 @@
       "formats": [
         "dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "granola",
@@ -2852,7 +2852,7 @@
       "formats": [
         "breakfast"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "greek-salad",
@@ -2868,7 +2868,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "green-goddess-salad",
@@ -2882,7 +2882,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "green-shakshuka",
@@ -2896,7 +2896,7 @@
       "formats": [
         "eggs-in-sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "guacamole",
@@ -2930,7 +2930,7 @@
       "serving_temperature": [
         "at room temperature"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "gyoza",
@@ -2946,7 +2946,7 @@
       "formats": [
         "dumpling"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "harira",
@@ -2962,7 +2962,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "harissa",
@@ -2976,7 +2976,7 @@
       "formats": [
         "condiment"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "hash-browns",
@@ -2992,7 +2992,7 @@
       "formats": [
         "fritter"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "herby-chicken-gyros",
@@ -3009,7 +3009,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "hollandaise",
@@ -3025,7 +3025,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "honey-and-vanilla-madeleines",
@@ -3042,7 +3042,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "hot-cross-buns",
@@ -3058,7 +3058,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "huevos-rancheros",
@@ -3074,7 +3074,7 @@
       "formats": [
         "eggs-in-sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "hummus",
@@ -3111,7 +3111,7 @@
       "serving_temperature": [
         "at room temperature"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "irish-soda-bread",
@@ -3146,7 +3146,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "irish-stew",
@@ -3160,7 +3160,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "jam-roly-poly",
@@ -3176,7 +3176,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "jam-tarts",
@@ -3192,7 +3192,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "jambalaya",
@@ -3206,7 +3206,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "jerk-chicken",
@@ -3220,7 +3220,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "jollof-rice",
@@ -3255,7 +3255,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "kedgeree",
@@ -3269,7 +3269,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "key-lime-pie",
@@ -3283,7 +3283,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "khao-soi",
@@ -3305,7 +3305,7 @@
         "noodle-dish",
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "kimchi",
@@ -3321,7 +3321,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "korean-fried-chicken",
@@ -3337,7 +3337,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "korean-hot-dogs",
@@ -3353,7 +3353,7 @@
       "formats": [
         "fried-snack"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamb-biryani",
@@ -3367,7 +3367,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamb-kleftiko",
@@ -3386,7 +3386,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamb-rogan-josh",
@@ -3402,7 +3402,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamb-souvlaki",
@@ -3416,7 +3416,7 @@
       "formats": [
         "kebab"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamb-tagine",
@@ -3432,7 +3432,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lamingtons",
@@ -3448,7 +3448,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lancashire-hotpot",
@@ -3464,7 +3464,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lasagne",
@@ -3480,7 +3480,7 @@
       "formats": [
         "layered-bake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-chicken",
@@ -3494,7 +3494,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-curd",
@@ -3508,7 +3508,7 @@
       "formats": [
         "condiment"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-drizzle-cake",
@@ -3522,7 +3522,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-meringue-pie",
@@ -3536,7 +3536,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-posset",
@@ -3569,7 +3569,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "lemon-syllabub",
@@ -3583,7 +3583,7 @@
       "formats": [
         "dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lemon-tart",
@@ -3599,7 +3599,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lentil-soup",
@@ -3613,7 +3613,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lobster-rolls",
@@ -3629,7 +3629,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "lomo-saltado",
@@ -3646,7 +3646,7 @@
       "formats": [
         "one-pan"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "macaroni-cheese",
@@ -3664,7 +3664,7 @@
       "formats": [
         "casserole"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "macarons",
@@ -3680,7 +3680,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "madeira-cake",
@@ -3694,7 +3694,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "makhani-dhal",
@@ -3711,7 +3711,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "malai-kofta",
@@ -3725,7 +3725,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "mango-lassi",
@@ -3741,7 +3741,7 @@
       "formats": [
         "drink"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "mango-sticky-rice",
@@ -3758,7 +3758,7 @@
       "formats": [
         "rice-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "mashed-potatoes",
@@ -3775,7 +3775,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "millionaires-shortbread",
@@ -3791,7 +3791,7 @@
       "formats": [
         "bar-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "mince-pies",
@@ -3807,7 +3807,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "minestrone",
@@ -3823,7 +3823,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "miso-chicken-and-rice-soup",
@@ -3837,7 +3837,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "moussaka",
@@ -3874,7 +3874,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "mushroom-pilaf",
@@ -3888,7 +3888,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "mushroom-risotto",
@@ -3925,7 +3925,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "naan",
@@ -3942,7 +3942,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "nasi-goreng",
@@ -3979,7 +3979,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "nduja-pasta",
@@ -3993,7 +3993,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "new-potato-salad",
@@ -4009,7 +4009,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "new-york-cheesecake",
@@ -4025,7 +4025,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "oat-porridge",
@@ -4042,7 +4042,7 @@
       "formats": [
         "porridge"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "oatmeal-raisin-cookies",
@@ -4058,7 +4058,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "okonomiyaki",
@@ -4092,7 +4092,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "onion-bhajis",
@@ -4111,7 +4111,7 @@
       "formats": [
         "fritter"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "osso-buco",
@@ -4130,7 +4130,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pad-thai",
@@ -4166,7 +4166,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "panettone",
@@ -4180,7 +4180,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "panna-cotta",
@@ -4197,7 +4197,7 @@
       "formats": [
         "set-cream"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pao-de-queijo",
@@ -4214,7 +4214,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "parkin",
@@ -4230,7 +4230,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "parsnip-croquettes",
@@ -4246,7 +4246,7 @@
       "formats": [
         "fried-snack"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pasta-primavera",
@@ -4260,7 +4260,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pasteis-de-nata",
@@ -4278,7 +4278,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "patatas-bravas",
@@ -4294,7 +4294,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pea-and-ham-soup",
@@ -4308,7 +4308,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "peach-cobbler",
@@ -4322,7 +4322,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pear-frangipane-tart",
@@ -4338,7 +4338,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pecan-pie",
@@ -4352,7 +4352,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "peking-duck",
@@ -4368,7 +4368,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pepperoni-pizza",
@@ -4382,7 +4382,7 @@
       "formats": [
         "pizza"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pesto-alla-genovese",
@@ -4421,7 +4421,7 @@
       "serving_temperature": [
         "at room temperature"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "pesto-pasta",
@@ -4435,7 +4435,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pico-de-gallo",
@@ -4452,7 +4452,7 @@
       "formats": [
         "salsa"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "piri-piri-chicken",
@@ -4469,7 +4469,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pissaladiere",
@@ -4485,7 +4485,7 @@
       "formats": [
         "flatbread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pistachio-and-rose-kulfi",
@@ -4501,7 +4501,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pizza-margherita",
@@ -4517,7 +4517,7 @@
       "formats": [
         "pizza"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "porchetta",
@@ -4534,7 +4534,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pork-and-prawn-wontons",
@@ -4551,7 +4551,7 @@
       "formats": [
         "dumpling"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pork-schnitzel",
@@ -4567,7 +4567,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pork-vindaloo",
@@ -4583,7 +4583,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "potato-gnocchi",
@@ -4599,7 +4599,7 @@
       "formats": [
         "dumpling"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "poutine",
@@ -4613,7 +4613,7 @@
       "formats": [
         "fried-snack"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "prawn-and-coconut-laksa",
@@ -4630,7 +4630,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "prawn-cocktail",
@@ -4646,7 +4646,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "prawn-moqueca",
@@ -4663,7 +4663,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "profiteroles",
@@ -4677,7 +4677,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pulled-pork",
@@ -4691,7 +4691,7 @@
       "formats": [
         "barbecue"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pumpkin-bread",
@@ -4705,7 +4705,7 @@
       "formats": [
         "quick-bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "pumpkin-pie",
@@ -4719,7 +4719,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "quiche-lorraine",
@@ -4733,7 +4733,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "rabbit-stew",
@@ -4747,7 +4747,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "raita",
@@ -4761,7 +4761,7 @@
       "formats": [
         "dip"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "raspberry-bakewell-tart",
@@ -4777,7 +4777,7 @@
       "formats": [
         "tart"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "ratatouille",
@@ -4812,7 +4812,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "red-velvet-cake",
@@ -4826,7 +4826,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "rhubarb-crumble",
@@ -4840,7 +4840,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "rice-pudding",
@@ -4856,7 +4856,7 @@
       "formats": [
         "custard"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "roast-beef",
@@ -4870,7 +4870,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "roast-chicken",
@@ -4884,7 +4884,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "rocky-road",
@@ -4898,7 +4898,7 @@
       "formats": [
         "bar-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "rosemary-and-thyme-focaccia",
@@ -4914,7 +4914,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "saag-paneer",
@@ -4951,7 +4951,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "salmon-and-dill-fishcakes",
@@ -4968,7 +4968,7 @@
       "formats": [
         "fried-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "salmon-and-cucumber-maki",
@@ -4986,7 +4986,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "salmon-en-croute",
@@ -5002,7 +5002,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "salmon-gravlax",
@@ -5019,7 +5019,7 @@
       "formats": [
         "cured-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "salsa-verde",
@@ -5035,7 +5035,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "samosas",
@@ -5055,7 +5055,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sauerkraut-pierogi",
@@ -5072,7 +5072,7 @@
       "formats": [
         "dumpling"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sausage-rolls",
@@ -5088,7 +5088,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "scotch-broth",
@@ -5102,7 +5102,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "scotch-eggs",
@@ -5118,7 +5118,7 @@
       "formats": [
         "egg-snack"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "seafood-linguine",
@@ -5132,7 +5132,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "seafood-paella",
@@ -5167,7 +5167,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "seeded-oatcakes",
@@ -5183,7 +5183,7 @@
       "formats": [
         "quick-bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "selkirk-bannock",
@@ -5197,7 +5197,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "seville-orange-marmalade",
@@ -5214,7 +5214,7 @@
       "formats": [
         "condiment"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "shakshuka",
@@ -5253,7 +5253,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "shepherds-pie",
@@ -5269,7 +5269,7 @@
       "formats": [
         "savoury-pie"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "shortbread",
@@ -5283,7 +5283,7 @@
       "formats": [
         "biscuit"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "singapore-noodles",
@@ -5299,7 +5299,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sloppy-joes",
@@ -5315,7 +5315,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "soba-noodle-and-edamame-salad",
@@ -5331,7 +5331,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "soft-pretzels",
@@ -5348,7 +5348,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sourdough-bread",
@@ -5364,7 +5364,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "southern-fried-chicken",
@@ -5380,7 +5380,7 @@
       "formats": [
         "fried-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spaghetti-bolognese",
@@ -5397,7 +5397,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spaghetti-carbonara",
@@ -5413,7 +5413,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spaghetti-puttanesca",
@@ -5429,7 +5429,7 @@
       "formats": [
         "pasta-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spanakopita",
@@ -5464,7 +5464,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "spanish-tortilla",
@@ -5482,7 +5482,7 @@
       "formats": [
         "omelette"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spicy-bean-burgers",
@@ -5499,7 +5499,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spotted-dick",
@@ -5513,7 +5513,7 @@
       "formats": [
         "pudding"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "spring-rolls",
@@ -5529,7 +5529,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "steamed-bao-buns",
@@ -5546,7 +5546,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sticky-glazed-ribs",
@@ -5560,7 +5560,7 @@
       "formats": [
         "roasted-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sticky-toffee-pudding",
@@ -5574,7 +5574,7 @@
       "formats": [
         "baked-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "stollen-wreath",
@@ -5590,7 +5590,7 @@
       "formats": [
         "bread"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "strawberry-granita",
@@ -5607,7 +5607,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "strawberry-ice-cream",
@@ -5621,7 +5621,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "strawberry-sorbet",
@@ -5637,7 +5637,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "stuffed-peppers",
@@ -5653,7 +5653,7 @@
       "formats": [
         "vegetable-side"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "sweet-and-sour-chicken",
@@ -5667,7 +5667,7 @@
       "formats": [
         "one-pan"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "swiss-roll",
@@ -5683,7 +5683,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tabbouleh",
@@ -5720,7 +5720,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "tandoori-chicken",
@@ -5736,7 +5736,7 @@
       "formats": [
         "grilled-meat"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "taramasalata",
@@ -5752,7 +5752,7 @@
       "formats": [
         "dip"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tarka-dhal",
@@ -5770,7 +5770,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tarte-tatin",
@@ -5803,7 +5803,7 @@
       "serving_temperature": [
         "warm"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "tempura-squid",
@@ -5819,7 +5819,7 @@
       "formats": [
         "fried-seafood"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "teriyaki-chicken-skewers",
@@ -5835,7 +5835,7 @@
       "formats": [
         "kebab"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "teriyaki-salmon",
@@ -5851,7 +5851,7 @@
       "formats": [
         "glazed-fish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "thai-green-chicken-curry",
@@ -5868,7 +5868,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "thai-red-curry",
@@ -5884,7 +5884,7 @@
       "formats": [
         "curry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tiramisu",
@@ -5920,7 +5920,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "toad-in-the-hole",
@@ -5934,7 +5934,7 @@
       "formats": [
         "casserole"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tom-yum",
@@ -5970,7 +5970,7 @@
       "serving_temperature": [
         "hot"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "tomato-baked-eggs",
@@ -5986,7 +5986,7 @@
       "formats": [
         "eggs-in-sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tomato-ketchup",
@@ -6002,7 +6002,7 @@
       "formats": [
         "sauce"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tomato-soup",
@@ -6016,7 +6016,7 @@
       "formats": [
         "soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tropical-pavlova",
@@ -6032,7 +6032,7 @@
       "formats": [
         "meringue-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "tzatziki",
@@ -6073,7 +6073,7 @@
       "serving_temperature": [
         "chilled"
       ],
-      "review_status": "preview"
+      "review_status": "approved"
     },
     {
       "id": "uzbek-plov",
@@ -6094,7 +6094,7 @@
         "rice-dish",
         "one-pot"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vanilla-ice-cream",
@@ -6108,7 +6108,7 @@
       "formats": [
         "frozen-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vegan-haggis",
@@ -6124,7 +6124,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vegetable-biryani",
@@ -6140,7 +6140,7 @@
       "formats": [
         "rice-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vegetable-tagine",
@@ -6156,7 +6156,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "veggie-burger",
@@ -6172,7 +6172,7 @@
       "formats": [
         "sandwich"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vichyssoise",
@@ -6189,7 +6189,7 @@
       "formats": [
         "cold-soup"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "victoria-sponge",
@@ -6206,7 +6206,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vietnamese-caramel-pork",
@@ -6222,7 +6222,7 @@
       "formats": [
         "stew"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "vietnamese-prawn-summer-rolls",
@@ -6240,7 +6240,7 @@
       "formats": [
         "filled-pastry"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "waffles",
@@ -6256,7 +6256,7 @@
       "formats": [
         "pancake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "wedge-salad",
@@ -6270,7 +6270,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "welsh-cakes",
@@ -6286,7 +6286,7 @@
       "formats": [
         "cake"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "white-chocolate-blondies",
@@ -6302,7 +6302,7 @@
       "formats": [
         "bar-dessert"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "winter-panzanella",
@@ -6319,7 +6319,7 @@
       "formats": [
         "salad"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     },
     {
       "id": "yaki-udon",
@@ -6336,7 +6336,7 @@
       "formats": [
         "noodle-dish"
       ],
-      "review_status": "proposed"
+      "review_status": "approved"
     }
   ]
 }

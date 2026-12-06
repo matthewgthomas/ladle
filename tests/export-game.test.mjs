@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { cp, mkdir, mkdtemp, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
@@ -49,7 +49,7 @@ async function fixture(callback) {
       write('puzzles', { puzzles: [puzzle] }),
       write('schedule', schedule),
     ]);
-    await callback({ paths, site, puzzle, schedule, write, run });
+    await callback({ directory, paths, site, puzzle, schedule, write, run });
   } finally {
     await rm(directory, { recursive: true, force: true });
   }
@@ -161,5 +161,50 @@ test('release rejects preview content and retains approved puzzle versions after
     assert.equal(manifest.entries[0].version, 2);
     assert.equal(manifest.retained_versions[0].version, 1);
     assert.equal(await readFile(path, 'utf8'), original);
+  });
+});
+
+test('the Pages build ships SVGs for playable puzzles and holds back future artwork', async () => {
+  await fixture(async ({ directory, site, puzzle, schedule, write, run }) => {
+    const approved = {
+      ...puzzle, review_status: 'approved', image: { src: 'images/dishes/today.svg', alt: 'A cut-paper plate' },
+    };
+    const future = {
+      ...approved, id: 'future-puzzle', image: { src: 'images/dishes/tomorrow.svg', alt: 'A paper bowl' },
+    };
+    await Promise.all([
+      write('puzzles', { puzzles: [approved, future] }),
+      write('schedule', { entries: [...schedule.entries, { date: '2026-12-07', number: 2, puzzle_id: future.id, version: 1 }] }),
+    ]);
+    const release = run('--mode', 'release', '--through', '2026-12-07');
+    assert.equal(release.status, 0, release.stderr);
+    assert.deepEqual(
+      JSON.parse(await readFile(join(site, 'puzzles/test-puzzle-v1.json'), 'utf8')).dish.image,
+      approved.image,
+    );
+
+    const workspace = join(directory, 'build');
+    const assets = join(workspace, 'public/images/dishes');
+    await mkdir(assets, { recursive: true });
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 8"><path d="M0 0h12v8H0z"/></svg>';
+    const clock = join(workspace, 'clock.mjs');
+    await Promise.all([
+      cp('src', join(workspace, 'src'), { recursive: true }),
+      cp('scripts/build.mjs', join(workspace, 'scripts/build.mjs')),
+      cp('scripts/export-game.mjs', join(workspace, 'scripts/export-game.mjs')),
+      cp('index.html', join(workspace, 'index.html')),
+      cp('package.json', join(workspace, 'package.json')),
+      cp('public/favicon.svg', join(workspace, 'public/favicon.svg')),
+      cp('public/fonts', join(workspace, 'public/fonts'), { recursive: true }),
+      writeFile(join(assets, 'today.svg'), svg),
+      writeFile(join(assets, 'tomorrow.svg'), svg),
+      writeFile(clock, 'const DateAtRuntime = Date; globalThis.Date = class extends DateAtRuntime { constructor(...args) { super(...(args.length ? args : ["2026-12-06T12:00:00Z"])); } };'),
+    ]);
+    const build = spawnSync(process.execPath, ['--import', clock, 'scripts/build.mjs', '--release', '--data', site], {
+      cwd: workspace, encoding: 'utf8',
+    });
+    assert.equal(build.status, 0, build.stderr);
+    assert.deepEqual(await readdir(join(workspace, 'dist/images/dishes')), ['today.svg']);
+    assert.equal(await readFile(join(workspace, 'dist/images/dishes/today.svg'), 'utf8'), svg);
   });
 });

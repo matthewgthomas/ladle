@@ -31,13 +31,27 @@ after(async () => {
   server.close();
 });
 
-async function gamePage(options) {
+async function gamePage(options, imageRequests = []) {
   const page = await browser.newPage(options);
   page.on('pageerror', error => errors.push(error.message));
+  page.on('request', request => {
+    if (new URL(request.url()).pathname.includes('/images/')) imageRequests.push(request.url());
+  });
   await page.clock.setFixedTime(new Date(entry.date + 'T12:00:00Z'));
   await page.goto(url);
   await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   return page;
+}
+
+async function verifyRevealImage(page) {
+  if (!puzzle.dish.image?.src?.startsWith('images/')) return;
+  const image = page.getByRole('img', {name: puzzle.dish.image.alt});
+  await image.scrollIntoViewIfNeeded();
+  assert.ok(await image.evaluate(async element => {
+    await element.decode();
+    return element.naturalWidth > 0;
+  }));
+  assert.equal(await image.getAttribute('src'), './' + puzzle.dish.image.src);
 }
 
 async function guess(page, dish, method = 'pointer') {
@@ -61,7 +75,8 @@ async function guess(page, dish, method = 'pointer') {
 }
 
 test('keyboard and pointer play, clue choices, saved progress, spoiler-free share, statistics and passport', async () => {
-  const page = await gamePage({viewport: {width: 1440, height: 960}});
+  const imageRequests = [];
+  const page = await gamePage({viewport: {width: 1440, height: 960}}, imageRequests);
   const search = page.getByRole('combobox', {name: 'Search for a dish'});
   assert.equal(await page.getByText(puzzle.dish.name, {exact: true}).count(), 0);
   assert.equal(await page.locator('img[src*="/images/"]').count(), 0);
@@ -117,11 +132,13 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   await page.getByRole('dialog').getByRole('button', {name: 'Take a Spoonful'}).click();
   await page.getByText('1 of 2 left', {exact: false}).waitFor();
 
+  assert.deepEqual(imageRequests, []);
   await guess(page, {name: puzzle.dish.name});
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
   await page.getByText('3 of 6 guesses', {exact: true}).waitFor();
   await page.getByText('630 points', {exact: true}).waitFor();
   await page.getByText('This fingerprint shows Ladle’s estimated ingredient proportions for one version of the dish.').waitFor();
+  await verifyRevealImage(page);
   const sourceLabel = puzzle.dish.source_name ? 'See recipe on ' + puzzle.dish.source_name : 'View reference recipe';
   if (puzzle.dish.source_url) {
     assert.equal(await page.getByRole('link', {name: sourceLabel}).getAttribute('href'), puzzle.dish.source_url);
@@ -192,14 +209,17 @@ test('a failed data request is recoverable under a Pages subpath', async () => {
 });
 
 test('six misses reveal the dish, the same educational content and a zero score', async () => {
-  const page = await gamePage();
+  const imageRequests = [];
+  const page = await gamePage(undefined, imageRequests);
   for (const [index, dish] of wrongDishes.slice(0, 6).entries()) {
+    assert.deepEqual(imageRequests, []);
     await guess(page, dish);
     if (index === 1 || index === 3) await page.locator('#clue-choice button:enabled').first().click();
     if (index === 4) await page.getByText(puzzle.final_clue.text, {exact: true}).waitFor();
   }
   await page.getByText('Here’s what was cooking', {exact: true}).waitFor();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  await verifyRevealImage(page);
   await page.getByText('0 points', {exact: true}).waitFor();
   assert.equal(await page.getByRole('button', {name: /^Hidden ingredient/}).count(), 0);
   assert.equal(await page.getByRole('combobox').count(), 0);

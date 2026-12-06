@@ -1,8 +1,10 @@
-# Ladle dish selection proposal
+# Ladle dish selection
 
-The proposed catalogue has **362 guessable dishes**. Each entry in the [dish roster](../data/editorial/dishes.json) includes a representative source ID, any additional source IDs, and the names autocomplete will accept. The [Ladle ingredient profiles](../data/editorial/ingredient-profiles.json) set the proportions used in the game.
+The catalogue has **362 approved guessable dishes**, each with one approved daily puzzle. Each entry in the [dish roster](../data/editorial/dishes.json) includes a representative source ID, any additional source IDs, and the names autocomplete will accept. The [Ladle ingredient profiles](../data/editorial/ingredient-profiles.json) set the proportions used in the game.
 
-The [preview schedule](../data/editorial/schedule.json) runs from 6 December 2026 through 4 January 2027 UTC. These dates anchor the playtest. The daily and practice [puzzle drafts](../data/editorial/puzzles.json) each have a Ladle profile, three ingredient reveals, four selectable written clues, a final clue, and educational reveal copy.
+The [preview schedule](../data/editorial/schedule.json) runs from 6 December 2026 through 2 December 2027 UTC. The separate practice puzzle uses Banana Bread, with its own clue sequence and progress. The [puzzles](../data/editorial/puzzles.json) have selectable written clues, a final clue, original reveal copy and a cut-paper illustration. Affogato has a shorter ingredient reveal sequence for its two-ingredient fingerprint.
+
+## Opening 30 puzzles
 
 | Puzzle | Dish | Reference ID | Difficulty |
 | --- | --- | ---: | --- |
@@ -37,6 +39,6 @@ The [preview schedule](../data/editorial/schedule.json) runs from 6 December 202
 | 29 | Falafel | 13599 | Easy |
 | 30 | Moussaka | 10125 | Medium |
 
-Approve inclusions and exclusions against the roster before publication. A named variant may make a useful near miss, as with green shakshuka. Keep aliases for equivalent names and common spellings. The provided library has no identified direct reference for Menemen or Mapo tofu, so the proposal leaves them out pending a suitable reference. Sources and notes in the preview explain cases where the fingerprint excludes an accompaniment, as with lemon posset.
+The rest of the schedule mixes sweet and savoury dishes and uses comparison scores to space out closely related answers. Sources and notes in the preview explain cases where the fingerprint excludes an accompaniment, as with lemon posset.
 
-For each daily puzzle, check the ingredient proportions, the closest incorrect guesses, the clue order, the reveal, and the source attribution in the playtest. Change the entry's review status and clear the relevant distribution rights only after those checks. The supplied library's attribution identifies sources. Permission status is unconfirmed and needs the product owner's sign-off.
+Distribution clearance for the source material remains unconfirmed. The release export requires that clearance separately from editorial approval.

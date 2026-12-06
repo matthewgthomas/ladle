@@ -156,6 +156,7 @@ button:disabled {cursor:default}
 
 .reveal {display:grid;grid-template-columns:minmax(0,1fr);gap:1.5rem;padding:clamp(1rem,3vw,1.9rem);background:var(--bright);border:1px solid var(--line);border-radius:14px}
 .reveal img {width:100%;max-height:320px;aspect-ratio:1.04;object-fit:cover;border-radius:7px}
+.reveal img[src$=".svg"] {max-width:480px;margin-inline:auto;aspect-ratio:3 / 2;object-fit:contain}
 .reveal h2 {font:700 clamp(2.6rem,6vw,4.4rem)/1 var(--serif);letter-spacing:-.025em;margin:.46rem 0 .7rem}
 .reveal-caption {display:flex;align-items:center;gap:.36rem;color:var(--cobalt);font-weight:700;font-size:.83rem}
 .reveal p:not(.reveal-caption),.reveal li {max-width:64ch;font-size:.92rem;line-height:1.55}

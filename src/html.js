@@ -13,6 +13,11 @@ export function externalUrl(value) {
   }
 }
 
+export function isLocalDishImage(path) {
+  return typeof path === 'string'
+    && /^images\/(?:[a-z0-9_-]+\/)*[a-z0-9][a-z0-9_-]*\.(?:svg|webp|avif|png|jpe?g)$/i.test(path);
+}
+
 export function dateLabel(date) {
   return new Intl.DateTimeFormat('en-GB', {
     weekday: 'short',

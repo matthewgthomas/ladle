@@ -14,7 +14,7 @@ npm run dev
 
 Open [Ladle on localhost](http://localhost:4173/). The game has no server-side application or runtime dependencies. The dev command builds the static site and serves it over loopback.
 
-The preview includes 362 guessable dishes, 30 daily puzzle drafts scheduled from 6 December 2026 through 4 January 2027 UTC, and a separate practice puzzle. Outside that window, use the archive or practice link. The [dish selection proposal](docs/dish-selection.md) is ready for owner review.
+The preview includes 362 approved daily puzzles, one for each guessable dish, and a separate practice puzzle. The preview calendar runs from 6 December 2026 through 2 December 2027 UTC. Outside that window, use the archive or practice link. See the [dish selection](docs/dish-selection.md) for the opening puzzles.
 
 ## Import and review recipes
 
@@ -33,11 +33,11 @@ Raw recipe text and methods belong in the local working directory. The game expo
 
 ## Preview and schedule puzzles
 
-Edit [puzzle drafts](data/editorial/puzzles.json) to select a reference recipe, reveal order, free clue pools, final clue and educational reveal. Use the puzzle’s `treemap_configuration` to group small ingredients or document exclusions. Edit the [schedule](data/editorial/schedule.json) to assign dates and puzzle numbers. Keep dates and numbers consecutive and dates in UTC. The practice entry points to an independent puzzle.
+Edit [puzzles](data/editorial/puzzles.json) to select a reference recipe, reveal order, free clue pools, final clue and educational reveal. Use the puzzle’s `treemap_configuration` to group small ingredients or document exclusions. Edit the [schedule](data/editorial/schedule.json) to assign dates and puzzle numbers. Keep dates and numbers consecutive and dates in UTC. The practice entry points to an independent puzzle.
 
 Regenerate the preview and visit the puzzle’s scheduled date or its archive link. To preview a draft scheduled for the future without changing the live schedule, put its ID and version in the practice slot of a temporary schedule file, then export with `--schedule /path/to/temporary-schedule.json` and open `#practice`. The compiler validates hint availability, canonical IDs, normalized mass totals, and per-puzzle comparisons. The preview can also be exercised with the Playwright clock used in [the browser tests](tests/browser/smoke.mjs).
 
-Start a public schedule after the owner approves the selection, mass estimates, clues and educational copy. Update each puzzle’s `review_status` to `approved` and record real distribution clearance on the representative recipes and puzzle references. Keep the draft snapshot under `data/work/preview/`. Use a new puzzle version when correcting a published recipe, clue order, accepted answer or score data.
+For the first public release, shift the dates of all 362 daily entries by the same number of UTC days so puzzle #1 lands on launch day. Keep the order, numbers, puzzle IDs and versions. Record distribution clearance on the representative recipes and puzzle references before exporting for release. Keep the preview snapshot under `data/work/preview/`. Use a new puzzle version when correcting a published recipe, clue order, accepted answer or score data.
 
 ## Build and deploy
 
@@ -77,4 +77,4 @@ Pull requests run data and game tests and exercise all three browser engines aga
 
 The signature treemap uses a consistent culinary palette and a fixed layout within each puzzle. Fraunces sets headlines, DM Sans sets gameplay text, and both are self-hosted under their included licenses. Theme tokens and responsive styles live in `src/styles.css`. Reusable templates live in `src/views.js`, and the ingredient palette and tile renderer live in `src/fingerprint.js`. The DOM-independent game, search, treemap and similarity functions live in `src/core/`.
 
-The [Shakshuka reveal illustration](public/images/shakshuka.webp) was made with the built-in ImageGen tool. The prompt called for an overhead skillet with four poached eggs in cherry tomato sauce, coriander, and mid-century cut-paper cookbook printmaking in tomato red, mustard, botanical green, aubergine and oat.
+Each dish has an [original cut-paper SVG reveal illustration](public/images/dishes/). The [Shakshuka SVG](public/images/dishes/shakshuka.svg) follows the composition and colours of the [original ImageGen artwork](public/images/shakshuka.webp). A puzzle’s `image` field supplies the asset path and descriptive alt text. Daily and practice Banana Bread share one illustration.

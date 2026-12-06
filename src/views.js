@@ -1,6 +1,6 @@
 import {MAX_GUESSES, MAX_SPOONFULS, SPOONFUL_COST} from './core/index.js';
 import {blockLabel, renderTreemap} from './fingerprint.js';
-import {dateLabel, escapeHtml as e, externalUrl, issueLabel, percent} from './html.js';
+import {dateLabel, escapeHtml as e, externalUrl, isLocalDishImage, issueLabel, percent} from './html.js';
 import {icon} from './icons.js';
 
 const routes = [
@@ -102,7 +102,7 @@ function recipeLink(puzzle, fallbackLabel) {
 function renderReveal(puzzle, state, game, fresh, related) {
   const {dish} = puzzle;
   const image = dish.image ?? puzzle.image;
-  const illustration = typeof image?.src === 'string' && /^images\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/i.test(image.src);
+  const illustration = isLocalDishImage(image?.src);
   const description = dish.description ?? puzzle.description;
   const pieces = revealNotes(puzzle);
   const success = game.status === 'solved';

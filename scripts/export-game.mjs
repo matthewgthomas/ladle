@@ -6,6 +6,7 @@ import {
   CLUE_CATEGORIES, chooseClue, compareDishes, createSimilarityContext, fingerprintForRecipe, freshState,
   normalizeSearch, searchDishes, selectReferenceCorpus, submitGuess, takeSpoonful, utcDate, viewGame,
 } from '../src/core/index.js';
+import { isLocalDishImage } from '../src/html.js';
 
 const SCHEMA_VERSION = 1;
 const DAY = 86_400_000;
@@ -131,8 +132,7 @@ function sourceLink(value) {
 
 function dishImage(image) {
   if (!image || typeof image.src !== 'string' || typeof image.alt !== 'string') return null;
-  const src = /^images\/[a-z0-9][a-z0-9/_-]*\.(?:webp|avif|png|jpe?g)$/i.test(image.src)
-    ? image.src : sourceLink(image.src);
+  const src = isLocalDishImage(image.src) ? image.src : sourceLink(image.src);
   return src ? { src, alt: image.alt } : null;
 }
 

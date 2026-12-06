@@ -3,6 +3,7 @@ import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import {parseArgs} from 'node:util';
 import {utcDate} from '../src/core/date.js';
+import {isLocalDishImage} from '../src/html.js';
 
 const {values: options} = parseArgs({
   options: {
@@ -50,7 +51,7 @@ for (const file of puzzleFiles) {
   await cp(source, join('dist/data', file));
   const puzzle = JSON.parse(await readFile(source, 'utf8'));
   const image = puzzle.dish?.image?.src;
-  if (typeof image === 'string' && /^images\/[a-z0-9/_-]+\.(?:webp|png|jpe?g|avif)$/i.test(image)) images.add(image);
+  if (isLocalDishImage(image)) images.add(image);
 }
 for (const image of images) await cp(join('public', image), join('dist', image));
 console.log(`Built Ladle (${manifest.mode}) in dist/.`);

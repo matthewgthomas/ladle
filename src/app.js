@@ -124,7 +124,7 @@ function renderAbout() {
   const preview = staticData.manifest.mode === 'preview';
   return secondaryPage('About Ladle', 'A daily culinary deduction game.',
     `<div class="prose">
-      ${preview ? '<h2>Playtest edition</h2><p>The recipe selection and puzzle schedule are awaiting approval for public release.</p>' : ''}
+      ${preview ? '<h2>Playtest edition</h2><p>This preview uses the playtest calendar. The public schedule starts on launch day.</p>' : ''}
       <h2>What the blocks measure</h2><p>Each puzzle uses one reference recipe. Block sizes represent estimated edible ingredient weights before cooking. Tiny ingredients can still have a big effect on how dishes compare.</p>
       <h2>What similarity measures</h2><p>Ladle compares recipes by ingredients, cooking techniques, dish format and flavour. When a comparison lacks reliable information for a category, its share goes to the other categories.</p>
       <h2>Your progress</h2><p>Ladle stores your games and Passport in this browser. <a href="#stats">Statistics</a> has options for backing up and restoring progress.</p>
