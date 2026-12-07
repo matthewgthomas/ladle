@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reveal editor | Ladle</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+  <link rel="stylesheet" href="/editor.css">
+  <script type="module" src="/editor.js"></script>
+</head>
+<body class="editor">
+  <a class="skip-link" href="#record-title">Skip to editing</a>
+  <header class="masthead">
+    <div class="editor-wrap masthead-inner">
+      <div class="editor-brand">
+        <img src="/favicon.svg" width="40" height="40" alt="Ladle">
+        <h1>Reveal editor</h1>
+        <span class="local-label">Local workspace</span>
+      </div>
+      <div class="save-bar">
+        <p id="save-status" role="status">Loading reveals…</p>
+        <button id="discard" class="button secondary" type="button" disabled>Discard changes</button>
+        <button id="save" class="button" type="button" disabled>Save changes</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="workspace" class="editor-wrap workspace" hidden>
+    <aside class="reveal-index" aria-labelledby="index-title">
+      <div class="index-head">
+        <h2 id="index-title">All reveals</h2>
+        <label class="sr-only" for="reveal-search">Search reveals</label>
+        <input id="reveal-search" type="search" placeholder="Dish, number or date…" autocomplete="off">
+        <p id="reveal-count" class="editor-note" role="status"></p>
+      </div>
+      <ul id="reveal-list" class="reveal-list"></ul>
+    </aside>
+
+    <div id="record" class="record">
+      <header class="record-head">
+        <nav aria-label="Browse reveals">
+          <button id="previous" class="page-button" type="button"><span aria-hidden="true">‹</span> Previous</button>
+          <button id="next" class="page-button" type="button">Next <span aria-hidden="true">›</span></button>
+        </nav>
+        <p id="record-meta" class="editor-note"></p>
+        <h2 id="record-title" tabindex="-1"></h2>
+        <a class="preview-jump" href="#preview-title">Jump to preview</a>
+      </header>
+
+      <form id="reveal-form">
+        <fieldset id="fields">
+          <div class="editor-section">
+            <h3>Reveal copy</h3>
+            <label for="description">Description</label>
+            <textarea id="description" data-field="description" rows="3" required></textarea>
+            <label for="technique">Technique note</label>
+            <textarea id="technique" data-field="technique" rows="3"></textarea>
+            <label for="context">Context note</label>
+            <textarea id="context" data-field="context" rows="3"></textarea>
+            <label for="fact">Extra fact</label>
+            <textarea id="fact" data-field="fact" rows="2"></textarea>
+          </div>
+
+          <div class="editor-section">
+            <h3>Illustration</h3>
+            <label for="image-src">Local image path</label>
+            <input id="image-src" data-field="image_src" list="images" spellcheck="false" autocomplete="off">
+            <datalist id="images"></datalist>
+            <label for="image-alt">Alternative text</label>
+            <textarea id="image-alt" data-field="image_alt" rows="2"></textarea>
+            <p class="editor-note">Clear both fields to use the dish’s default image, if it has one.</p>
+          </div>
+
+          <div class="editor-section">
+            <h3>Reference recipe</h3>
+            <label for="source-url">Recipe URL</label>
+            <input id="source-url" data-field="source_url" type="url" spellcheck="false" autocomplete="off">
+            <label for="source-name">Source name</label>
+            <input id="source-name" data-field="source_name" type="text" autocomplete="off">
+            <p class="editor-note">Blank fields use the reference recipe’s attribution when available.</p>
+          </div>
+
+          <div class="editor-section">
+            <h3>Related dishes</h3>
+            <label for="related-dish">Find a dish by name or ID</label>
+            <div class="related-field">
+              <input id="related-dish" type="text" list="dish-options" autocomplete="off" aria-describedby="related-status">
+              <datalist id="dish-options"></datalist>
+              <button id="add-related" class="button secondary" type="button">Add</button>
+            </div>
+            <p id="related-status" class="editor-note" role="status"></p>
+            <ul id="related-list" class="related-list" aria-label="Related dishes"></ul>
+          </div>
+        </fieldset>
+      </form>
+      <noscript>This editor requires JavaScript.</noscript>
+    </div>
+
+    <section class="preview" aria-labelledby="preview-title">
+      <header class="preview-head">
+        <h2 id="preview-title" tabindex="-1">In-game preview</h2>
+        <p class="editor-note">Updates as you edit.</p>
+      </header>
+      <section class="reveal" aria-labelledby="reveal-title">
+        <div id="preview-copy"></div>
+        <div id="preview-image" hidden></div>
+      </section>
+      <p id="image-status" class="editor-note" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

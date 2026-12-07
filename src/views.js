@@ -92,35 +92,43 @@ function renderHistory(game, expandedIds) {
   </section>`;
 }
 
-function recipeLink(puzzle, fallbackLabel) {
+export function recipeLink(puzzle, fallbackLabel) {
   const {dish} = puzzle;
   const source = externalUrl(puzzle.source_url ?? dish.source_url ?? dish.recipe_url);
   const label = dish.source_name ? 'See recipe on ' + dish.source_name : fallbackLabel;
   return source ? `<a class="text-button" href="${e(source)}" target="_blank" rel="noopener noreferrer">${e(label)} ${icon('external')}</a>` : '';
 }
 
-function renderReveal(puzzle, state, game, fresh, related) {
+export function renderRevealCopy(puzzle, {success = true, related = []} = {}) {
+  const {dish} = puzzle;
+  const description = dish.description ?? puzzle.description;
+  return `<p class="reveal-caption">${icon(success ? 'spark' : 'spoon')} ${success ? 'Dish discovered!' : 'Here’s what was cooking'}</p>
+    <h2 id="reveal-title">${e(dish.name)}</h2>
+    ${description ? `<p>${e(description)}</p>` : ''}
+    ${revealNotes(puzzle).map(note => `<p>${e(note)}</p>`).join('')}
+    ${dish.culinary_associations?.length ? `<p><strong>Culinary associations</strong> ${e(dish.culinary_associations.join(', '))}</p>` : ''}
+    ${related.length ? `<p><strong>Also in your Passport</strong> ${e(related.join(', '))}</p>` : ''}`;
+}
+
+export function renderRevealImage(puzzle) {
   const {dish} = puzzle;
   const image = dish.image ?? puzzle.image;
-  const illustration = isLocalDishImage(image?.src);
-  const description = dish.description ?? puzzle.description;
-  const pieces = revealNotes(puzzle);
+  return isLocalDishImage(image?.src)
+    ? `<img src="./${e(image.src)}" alt="${e(image.alt)}" loading="lazy" decoding="async">` : '';
+}
+
+function renderReveal(puzzle, state, game, fresh, related) {
   const success = game.status === 'solved';
   return `<section id="dish-reveal" class="reveal${fresh ? ' fresh' : ''}" aria-labelledby="reveal-title" tabindex="-1">
     <div>
-      <p class="reveal-caption">${icon(success ? 'spark' : 'spoon')} ${success ? 'Dish discovered!' : 'Here’s what was cooking'}</p>
-      <h2 id="reveal-title">${e(dish.name)}</h2>
-      ${description ? `<p>${e(description)}</p>` : ''}
-      ${pieces.map(note => `<p>${e(note)}</p>`).join('')}
-      ${dish.culinary_associations?.length ? `<p><strong>Culinary associations</strong> ${e(dish.culinary_associations.join(', '))}</p>` : ''}
-      ${related.length ? `<p><strong>Also in your Passport</strong> ${e(related.join(', '))}</p>` : ''}
+      ${renderRevealCopy(puzzle, {success, related})}
       <div class="reveal-score"><strong>${success ? state.guesses.length + ' of ' + MAX_GUESSES + ' guesses' : 'All 6 guesses used'}</strong><span>${game.score.toLocaleString('en-GB')} points</span></div>
       <p class="section-note">This fingerprint shows Ladle’s estimated ingredient proportions for one version of the dish.</p>
       <div class="reveal-actions">${state.mode !== 'practice' ? `<button type="button" class="button" data-action="share">${icon('share')} Share result</button>` : '<a href="#today" class="button">Play today’s Ladle</a>'}
         ${recipeLink(puzzle, 'View reference recipe')}
       </div>
     </div>
-    ${illustration ? `<img src="./${e(image.src)}" alt="${e(image.alt)}" loading="lazy" decoding="async">` : ''}
+    ${renderRevealImage(puzzle)}
   </section>`;
 }
 
