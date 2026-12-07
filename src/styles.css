@@ -188,19 +188,19 @@ button:disabled {cursor:default}
 .help-credit {margin-top:1.45rem;padding-top:.75rem;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
 .help-credit a {text-underline-offset:3px}
 .help-credit a:hover {color:var(--cobalt)}
-.archive-list,.passport-list {list-style:none;margin:0;padding:0;display:grid;max-width:48rem}
+.archive-list,.solved-dishes {list-style:none;margin:0;padding:0;display:grid;max-width:48rem}
 .archive-entry {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;align-items:center;gap:.65rem;padding:.72rem .2rem;border-bottom:1px solid var(--line);text-decoration:none;min-height:3.25rem}
 .archive-entry:hover {color:var(--cobalt)}
 .archive-entry p {font-weight:700}
 .archive-entry time {color:var(--muted);font-size:.82rem}
 .archive-entry span {color:var(--cobalt);font-size:.82rem;text-decoration:underline;text-underline-offset:3px}
-.passport-list {grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:1.2rem;max-width:none}
-.passport-entry {padding:.8rem;border:1px solid var(--line);background:var(--bright);border-radius:12px}
-.passport-entry h2 {font:700 1.8rem/.95 var(--serif);margin:.65rem 0 .35rem}
-.passport-entry p {font-size:.86rem;line-height:1.45}
-.passport-entry p + p {margin-top:.42rem}
-.passport-entry .treemap {height:7rem}
-.passport-entry .text-button {margin-top:.4rem;text-decoration:underline}
+.solved-dishes {grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:1.2rem;max-width:none}
+.solved-dish {padding:.8rem;border:1px solid var(--line);background:var(--bright);border-radius:12px}
+.solved-dish h2 {font:700 1.8rem/.95 var(--serif);margin:.65rem 0 .35rem}
+.solved-dish p {font-size:.86rem;line-height:1.45}
+.solved-dish p + p {margin-top:.42rem}
+.solved-dish .treemap {height:7rem}
+.solved-dish .text-button {margin-top:.4rem;text-decoration:underline}
 .stats-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.65rem;margin:0 0 1.2rem;max-width:49rem}
 .stats-grid div {display:flex;flex-direction:column-reverse;padding:.7rem .2rem;border-bottom:1px solid var(--line);min-height:5rem}
 .stats-grid dt {color:var(--muted);font-size:.8rem}

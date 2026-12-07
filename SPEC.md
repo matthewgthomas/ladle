@@ -1178,9 +1178,9 @@ Provide a clear explanation that progress is stored on the current browser and m
 
 Include local export and import of progress if practical.
 
-## 12.1 Culinary Passport
+## 12.1 Solved dishes
 
-Create a simple collection of discovered dishes.
+Collect dishes the player guesses correctly in daily and archive puzzles.
 
 Each entry includes:
 
@@ -1190,9 +1190,8 @@ Each entry includes:
 - Short description.
 - Interesting culinary fact, where reviewed.
 - Reference recipe or source link.
-- Related dishes, subject to spoiler protection.
 
-The passport should feel like a growing personal cookbook.
+The collection should feel like a growing personal cookbook.
 
 It can be implemented initially as a simple gallery or searchable list.
 
@@ -1212,6 +1211,7 @@ When the player guesses correctly:
 - Explain what makes the dish distinctive.
 - Offer a recipe or source link.
 - Provide a share button.
+- Link to Solved dishes after a daily or archive solve.
 
 ## 13.2 Unsuccessful puzzle
 
@@ -1330,7 +1330,7 @@ Keep navigation simple:
 
 - Today's Ladle.
 - Archive.
-- Culinary Passport.
+- Solved dishes.
 - Statistics.
 - How to play.
 - About.

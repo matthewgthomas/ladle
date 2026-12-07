@@ -6,7 +6,7 @@ import {icon} from './icons.js';
 const routes = [
   ['today', 'Today’s Ladle'],
   ['archive', 'Archive'],
-  ['passport', 'Culinary Passport'],
+  ['solved', 'Solved dishes'],
 ];
 
 export function renderHeader(route) {
@@ -23,12 +23,11 @@ export function renderHeader(route) {
   </div>`;
 }
 
-export function renderFooter(showCountdown, preview = false) {
+export function renderFooter(showCountdown) {
   return `<div class="footer-inner wrap">
-    <div class="footer-copy"><span>A daily dollop of deduction.</span>${preview ? '<a href="#about">Playtest edition</a>' : ''}</div>
+    <div class="footer-copy"><span>A daily dollop of deduction.</span></div>
     <div class="footer-links">
       ${showCountdown ? `<span class="countdown" id="countdown">${icon('clock')} Next Ladle at local reset time</span>` : ''}
-      <a href="#about">About</a>
     </div>
   </div>`;
 }
@@ -99,15 +98,14 @@ export function recipeLink(puzzle, fallbackLabel) {
   return source ? `<a class="text-button" href="${e(source)}" target="_blank" rel="noopener noreferrer">${e(label)} ${icon('external')}</a>` : '';
 }
 
-export function renderRevealCopy(puzzle, {success = true, related = []} = {}) {
+export function renderRevealCopy(puzzle, {success = true} = {}) {
   const {dish} = puzzle;
   const description = dish.description ?? puzzle.description;
   return `<p class="reveal-caption">${icon(success ? 'spark' : 'spoon')} ${success ? 'Dish discovered!' : 'Here’s what was cooking'}</p>
     <h2 id="reveal-title">${e(dish.name)}</h2>
     ${description ? `<p>${e(description)}</p>` : ''}
     ${revealNotes(puzzle).map(note => `<p>${e(note)}</p>`).join('')}
-    ${dish.culinary_associations?.length ? `<p><strong>Culinary associations</strong> ${e(dish.culinary_associations.join(', '))}</p>` : ''}
-    ${related.length ? `<p><strong>Also in your Passport</strong> ${e(related.join(', '))}</p>` : ''}`;
+    ${dish.culinary_associations?.length ? `<p><strong>Culinary associations</strong> ${e(dish.culinary_associations.join(', '))}</p>` : ''}`;
 }
 
 export function renderRevealImage(puzzle) {
@@ -117,22 +115,24 @@ export function renderRevealImage(puzzle) {
     ? `<img src="./${e(image.src)}" alt="${e(image.alt)}" loading="lazy" decoding="async">` : '';
 }
 
-function renderReveal(puzzle, state, game, fresh, related) {
+function renderReveal(puzzle, state, game, fresh) {
   const success = game.status === 'solved';
+  const practice = state.mode === 'practice';
   return `<section id="dish-reveal" class="reveal${fresh ? ' fresh' : ''}" aria-labelledby="reveal-title" tabindex="-1">
     <div>
-      ${renderRevealCopy(puzzle, {success, related})}
+      ${renderRevealCopy(puzzle, {success})}
       <div class="reveal-score"><strong>${success ? state.guesses.length + ' of ' + MAX_GUESSES + ' guesses' : 'All 6 guesses used'}</strong><span>${game.score.toLocaleString('en-GB')} points</span></div>
       <p class="section-note">This fingerprint shows Ladle’s estimated ingredient proportions for one version of the dish.</p>
-      <div class="reveal-actions">${state.mode !== 'practice' ? `<button type="button" class="button" data-action="share">${icon('share')} Share result</button>` : '<a href="#today" class="button">Play today’s Ladle</a>'}
+      <div class="reveal-actions">${practice ? '<a href="#today" class="button">Play today’s Ladle</a>' : `<button type="button" class="button" data-action="share">${icon('share')} Share result</button>`}
         ${recipeLink(puzzle, 'View reference recipe')}
+        ${success && !practice ? '<a href="#solved" class="text-button">View your solved dishes</a>' : ''}
       </div>
     </div>
     ${renderRevealImage(puzzle)}
   </section>`;
 }
 
-export function renderGame({puzzle, state, game, entry, selectedBlock, expandedIds, limitedStorage, newerDay, fresh, related}) {
+export function renderGame({puzzle, state, game, entry, selectedBlock, expandedIds, limitedStorage, newerDay, fresh}) {
   const practice = state.mode === 'practice';
   const block = game.blocks.find(item => item.id === selectedBlock);
   return `<div class="game-layout">
@@ -144,7 +144,7 @@ export function renderGame({puzzle, state, game, entry, selectedBlock, expandedI
       </div>`}
     </section>
     ${newerDay ? '<div class="notice"><span>A new daily puzzle is available. You can finish this one first.</span><button type="button" class="text-button" data-action="new-day">Open today’s puzzle</button></div>' : ''}
-    ${game.complete ? renderReveal(puzzle, state, game, fresh, related) : ''}
+    ${game.complete ? renderReveal(puzzle, state, game, fresh) : ''}
     <section class="fingerprint" aria-labelledby="fingerprint-title">
       <div class="section-head"><h2 id="fingerprint-title">Ingredient fingerprint</h2>
         <button type="button" class="text-button" data-action="key">Colour key</button></div>
@@ -221,10 +221,10 @@ export function renderArchive(entries, states) {
     }).join('')}</ul>` : '<p class="prose">Past puzzles will appear here after their daily run.</p>');
 }
 
-export function renderPassport(puzzles, loadError) {
+export function renderSolvedDishes(puzzles, loadError) {
   const entries = puzzles.map(puzzle => {
     const {dish} = puzzle;
-    return `<li class="passport-entry">
+    return `<li class="solved-dish">
       ${renderTreemap(puzzle.blocks.map(block => ({...block, revealed: true})), {decorative: true})}
       <h2>${e(dish.name)}</h2>
       ${dish.culinary_associations?.length ? `<p><strong>${e(dish.culinary_associations.join(', '))}</strong></p>` : ''}
@@ -233,9 +233,9 @@ export function renderPassport(puzzles, loadError) {
       ${recipeLink(puzzle, 'Reference recipe')}
     </li>`;
   }).join('');
-  return secondaryPage('Culinary Passport', 'Your collection of discovered dishes.',
-    `${entries ? `<ul class="passport-list">${entries}</ul>` : `<div class="prose"><p>${loadError ? 'Your discoveries could not be loaded. Try again when you’re connected.' : 'Discover a dish to add the first entry to your Passport.'}</p><a class="button" href="#today">Play today’s Ladle</a></div>`}
-    ${entries && loadError ? '<p class="guess-message">Some discoveries could not be loaded.</p>' : ''}`);
+  return secondaryPage('Solved dishes', 'Dishes you’ve guessed correctly in daily and archive puzzles.',
+    `${entries ? `<ul class="solved-dishes">${entries}</ul>` : `<div class="prose"><p>${loadError ? 'Your solved dishes couldn’t be loaded. Try again when you’re connected.' : 'Solve a daily or archive puzzle to start your collection.'}</p><a class="button" href="#today">Play today’s Ladle</a></div>`}
+    ${entries && loadError ? '<p class="guess-message">Some solved dishes couldn’t be loaded.</p>' : ''}`);
 }
 
 function revealNotes(puzzle) {

@@ -7,7 +7,7 @@ import {blockLabel, renderKey} from './fingerprint.js';
 import {escapeHtml as e} from './html.js';
 import {icon} from './icons.js';
 import {
-  renderArchive, renderFooter, renderGame, renderHeader, renderHelp, renderPassport, renderStats, secondaryPage,
+  renderArchive, renderFooter, renderGame, renderHeader, renderHelp, renderSolvedDishes, renderStats, secondaryPage,
 } from './views.js';
 
 const main = document.querySelector('#main');
@@ -17,7 +17,7 @@ const dialog = document.querySelector('#dialog');
 const announcer = document.querySelector('#announcement');
 const dataRoot = new URL('../data/', import.meta.url);
 const canonicalUrl = 'https://matthewgthomas.github.io/ladle/';
-const allowedRoutes = new Set(['today', 'archive', 'passport', 'stats', 'help', 'about', 'practice']);
+const allowedRoutes = new Set(['today', 'archive', 'solved', 'stats', 'help', 'about', 'practice']);
 const puzzleCache = new Map();
 const tempStorage = new Map();
 const heldKey = 'ladle.held-daily.v1';
@@ -106,7 +106,8 @@ function loadPuzzle(entry) {
 }
 
 function routeFromHash() {
-  const [page, parameter] = location.hash.replace(/^#\/?/, '').split('/');
+  const [path, parameter] = location.hash.replace(/^#\/?/, '').split('/');
+  const page = path === 'passport' ? 'solved' : path;
   return {page: allowedRoutes.has(page) ? page : 'today', parameter};
 }
 
@@ -127,7 +128,7 @@ function renderAbout() {
       ${preview ? '<h2>Playtest edition</h2><p>This preview uses the playtest calendar. The public schedule starts on launch day.</p>' : ''}
       <h2>What the blocks measure</h2><p>Each puzzle uses one reference recipe. Block sizes represent estimated edible ingredient weights before cooking. Tiny ingredients can still have a big effect on how dishes compare.</p>
       <h2>What similarity measures</h2><p>Ladle compares recipes by ingredients, cooking techniques, dish format and flavour. When a comparison lacks reliable information for a category, its share goes to the other categories.</p>
-      <h2>Your progress</h2><p>Ladle stores your games and Passport in this browser. <a href="#stats">Statistics</a> has options for backing up and restoring progress.</p>
+      <h2>Your progress</h2><p>Ladle stores your games and solved dishes in this browser. <a href="#stats">Statistics</a> has options for backing up and restoring progress.</p>
     </div>`);
 }
 
@@ -145,11 +146,8 @@ function refreshGame(options = {}) {
   if (!active) return;
   const {puzzle, state, entry} = active;
   const game = viewGame(puzzle, state);
-  const discovered = new Set(loadStatistics(storage).discovered.map(item => item.id));
-  const relatedIds = new Set(puzzle.editorial_explanation?.related_dish_ids ?? []);
-  const related = staticData.catalogue.dishes.filter(item => discovered.has(item.id) && relatedIds.has(item.id)).map(item => item.name);
   main.innerHTML = renderGame({
-    puzzle, state, entry, game, selectedBlock, expandedIds, related,
+    puzzle, state, entry, game, selectedBlock, expandedIds,
     limitedStorage,
     newerDay: state.mode === 'daily' && entry.date !== currentDay && Boolean(dailyPuzzle(staticData.manifest, currentDay)),
     fresh: options.fresh,
@@ -175,7 +173,7 @@ async function navigate({focus = false} = {}) {
   try {
     const {manifest} = await loadStaticData();
     if (id !== navigation) return;
-    footer.innerHTML = renderFooter(page === 'today', manifest.mode === 'preview');
+    footer.innerHTML = renderFooter(page === 'today');
     updateClock();
     if (page === 'today' || page === 'practice' || (page === 'archive' && parameter)) {
       const gameMode = page === 'today' ? 'daily' : page;
@@ -205,7 +203,7 @@ async function navigate({focus = false} = {}) {
       }
     } else if (page === 'archive') {
       main.innerHTML = renderArchive(archivePuzzles(manifest), loadProgress(storage));
-    } else if (page === 'passport') {
+    } else if (page === 'solved') {
       const {discovered} = loadStatistics(storage);
       const versions = [...manifest.entries, ...manifest.retained_versions ?? []];
       const entries = discovered.flatMap(item => {
@@ -214,7 +212,7 @@ async function navigate({focus = false} = {}) {
       });
       const results = await Promise.allSettled(entries.map(loadPuzzle));
       if (id !== navigation) return;
-      main.innerHTML = renderPassport(results.filter(result => result.status === 'fulfilled').map(result => result.value),
+      main.innerHTML = renderSolvedDishes(results.filter(result => result.status === 'fulfilled').map(result => result.value),
         results.some(result => result.status === 'rejected') || entries.length < discovered.length);
     } else if (page === 'stats') {
       main.innerHTML = renderStats(loadStatistics(storage), limitedStorage);
@@ -508,7 +506,7 @@ document.addEventListener('click', event => {
   const action = event.target.closest('[data-action]')?.dataset.action;
   switch (action) {
     case 'key': showKey(); break;
-    case 'menu': openDialog('Ladle menu', '<div class="dialog-actions"><a class="button secondary" href="#today">Today’s Ladle</a><a class="button secondary" href="#archive">Archive</a><a class="button secondary" href="#passport">Culinary Passport</a><a class="button secondary" href="#about">About</a></div>'); break;
+    case 'menu': openDialog('Ladle menu', '<div class="dialog-actions"><a class="button secondary" href="#today">Today’s Ladle</a><a class="button secondary" href="#archive">Archive</a><a class="button secondary" href="#solved">Solved dishes</a></div>'); break;
     case 'close': dialog.close(); break;
     case 'spoonful':
       openDialog('Take a Spoonful?', '<p>Reveal one extra clue for 90 points. You’ll keep all your remaining guesses.</p><div class="dialog-actions"><button type="button" class="button" data-action="confirm-spoonful">Take a Spoonful</button><button type="button" class="button secondary" data-action="close">Keep guessing</button></div>');

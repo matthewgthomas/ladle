@@ -98,9 +98,6 @@ function showReveal(reveal, focus = false) {
   for (const input of inputs) input.value = fields[input.dataset.field];
   $('source-url').placeholder = active.defaults.source_url;
   $('source-name').placeholder = active.defaults.source_name;
-  $('related-dish').value = '';
-  setRelatedStatus('');
-  renderRelated();
   renderPreview();
   updatePager();
   if (focus) $('record-title').focus();
@@ -125,9 +122,8 @@ function renderPreview() {
       fact: fields.fact.trim(),
     },
   };
-  const related = fields.related_dish_ids.map(id => dishes.get(id)?.name).filter(Boolean);
   const link = recipeLink(puzzle, 'View reference recipe');
-  $('preview-copy').innerHTML = renderRevealCopy(puzzle, {related})
+  $('preview-copy').innerHTML = renderRevealCopy(puzzle)
     + (link ? `<div class="reveal-actions">${link}</div>` : '');
 
   const host = $('preview-image');
@@ -151,51 +147,9 @@ function renderPreview() {
   }
 }
 
-function setRelatedStatus(message, error = false) {
-  $('related-status').textContent = message;
-  $('related-status').dataset.error = error;
-}
-
-function renderRelated() {
-  const ids = currentFields().related_dish_ids;
-  $('related-list').replaceChildren(...ids.map(id => {
-    const name = dishes.get(id)?.name ?? id;
-    const item = element('li', name);
-    const remove = element('button', '×');
-    remove.type = 'button';
-    remove.setAttribute('aria-label', `Remove ${name}`);
-    remove.addEventListener('click', () => {
-      edit('related_dish_ids', ids.filter(value => value !== id));
-      renderRelated();
-      $('related-dish').focus();
-      setRelatedStatus(`Removed ${name}.`);
-    });
-    item.append(remove);
-    return item;
-  }));
-}
-
-function addRelated() {
-  const query = normalizeSearch($('related-dish').value);
-  const dish = [...dishes.values()].find(dish => dish.searchTerms.includes(query));
-  const ids = currentFields().related_dish_ids;
-  if (!dish || ids.includes(dish.id)) {
-    setRelatedStatus(dish ? `${dish.name} is already listed.` : 'Choose a dish from the suggestions.', true);
-    $('related-dish').focus();
-    return;
-  }
-  edit('related_dish_ids', [...ids, dish.id]);
-  renderRelated();
-  $('related-dish').value = '';
-  $('related-dish').focus();
-  setRelatedStatus(`Added ${dish.name}.`);
-}
-
 function edit(field, value) {
   const patch = drafts.get(active.key) ?? {};
-  const original = active.fields[field];
-  const unchanged = Array.isArray(value) ? JSON.stringify(value) === JSON.stringify(original) : value === original;
-  if (unchanged) delete patch[field];
+  if (value === active.fields[field]) delete patch[field];
   else patch[field] = value;
   if (Object.keys(patch).length) drafts.set(active.key, patch);
   else drafts.delete(active.key);
@@ -227,9 +181,7 @@ async function save() {
   let message, error = false;
   try {
     const changes = [...drafts].map(([key, fields]) => ({
-      key, fields: Object.fromEntries(Object.entries(fields).map(([field, value]) => [
-        field, typeof value === 'string' ? value.trim() : value,
-      ])),
+      key, fields: Object.fromEntries(Object.entries(fields).map(([field, value]) => [field, value.trim()])),
     }));
     const response = await request({
       method: 'PUT', headers: {'Content-Type': 'application/json'},
@@ -255,13 +207,6 @@ $('previous').addEventListener('click', () => showReveal(matches[matches.indexOf
 $('next').addEventListener('click', () => showReveal(matches[matches.indexOf(active) + 1], true));
 for (const input of inputs) input.addEventListener('input', () => edit(input.dataset.field, input.value));
 form.addEventListener('submit', event => event.preventDefault());
-$('add-related').addEventListener('click', addRelated);
-$('related-dish').addEventListener('keydown', event => {
-  if (event.key === 'Enter' && !event.isComposing) {
-    event.preventDefault();
-    addRelated();
-  }
-});
 $('save').addEventListener('click', save);
 $('discard').addEventListener('click', () => {
   if (!window.confirm('Discard all unsaved reveal edits?')) return;
@@ -274,9 +219,7 @@ $('discard').addEventListener('click', () => {
 try {
   const data = await request();
   revision = data.revision;
-  dishes = new Map(data.dishes.map(dish => [dish.id, {
-    ...dish, searchTerms: [dish.id, dish.name, ...dish.aliases ?? []].map(normalizeSearch),
-  }]));
+  dishes = new Map(data.dishes.map(dish => [dish.id, dish]));
   reveals = data.reveals.map(reveal => {
     const dish = dishes.get(reveal.dish_id);
     const name = dish?.name ?? reveal.dish_id;
@@ -291,11 +234,6 @@ try {
     || second.version - first.version);
   if (!reveals.length) throw new Error('The puzzle file has no reveals.');
   for (const path of data.images) $('images').append(new Option(path, path));
-  for (const dish of dishes.values()) {
-    const option = new Option(dish.name, dish.name);
-    option.label = dish.id;
-    $('dish-options').append(option);
-  }
   $('workspace').hidden = false;
   renderIndex();
   const key = new URLSearchParams(window.location.search).get('reveal');

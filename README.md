@@ -33,7 +33,7 @@ Raw recipe text and methods belong in the local working directory. The game expo
 
 ## Preview and schedule puzzles
 
-Run `npm run edit:reveals` and open [the local reveal editor](http://127.0.0.1:4175/). Browse every daily and practice reveal by dish, puzzle number or date. Edit the copy, illustration path and alt text, recipe attribution or related dishes alongside a live preview. **Save changes** validates and writes your edits to [puzzles.json](data/editorial/puzzles.json). The editor runs on loopback outside the Pages build. Regenerate the game preview with `node scripts/export-game.mjs`, then run `npm run dev`.
+Run `npm run edit:reveals` and open [the local reveal editor](http://127.0.0.1:4175/). Browse every daily and practice reveal by dish, puzzle number or date. Edit the copy, illustration path and alt text, or recipe attribution alongside a live preview. **Save changes** validates and writes your edits to [puzzles.json](data/editorial/puzzles.json). The editor runs on loopback outside the Pages build. Regenerate the game preview with `node scripts/export-game.mjs`, then run `npm run dev`.
 
 Edit [puzzles](data/editorial/puzzles.json) to select a reference recipe, reveal order, free clue pools and final clue. Use the puzzle’s `treemap_configuration` to group small ingredients or document exclusions. Edit the [schedule](data/editorial/schedule.json) to assign dates and puzzle numbers. Keep dates and numbers consecutive and dates in UTC. The practice entry points to an independent puzzle.
 

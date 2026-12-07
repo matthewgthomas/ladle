@@ -74,11 +74,13 @@ async function guess(page, dish, method = 'pointer') {
   }
 }
 
-test('keyboard and pointer play, clue choices, saved progress, spoiler-free share, statistics and passport', async () => {
+test('keyboard and pointer play, clue choices, saved progress, spoiler-free share, statistics and solved dishes', async () => {
   const imageRequests = [];
   const page = await gamePage({viewport: {width: 1440, height: 960}}, imageRequests);
   const search = page.getByRole('combobox', {name: 'Search for a dish'});
+  const solvedDishesLink = page.getByRole('link', {name: 'View your solved dishes', exact: true});
   assert.equal(await page.getByText(puzzle.dish.name, {exact: true}).count(), 0);
+  assert.equal(await solvedDishesLink.count(), 0);
   assert.equal(await page.locator('img[src*="/images/"]').count(), 0);
   const heading = page.getByRole('heading', {level: 1});
   const headingFont = await heading.evaluate(async element => {
@@ -152,17 +154,26 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   assert.ok(![puzzle.dish.name, wrongDishes[0].name, wrongDishes[1].name].some(name => share.includes(name)));
   await page.keyboard.press('Escape');
 
+  await solvedDishesLink.click();
+  await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
+  await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  assert.equal(new URL(page.url()).hash, '#solved');
+  if (puzzle.dish.source_url) {
+    const collectionLabel = puzzle.dish.source_name ? sourceLabel : 'Reference recipe';
+    assert.equal(await page.getByRole('link', {name: collectionLabel}).getAttribute('href'), puzzle.dish.source_url);
+  }
+
   await page.getByRole('link', {name: 'Statistics', exact: true}).click();
   await page.getByRole('heading', {name: 'Statistics'}).waitFor();
   assert.equal(await page.getByText('1', {exact: true}).count() > 1, true);
-  await page.getByRole('link', {name: 'Culinary Passport', exact: true}).click();
+  await page.getByRole('link', {name: 'Solved dishes', exact: true}).click();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
-  if (puzzle.dish.source_url) {
-    const passportLabel = puzzle.dish.source_name ? sourceLabel : 'Reference recipe';
-    assert.equal(await page.getByRole('link', {name: passportLabel}).getAttribute('href'), puzzle.dish.source_url);
-  }
 
   await page.goto(url + '#today');
+  await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  await solvedDishesLink.waitFor();
+  await page.goto(url + '#passport');
+  await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
   assert.equal(errors.length, 0, errors.join('\n'));
   await page.close();
@@ -187,7 +198,9 @@ test('narrow touch layout, reduced motion and unavailable storage', async () => 
     await page.screenshot({path: process.env.LADLE_SCREENSHOTS + '/mobile.png', fullPage: true});
   }
   await page.getByRole('button', {name: 'Menu', exact: true}).click();
-  await page.getByRole('dialog').getByRole('link', {name: 'Today’s Ladle'}).click();
+  await page.getByRole('dialog').getByRole('link', {name: 'Solved dishes', exact: true}).click();
+  await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
+  await page.getByRole('link', {name: 'Play today’s Ladle', exact: true}).click();
   await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
   await page.addStyleTag({content: ':root { font-size: 125%; }'});
   assert.equal(await page.evaluate(fits), true);
@@ -221,6 +234,7 @@ test('six misses reveal the dish, the same educational content and a zero score'
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
   await verifyRevealImage(page);
   await page.getByText('0 points', {exact: true}).waitFor();
+  assert.equal(await page.getByRole('link', {name: 'View your solved dishes', exact: true}).count(), 0);
   assert.equal(await page.getByRole('button', {name: /^Hidden ingredient/}).count(), 0);
   assert.equal(await page.getByRole('combobox').count(), 0);
   await page.close();
@@ -240,5 +254,20 @@ test('UTC rollover lets an active puzzle finish and keeps future dates out of th
   assert.equal(await page.locator('.archive-entry').count(), 1);
   await page.locator('.archive-entry').click();
   await page.getByText('6 of 6 guesses left').waitFor();
+  await guess(page, puzzle.dish);
+  await page.getByRole('link', {name: 'View your solved dishes', exact: true}).click();
+  await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
+  await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  await page.close();
+});
+
+test('the practice reveal links back to the daily puzzle', {skip: !manifest.practice}, async () => {
+  const practice = JSON.parse(await readFile('dist/data/' + manifest.practice.file, 'utf8'));
+  const page = await browser.newPage();
+  await page.goto(url + '#practice');
+  await guess(page, practice.dish);
+  await page.getByRole('heading', {name: practice.dish.name, exact: true}).waitFor();
+  await page.getByRole('link', {name: 'Play today’s Ladle', exact: true}).waitFor();
+  assert.equal(await page.getByRole('link', {name: 'View your solved dishes', exact: true}).count(), 0);
   await page.close();
 });

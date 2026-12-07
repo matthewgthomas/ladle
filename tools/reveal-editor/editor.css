@@ -25,8 +25,7 @@
 .index-head { display: grid; gap: .55rem; padding: 1rem; }
 .index-head h2, .preview-head h2 { font-size: 1.1rem; letter-spacing: -.015em; }
 .editor-note { color: var(--muted); font-size: .82rem; line-height: 1.45; overflow-wrap: anywhere; }
-.reveal-list, .related-list { list-style: none; padding: 0; margin: 0; }
-.reveal-list { max-height: max(15rem, calc(100dvh - 16rem)); overflow: auto; overscroll-behavior: contain; }
+.reveal-list { list-style: none; padding: 0; margin: 0; max-height: max(15rem, calc(100dvh - 16rem)); overflow: auto; overscroll-behavior: contain; }
 .reveal-list li { border-top: 1px solid var(--proof-line); }
 .reveal-list button { display: grid; gap: .23rem .55rem; width: 100%; border: 0; background: none; padding: .68rem 1rem; text-align: left; line-height: 1.24; }
 .reveal-list button:is(:hover, [aria-current]) { background: var(--enamel); }
@@ -56,13 +55,6 @@
 .editor ::placeholder { color: var(--muted); }
 .editor-section .editor-note { margin-block-start: .55rem; }
 .editor-section .editor-note:empty { display: none; }
-.related-field { display: flex; gap: .45rem; }
-.related-field .button { min-height: 2.35rem; }
-.related-list { display: flex; flex-wrap: wrap; gap: .35rem; }
-.related-list:not(:empty) { margin-top: .7rem; }
-.related-list li { display: flex; align-items: center; gap: .2rem; max-width: 100%; border-radius: 4px; background: var(--enamel); padding: .11rem .14rem .11rem .52rem; font-size: .8rem; overflow-wrap: anywhere; }
-.related-list button { flex: none; width: 1.8rem; min-height: 1.8rem; border: 0; border-radius: 3px; background: transparent; color: var(--cobalt); font-size: 1rem; }
-.related-list button:hover { background: #d6e1f5; }
 
 .preview { position: sticky; top: 6.25rem; min-width: 0; max-height: max(20rem, calc(100dvh - 7.5rem)); overflow: auto; padding: 3px; margin: -3px; }
 .preview-head { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: .2rem .65rem; margin-block-end: .72rem; }
