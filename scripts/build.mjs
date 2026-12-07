@@ -2,7 +2,7 @@ import {access, cp, mkdir, readFile, rm, writeFile} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import {parseArgs} from 'node:util';
-import {utcDate} from '../src/core/date.js';
+import {nextReset, utcDate} from '../src/core/date.js';
 import {isLocalDishImage} from '../src/html.js';
 
 const {values: options} = parseArgs({
@@ -27,9 +27,9 @@ const validation = spawnSync(process.execPath, ['scripts/export-game.mjs', '--va
   '--mode', options.release ? 'release' : manifest.mode, '--output', directory], {stdio: 'inherit'});
 if (validation.status !== 0) process.exit(validation.status ?? 1);
 
-const today = utcDate();
-const entries = options.release ? manifest.entries.filter(entry => entry.date <= today) : manifest.entries;
-const retained = (manifest.retained_versions ?? []).filter(entry => !options.release || entry.date <= today);
+const through = utcDate(nextReset());
+const entries = options.release ? manifest.entries.filter(entry => entry.date <= through) : manifest.entries;
+const retained = (manifest.retained_versions ?? []).filter(entry => !options.release || entry.date <= through);
 const puzzleFiles = [...new Set([...entries, ...retained, ...(manifest.practice ? [manifest.practice] : [])].map(entry => entry.file))];
 
 await rm('dist', {recursive: true, force: true});

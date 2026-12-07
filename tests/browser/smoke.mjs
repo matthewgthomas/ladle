@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import {once} from 'node:events';
-import {mkdir, readFile} from 'node:fs/promises';
+import {cp, mkdir, mkdtemp, readFile, rm, writeFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {after, before, test} from 'node:test';
 import {chromium, firefox, webkit} from 'playwright';
 import {createStaticServer} from '../../scripts/serve.mjs';
@@ -240,16 +242,99 @@ test('six misses reveal the dish, the same educational content and a zero score'
   await page.close();
 });
 
-test('UTC rollover lets an active puzzle finish and keeps future dates out of the archive', {skip: !nextEntry}, async () => {
-  const page = await gamePage();
-  await guess(page, wrongDishes[0]);
-  await page.clock.setFixedTime(new Date(nextEntry.date + 'T00:01:00Z'));
-  await page.reload();
-  await page.getByText('A new daily puzzle is available.', {exact: false}).waitFor();
-  await page.getByText('5 of 6 guesses left').waitFor();
-  await page.getByRole('button', {name: 'Open today’s puzzle'}).click();
+async function pauseBeforeMidnight(page) {
+  await page.clock.install({time: new Date(entry.date + 'T23:59:00Z')});
+  await page.clock.pauseAt(new Date(entry.date + 'T23:59:59Z'));
+}
+
+function dailyIssue(page, day) {
+  return page.locator(`.issue-date[datetime="${day}"]`);
+}
+
+test('a staged puzzle goes live at midnight UTC for fresh visits and idle tabs', {skip: !nextEntry}, async () => {
+  const page = await browser.newPage({timezoneId: 'America/Los_Angeles'});
+  await pauseBeforeMidnight(page);
+  await page.goto(url + '#archive/' + nextEntry.date);
+  await page.getByRole('heading', {name: 'Nothing on the stove today'}).waitFor();
+  await page.goto(url + '#today');
+  await dailyIssue(page, entry.date).waitFor();
+  assert.equal(await dailyIssue(page, nextEntry.date).count(), 0);
+
+  await page.clock.runFor(1000);
+  await dailyIssue(page, nextEntry.date).waitFor();
+  assert.equal(await dailyIssue(page, entry.date).count(), 0);
   await page.getByText('6 of 6 guesses left').waitFor();
-  await page.goto(url + '#archive');
+
+  const fresh = await browser.newPage({timezoneId: 'America/Los_Angeles'});
+  await fresh.clock.setFixedTime(new Date(nextEntry.date + 'T00:00:00Z'));
+  await fresh.goto(url);
+  await dailyIssue(fresh, nextEntry.date).waitFor();
+  await fresh.getByText('6 of 6 guesses left').waitFor();
+  await fresh.close();
+  await page.close();
+});
+
+test('an open tab picks up a late release and lets an active puzzle finish', {skip: !nextEntry, timeout: 15_000}, async t => {
+  const directory = await mkdtemp(join(tmpdir(), 'ladle-rollover-'));
+  const puzzlePath = join(directory, 'data', nextEntry.file);
+  const schedulePath = join(directory, 'data/schedule.json');
+  const releaseManifest = {...manifest, mode: 'release', entries: [entry, nextEntry]};
+  const olderManifest = {...releaseManifest, entries: [entry]};
+  await cp('dist', directory, {recursive: true});
+  const nextPuzzle = await readFile(puzzlePath);
+  await Promise.all([writeFile(schedulePath, JSON.stringify(olderManifest)), rm(puzzlePath)]);
+  const releaseServer = createStaticServer({directory, base: '/ladle/'});
+  t.after(async () => {
+    releaseServer.close();
+    await rm(directory, {recursive: true, force: true});
+  });
+  releaseServer.listen(0, '127.0.0.1');
+  await once(releaseServer, 'listening');
+  const releaseUrl = `http://127.0.0.1:${releaseServer.address().port}/ladle/`;
+
+  const page = await browser.newPage();
+  t.after(() => page.close());
+  await pauseBeforeMidnight(page);
+  await page.goto(releaseUrl);
+  await guess(page, wrongDishes[0]);
+  const search = page.getByRole('combobox', {name: 'Search for a dish'});
+  await search.fill('some typed text');
+  const recheck = page.waitForResponse(response => response.url().endsWith('/data/schedule.json'), {timeout: 5000});
+  await page.clock.runFor(1000);
+  await (await recheck).finished();
+  await dailyIssue(page, entry.date).waitFor();
+  const openToday = page.getByRole('button', {name: 'Open today’s puzzle'});
+  assert.equal(await openToday.count(), 0);
+
+  const fresh = await browser.newPage();
+  t.after(() => fresh.close());
+  await pauseBeforeMidnight(fresh);
+  await fresh.clock.runFor(1000);
+  await fresh.goto(releaseUrl);
+  await fresh.getByRole('heading', {name: 'Nothing on the stove today'}).waitFor();
+
+  await writeFile(schedulePath, JSON.stringify(releaseManifest));
+  const missing = page.waitForResponse(response => response.url().endsWith('/data/' + nextEntry.file), {timeout: 5000});
+  await page.clock.runFor(15_000);
+  const response = await missing;
+  assert.equal(response.status(), 404);
+  await response.finished();
+  assert.equal(await openToday.count(), 0);
+
+  await writeFile(puzzlePath, nextPuzzle);
+  await page.clock.runFor(15_000);
+  await openToday.waitFor();
+  await fresh.clock.runFor(15_000);
+  await dailyIssue(fresh, nextEntry.date).waitFor();
+  assert.equal(await search.inputValue(), 'some typed text');
+  assert.ok(await search.evaluate(input => input === document.activeElement));
+  await page.getByText('5 of 6 guesses left').waitFor();
+  await guess(page, puzzle.dish);
+  await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
+  await openToday.click();
+  await dailyIssue(page, nextEntry.date).waitFor();
+  await page.getByText('6 of 6 guesses left').waitFor();
+  await page.goto(releaseUrl + '#archive');
   await page.getByRole('heading', {name: 'Archive'}).waitFor();
   assert.equal(await page.locator('.archive-entry').count(), 1);
   await page.locator('.archive-entry').click();
@@ -258,7 +343,6 @@ test('UTC rollover lets an active puzzle finish and keeps future dates out of th
   await page.getByRole('link', {name: 'View your solved dishes', exact: true}).click();
   await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
-  await page.close();
 });
 
 test('the practice reveal links back to the daily puzzle', {skip: !manifest.practice}, async () => {

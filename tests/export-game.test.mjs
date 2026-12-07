@@ -164,19 +164,23 @@ test('release rejects preview content and retains approved puzzle versions after
   });
 });
 
-test('the Pages build ships SVGs for playable puzzles and holds back future artwork', async () => {
+test('the Pages build stages tomorrow’s puzzle and artwork without shipping later dates', async () => {
   await fixture(async ({ directory, site, puzzle, schedule, write, run }) => {
     const approved = {
       ...puzzle, review_status: 'approved', image: { src: 'images/dishes/today.svg', alt: 'A cut-paper plate' },
     };
-    const future = {
-      ...approved, id: 'future-puzzle', image: { src: 'images/dishes/tomorrow.svg', alt: 'A paper bowl' },
+    const tomorrow = {
+      ...approved, id: 'tomorrow-puzzle', image: { src: 'images/dishes/tomorrow.svg', alt: 'A paper bowl' },
     };
+    const later = { ...approved, id: 'later-puzzle', image: { src: 'images/dishes/later.svg', alt: 'A paper cup' } };
     await Promise.all([
-      write('puzzles', { puzzles: [approved, future] }),
-      write('schedule', { entries: [...schedule.entries, { date: '2026-12-07', number: 2, puzzle_id: future.id, version: 1 }] }),
+      write('puzzles', { puzzles: [approved, tomorrow, later] }),
+      write('schedule', { entries: [...schedule.entries,
+        { date: '2026-12-07', number: 2, puzzle_id: tomorrow.id, version: 1 },
+        { date: '2026-12-08', number: 3, puzzle_id: later.id, version: 1 },
+      ] }),
     ]);
-    const release = run('--mode', 'release', '--through', '2026-12-07');
+    const release = run('--mode', 'release', '--through', '2026-12-08');
     assert.equal(release.status, 0, release.stderr);
     assert.deepEqual(
       JSON.parse(await readFile(join(site, 'puzzles/test-puzzle-v1.json'), 'utf8')).dish.image,
@@ -198,13 +202,16 @@ test('the Pages build ships SVGs for playable puzzles and holds back future artw
       cp('public/fonts', join(workspace, 'public/fonts'), { recursive: true }),
       writeFile(join(assets, 'today.svg'), svg),
       writeFile(join(assets, 'tomorrow.svg'), svg),
+      writeFile(join(assets, 'later.svg'), svg),
       writeFile(clock, 'const DateAtRuntime = Date; globalThis.Date = class extends DateAtRuntime { constructor(...args) { super(...(args.length ? args : ["2026-12-06T12:00:00Z"])); } };'),
     ]);
     const build = spawnSync(process.execPath, ['--import', clock, 'scripts/build.mjs', '--release', '--data', site], {
       cwd: workspace, encoding: 'utf8',
     });
     assert.equal(build.status, 0, build.stderr);
-    assert.deepEqual(await readdir(join(workspace, 'dist/images/dishes')), ['today.svg']);
-    assert.equal(await readFile(join(workspace, 'dist/images/dishes/today.svg'), 'utf8'), svg);
+    const manifest = JSON.parse(await readFile(join(workspace, 'dist/data/schedule.json'), 'utf8'));
+    assert.deepEqual(manifest.entries.map(entry => entry.date), ['2026-12-06', '2026-12-07']);
+    assert.deepEqual((await readdir(join(workspace, 'dist/data/puzzles'))).sort(), ['test-puzzle-v1.json', 'tomorrow-puzzle-v1.json']);
+    assert.deepEqual((await readdir(join(workspace, 'dist/images/dishes'))).sort(), ['today.svg', 'tomorrow.svg']);
   });
 });

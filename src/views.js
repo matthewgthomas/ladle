@@ -132,6 +132,13 @@ function renderReveal(puzzle, state, game, fresh) {
   </section>`;
 }
 
+export function renderNewDayNotice() {
+  return `<div class="notice">
+    <span>A new daily puzzle is available. You can finish this one first.</span>
+    <button type="button" class="text-button" data-action="new-day">Open today’s puzzle</button>
+  </div>`;
+}
+
 export function renderGame({puzzle, state, game, entry, selectedBlock, expandedIds, limitedStorage, newerDay, fresh}) {
   const practice = state.mode === 'practice';
   const block = game.blocks.find(item => item.id === selectedBlock);
@@ -143,7 +150,7 @@ export function renderGame({puzzle, state, game, entry, selectedBlock, expandedI
         <time class="issue-date" datetime="${e(entry.date)}">${e(dateLabel(entry.date))}</time>
       </div>`}
     </section>
-    ${newerDay ? '<div class="notice"><span>A new daily puzzle is available. You can finish this one first.</span><button type="button" class="text-button" data-action="new-day">Open today’s puzzle</button></div>' : ''}
+    ${newerDay ? renderNewDayNotice() : ''}
     ${game.complete ? renderReveal(puzzle, state, game, fresh) : ''}
     <section class="fingerprint" aria-labelledby="fingerprint-title">
       <div class="section-head"><h2 id="fingerprint-title">Ingredient fingerprint</h2>

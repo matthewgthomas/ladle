@@ -7,7 +7,8 @@ import {blockLabel, renderKey} from './fingerprint.js';
 import {escapeHtml as e} from './html.js';
 import {icon} from './icons.js';
 import {
-  renderArchive, renderFooter, renderGame, renderHeader, renderHelp, renderSolvedDishes, renderStats, secondaryPage,
+  renderArchive, renderFooter, renderGame, renderHeader, renderHelp, renderNewDayNotice, renderSolvedDishes,
+  renderStats, secondaryPage,
 } from './views.js';
 
 const main = document.querySelector('#main');
@@ -23,6 +24,7 @@ const tempStorage = new Map();
 const heldKey = 'ladle.held-daily.v1';
 
 let staticData;
+let staticDataRequest;
 let active;
 let mode = 'today';
 let navigation = 0;
@@ -32,7 +34,8 @@ let selectedBlock;
 let selectedDish;
 let suggestions = [];
 let optionIndex = -1;
-let currentDay = utcDate();
+let readyDay;
+let checkingDaily = false;
 let limitedStorage = false;
 
 const storage = {
@@ -74,18 +77,27 @@ function holdDate(value) {
 }
 
 async function fetchJson(path) {
-  const response = await fetch(new URL(path, dataRoot), {cache: path === 'schedule.json' ? 'no-cache' : 'default'});
+  const response = await fetch(new URL(path, dataRoot), {cache: 'no-cache'});
   if (!response.ok) throw new Error('Puzzle data request returned ' + response.status);
   return response.json();
 }
 
-async function loadStaticData() {
-  if (!staticData) {
-    const [manifest, catalogue] = await Promise.all([fetchJson('schedule.json'), fetchJson('catalogue.json')]);
-    if (!Array.isArray(manifest.entries) || !Array.isArray(catalogue.dishes)) throw new Error('Invalid data index');
+async function loadSchedule() {
+  const manifest = await fetchJson('schedule.json');
+  if (!Array.isArray(manifest.entries)) throw new Error('Invalid schedule index');
+  return manifest;
+}
+
+function loadStaticData() {
+  staticDataRequest ??= Promise.all([loadSchedule(), fetchJson('catalogue.json')]).then(([manifest, catalogue]) => {
+    if (!Array.isArray(catalogue.dishes)) throw new Error('Invalid catalogue index');
     staticData = {manifest, catalogue};
-  }
-  return staticData;
+    return staticData;
+  }).catch(error => {
+    staticDataRequest = null;
+    throw error;
+  });
+  return staticDataRequest;
 }
 
 function loadPuzzle(entry) {
@@ -142,6 +154,10 @@ function savedVersion(manifest, entry, gameMode) {
       && states.some(state => state.puzzleVersion === candidate.version)) ?? entry;
 }
 
+function inProgressDaily(game) {
+  return game?.state.mode === 'daily' && ['active', 'awaiting-clue'].includes(game.state.status);
+}
+
 function refreshGame(options = {}) {
   if (!active) return;
   const {puzzle, state, entry} = active;
@@ -149,7 +165,7 @@ function refreshGame(options = {}) {
   main.innerHTML = renderGame({
     puzzle, state, entry, game, selectedBlock, expandedIds,
     limitedStorage,
-    newerDay: state.mode === 'daily' && entry.date !== currentDay && Boolean(dailyPuzzle(staticData.manifest, currentDay)),
+    newerDay: state.mode === 'daily' && entry.date < readyDay && readyDay === utcDate(),
     fresh: options.fresh,
   });
   selectedDish = null;
@@ -175,17 +191,17 @@ async function navigate({focus = false} = {}) {
     if (id !== navigation) return;
     footer.innerHTML = renderFooter(page === 'today');
     updateClock();
+    const day = utcDate();
     if (page === 'today' || page === 'practice' || (page === 'archive' && parameter)) {
       const gameMode = page === 'today' ? 'daily' : page;
-      const currentEntry = dailyPuzzle(manifest);
-      const retainedDate = previous?.state.mode === 'daily' && !viewGame(previous.puzzle, previous.state).complete
-        ? previous.entry.date : heldDate();
-      const retained = retainedDate && retainedDate < currentDay ? dailyPuzzle(manifest, retainedDate) : null;
+      const currentEntry = dailyPuzzle(manifest, day);
+      const retainedDate = inProgressDaily(previous) ? previous.entry.date : heldDate();
+      const retained = retainedDate && retainedDate < day ? dailyPuzzle(manifest, retainedDate) : null;
       const scheduled = page === 'today'
         ? (retained ?? currentEntry)
         : page === 'practice'
           ? manifest.practice
-          : archivePuzzles(manifest).find(item => item.date === parameter);
+          : archivePuzzles(manifest, day).find(item => item.date === parameter);
       if (!scheduled) {
         main.innerHTML = renderUnavailable(page === 'practice');
         if (page === 'today' && manifest.mode === 'preview' && manifest.practice) {
@@ -202,12 +218,12 @@ async function navigate({focus = false} = {}) {
         refreshGame();
       }
     } else if (page === 'archive') {
-      main.innerHTML = renderArchive(archivePuzzles(manifest), loadProgress(storage));
+      main.innerHTML = renderArchive(archivePuzzles(manifest, day), loadProgress(storage));
     } else if (page === 'solved') {
       const {discovered} = loadStatistics(storage);
       const versions = [...manifest.entries, ...manifest.retained_versions ?? []];
       const entries = discovered.flatMap(item => {
-        const entry = versions.find(entry => entry.puzzle_id === item.puzzleId && entry.version === item.version && entry.date <= currentDay);
+        const entry = versions.find(entry => entry.puzzle_id === item.puzzleId && entry.version === item.version && entry.date <= day);
         return entry ? [entry] : [];
       });
       const results = await Promise.allSettled(entries.map(loadPuzzle));
@@ -383,9 +399,7 @@ function exportBackup() {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function updateClock() {
-  const now = new Date();
-  const day = utcDate(now);
+function updateClock(now = new Date()) {
   const countdown = document.querySelector('#countdown');
   if (countdown) {
     const reset = nextReset(now);
@@ -395,18 +409,51 @@ function updateClock() {
     countdown.innerHTML = `${icon('clock')} Next Ladle in ${duration}`;
     countdown.title = `Daily reset at ${local} local time`;
   }
-  if (day === currentDay) return;
-  currentDay = day;
-  if (mode !== 'today') return;
-  if (active && !viewGame(active.puzzle, active.state).complete && active.state.status !== 'not-started') {
-    holdDate(active.entry.date);
-    const previousValue = document.querySelector('#dish-search')?.value;
-    refreshGame();
-    const input = document.querySelector('#dish-search');
-    if (input && previousValue) input.value = previousValue;
-  } else {
-    navigate();
+}
+
+async function checkDailyPuzzle(day) {
+  if (!staticData || mode !== 'today' || checkingDaily) return;
+  if (active && (active.entry.date === day || readyDay === day)) return;
+
+  checkingDaily = true;
+  try {
+    let entry = dailyPuzzle(staticData.manifest, day);
+    if (!entry) {
+      if (active && !inProgressDaily(active)) await navigate();
+      staticData.manifest = await loadSchedule();
+      entry = dailyPuzzle(staticData.manifest, day);
+      if (!entry) return;
+    }
+    await loadPuzzle(entry);
+    if (mode !== 'today' || day !== utcDate()) return;
+    readyDay = day;
+    if (active?.entry.date === day) return;
+    if (inProgressDaily(active)) {
+      holdDate(active.entry.date);
+      main.querySelector('.intro').insertAdjacentHTML('afterend', renderNewDayNotice());
+      announce('A new daily puzzle is available.');
+    } else {
+      await navigate();
+    }
+  } catch {
+    // A deployment may still be propagating. Keep checking until today's puzzle can load.
+    if (mode === 'today' && day === utcDate() && active && !inProgressDaily(active) && active.entry.date !== day) {
+      await navigate();
+    }
+  } finally {
+    checkingDaily = false;
   }
+}
+
+function refreshDailyClock(now = new Date()) {
+  updateClock(now);
+  void checkDailyPuzzle(utcDate(now));
+}
+
+function tick() {
+  const now = new Date();
+  refreshDailyClock(now);
+  setTimeout(tick, Math.min(15_000, nextReset(now) - now));
 }
 
 document.addEventListener('input', event => {
@@ -541,8 +588,8 @@ window.addEventListener('storage', event => {
   }
 });
 document.addEventListener('visibilitychange', () => {
-  if (!document.hidden) updateClock();
+  if (!document.hidden) refreshDailyClock();
 });
 
 await navigate();
-setInterval(updateClock, 15_000);
+tick();

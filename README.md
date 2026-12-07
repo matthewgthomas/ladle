@@ -56,7 +56,7 @@ node scripts/export-game.mjs --mode release --through YYYY-MM-DD --report data/w
 npm run build -- --release
 ```
 
-Commit the approved files in `public/data/` and enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/deploy.yml) runs after validation on `main`, with a daily scheduled build to include puzzles that have become playable. It deploys only the pages build, including puzzle files up to the current UTC date. Approved future answers in a public repository remain inspectable in source. The workspace’s local draft export is excluded from version control.
+Commit the approved files in `public/data/` and enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/deploy.yml) validates and deploys on `main` and is scheduled daily at 18:11 UTC. The release build includes approved puzzles through the next UTC date so the app can switch at midnight. Tomorrow’s puzzle is accessible in the deployed files before midnight and appears in the game on its scheduled date. Approved future answers in a public repository remain inspectable in source. The workspace’s local draft export is excluded from version control.
 
 ## Verify
 
@@ -73,7 +73,7 @@ LADLE_BROWSER=firefox npm run test:browser
 LADLE_BROWSER=webkit npm run test:browser
 ```
 
-Pull requests run data and game tests and exercise all three browser engines against [a synthetic fixture](tests/fixtures/ci/), which needs no copy of the recipe library. The browser checks cover the Pages subpath, keyboard guessing, mobile layout, clues, refresh, sharing, archive rollover, unavailable browser storage and recovery from failed data requests.
+Pull requests run data and game tests and exercise all three browser engines against [a synthetic fixture](tests/fixtures/ci/), which needs no copy of the recipe library. The browser checks cover the Pages subpath, keyboard guessing, mobile layout, clues, refresh, sharing, midnight rollover for fresh visits and open tabs, delayed puzzle availability, unavailable browser storage and recovery from failed data requests.
 
 ## Interface
 

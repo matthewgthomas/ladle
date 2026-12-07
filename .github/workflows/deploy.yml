@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: '11 0 * * *'
+    # Stage the next day's puzzle before the midnight UTC reset.
+    - cron: '11 18 * * *'
   workflow_dispatch:
 
 permissions:
