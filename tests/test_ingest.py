@@ -142,6 +142,12 @@ class DatasetTests(unittest.TestCase):
         write_json(path, projection, compact=True)
         self.assertEqual(read_json(path), projection)
 
+    def test_representative_clearance_does_not_extend_to_variants(self):
+        self.selection["dishes"][0]["source_rights"] = "permission-confirmed"
+        projection, _, _ = build_dataset(self.source, self.selection, ONTOLOGY)
+        self.assertEqual([recipe["source_rights"] for recipe in projection["recipes"]],
+                         ["permission-confirmed", "unconfirmed"])
+
     def test_alias_conflicts_and_broken_references_fail(self):
         self.selection["dishes"].append({
             "id": "other", "name": "Óther", "aliases": ["Eggs With Tomato"], "source_ids": ["2"],

@@ -2,7 +2,7 @@ import {access, cp, mkdir, readFile, rm, writeFile} from 'node:fs/promises';
 import {spawnSync} from 'node:child_process';
 import {join} from 'node:path';
 import {parseArgs} from 'node:util';
-import {nextReset, utcDate} from '../src/core/date.js';
+import {nextReset, openingPuzzle, scheduleForLaunch, utcDate} from '../src/core/date.js';
 import {isLocalDishImage} from '../src/html.js';
 
 const {values: options} = parseArgs({
@@ -27,9 +27,15 @@ const validation = spawnSync(process.execPath, ['scripts/export-game.mjs', '--va
   '--mode', options.release ? 'release' : manifest.mode, '--output', directory], {stdio: 'inherit'});
 if (validation.status !== 0) process.exit(validation.status ?? 1);
 
+if (options.release && !options.data) {
+  const {launch_date} = JSON.parse(await readFile('data/editorial/schedule.json', 'utf8'));
+  manifest = scheduleForLaunch(manifest, launch_date);
+}
 const through = utcDate(nextReset());
-const entries = options.release ? manifest.entries.filter(entry => entry.date <= through) : manifest.entries;
-const retained = (manifest.retained_versions ?? []).filter(entry => !options.release || entry.date <= through);
+const opening = openingPuzzle(manifest);
+const included = entry => !options.release || entry.date <= through || (opening && entry.number === opening.number);
+const entries = manifest.entries.filter(included);
+const retained = (manifest.retained_versions ?? []).filter(included);
 const puzzleFiles = [...new Set([...entries, ...retained, ...(manifest.practice ? [manifest.practice] : [])].map(entry => entry.file))];
 
 await rm('dist', {recursive: true, force: true});

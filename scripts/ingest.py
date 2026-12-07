@@ -311,11 +311,13 @@ def recipe_record(dish, raw, lines, methods, ontology, aliases, overrides, sourc
     for row in included:
         by_ingredient[row["id"]] += row["grams"]
 
+    is_representative = source_id == str(dish.get("representative_source_id", dish["source_ids"][0]))
     return {
         "id": f"recipe-{source_id}", "dish_id": dish["id"], "source_id": source_id,
-        "source_url": dish.get("source_url") if source_id == str(dish.get("representative_source_id", dish["source_ids"][0]))
+        "source_url": dish.get("source_url") if is_representative
                       and dish.get("source_url") else source_provenance(source, source_id),
-        "source_rights": dish.get("source_rights", "unconfirmed"), "source_title": raw["name"],
+        "source_rights": dish.get("source_rights", "unconfirmed") if is_representative else "unconfirmed",
+        "source_title": raw["name"],
         "servings": raw.get("serves"), "source_metadata": raw, "source_methods": source_methods,
         "ingredients": quantities, "techniques": techniques, "formats": formats, "flavours": flavours,
         "metadata_provenance": {"techniques": "editorial" if dish.get("techniques") else "method inference",

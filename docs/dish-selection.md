@@ -41,4 +41,4 @@ The [preview schedule](../data/editorial/schedule.json) runs from 6 December 202
 
 The rest of the schedule mixes sweet and savoury dishes and uses comparison scores to space out closely related answers. Sources and notes in the preview explain cases where the fingerprint excludes an accompaniment, as with lemon posset.
 
-Distribution clearance for the source material remains unconfirmed. The release export requires that clearance separately from editorial approval.
+The release has confirmed distribution clearance for all scheduled and practice references and the representative sources in the guess catalogue.

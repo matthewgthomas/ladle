@@ -1,6 +1,6 @@
 import {
   archivePuzzles, chooseClue, dailyPuzzle, exportProgress, importProgress, loadProgress,
-  loadStatistics, nextReset, normalizeSearch, restoreState, saveState, searchDishes,
+  loadStatistics, nextReset, normalizeSearch, openingPuzzle, rescheduleOpeningProgress, restoreState, saveState, searchDishes,
   shareResult, takeSpoonful, submitGuess, utcDate, viewGame,
 } from './core/index.js';
 import {blockLabel, renderKey} from './fingerprint.js';
@@ -85,6 +85,8 @@ async function fetchJson(path) {
 async function loadSchedule() {
   const manifest = await fetchJson('schedule.json');
   if (!Array.isArray(manifest.entries)) throw new Error('Invalid schedule index');
+  const opening = openingPuzzle(manifest);
+  if (opening) rescheduleOpeningProgress(storage, opening);
   return manifest;
 }
 
@@ -192,13 +194,16 @@ async function navigate({focus = false} = {}) {
     footer.innerHTML = renderFooter(page === 'today');
     updateClock();
     const day = utcDate();
+    const opening = openingPuzzle(manifest);
+    const earlyEntry = opening && opening.date > day ? opening : null;
+    const statisticsDay = earlyEntry?.date ?? day;
     if (page === 'today' || page === 'practice' || (page === 'archive' && parameter)) {
       const gameMode = page === 'today' ? 'daily' : page;
       const currentEntry = dailyPuzzle(manifest, day);
       const retainedDate = inProgressDaily(previous) ? previous.entry.date : heldDate();
       const retained = retainedDate && retainedDate < day ? dailyPuzzle(manifest, retainedDate) : null;
       const scheduled = page === 'today'
-        ? (retained ?? currentEntry)
+        ? (retained ?? currentEntry ?? earlyEntry)
         : page === 'practice'
           ? manifest.practice
           : archivePuzzles(manifest, day).find(item => item.date === parameter);
@@ -220,10 +225,10 @@ async function navigate({focus = false} = {}) {
     } else if (page === 'archive') {
       main.innerHTML = renderArchive(archivePuzzles(manifest, day), loadProgress(storage));
     } else if (page === 'solved') {
-      const {discovered} = loadStatistics(storage);
+      const {discovered} = loadStatistics(storage, statisticsDay);
       const versions = [...manifest.entries, ...manifest.retained_versions ?? []];
       const entries = discovered.flatMap(item => {
-        const entry = versions.find(entry => entry.puzzle_id === item.puzzleId && entry.version === item.version && entry.date <= day);
+        const entry = versions.find(entry => entry.puzzle_id === item.puzzleId && entry.version === item.version && entry.date <= statisticsDay);
         return entry ? [entry] : [];
       });
       const results = await Promise.allSettled(entries.map(loadPuzzle));
@@ -231,7 +236,7 @@ async function navigate({focus = false} = {}) {
       main.innerHTML = renderSolvedDishes(results.filter(result => result.status === 'fulfilled').map(result => result.value),
         results.some(result => result.status === 'rejected') || entries.length < discovered.length);
     } else if (page === 'stats') {
-      main.innerHTML = renderStats(loadStatistics(storage), limitedStorage);
+      main.innerHTML = renderStats(loadStatistics(storage, statisticsDay), limitedStorage);
     } else if (page === 'help') {
       main.innerHTML = renderHelp(Boolean(manifest.practice));
     } else {
@@ -402,7 +407,8 @@ function exportBackup() {
 function updateClock(now = new Date()) {
   const countdown = document.querySelector('#countdown');
   if (countdown) {
-    const reset = nextReset(now);
+    const opening = openingPuzzle(staticData?.manifest);
+    const reset = nextReset(opening && opening.date > utcDate(now) ? opening.date : now);
     const minutes = Math.ceil((reset.getTime() - now.getTime()) / 60000);
     const duration = [Math.floor(minutes / 60) && `${Math.floor(minutes / 60)}h`, `${minutes % 60}m`].filter(Boolean).join(' ');
     const local = new Intl.DateTimeFormat(undefined, {hour: 'numeric', minute: '2-digit'}).format(reset);
@@ -413,6 +419,8 @@ function updateClock(now = new Date()) {
 
 async function checkDailyPuzzle(day) {
   if (!staticData || mode !== 'today' || checkingDaily) return;
+  const opening = openingPuzzle(staticData.manifest);
+  if (opening && day < opening.date) return;
   if (active && (active.entry.date === day || readyDay === day)) return;
 
   checkingDaily = true;

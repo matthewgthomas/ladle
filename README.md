@@ -39,7 +39,7 @@ Edit [puzzles](data/editorial/puzzles.json) to select a reference recipe, reveal
 
 Regenerate the preview and visit the puzzle’s scheduled date or its archive link. To preview a draft scheduled for the future without changing the live schedule, put its ID and version in the practice slot of a temporary schedule file, then export with `--schedule /path/to/temporary-schedule.json` and open `#practice`. The compiler validates hint availability, canonical IDs, normalized mass totals, and per-puzzle comparisons. The preview can also be exercised with the Playwright clock used in [the browser tests](tests/browser/smoke.mjs).
 
-For the first public release, shift the dates of all 362 daily entries by the same number of UTC days so puzzle #1 lands on launch day. Keep the order, numbers, puzzle IDs and versions. Record distribution clearance on the representative recipes and puzzle references before exporting for release. Keep the preview snapshot under `data/work/preview/`. Use a new puzzle version when correcting a published recipe, clue order, accepted answer or score data.
+The `launch_date` field at the top of the [editorial schedule](data/editorial/schedule.json) sets the public UTC date for puzzle #1. To move launch, edit that field and deploy again. The release build shifts the full calendar from that one date and uses the existing approved puzzle files. The dated entries in the editorial schedule still drive the local preview. For corrections to a published recipe, clue order, accepted answer or score data, use a new puzzle version.
 
 ## Build and deploy
 
@@ -49,14 +49,15 @@ npm run build
 
 The build writes `dist/`. Its relative asset paths and hash routes work under a GitHub Pages project subpath.
 
-For a rights-cleared, reviewed schedule, generate the release snapshot through the last approved date, then validate the release build:
+After recording clearance for the representative sources and puzzle references, regenerate the projection and export the approved schedule.
 
 ```sh
-node scripts/export-game.mjs --mode release --through YYYY-MM-DD --report data/work/neighbours.json
+python3 scripts/ingest.py
+npm run export:release
 npm run build -- --release
 ```
 
-Commit the approved files in `public/data/` and enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/deploy.yml) validates and deploys on `main` and is scheduled daily at 18:11 UTC. The release build includes approved puzzles through the next UTC date so the app can switch at midnight. Tomorrow’s puzzle is accessible in the deployed files before midnight and appears in the game on its scheduled date. Approved future answers in a public repository remain inspectable in source. The workspace’s local draft export is excluded from version control.
+Commit the approved files in `public/data/` and enable **Settings → Pages → Build and deployment → GitHub Actions** in the repository. The [Pages workflow](.github/workflows/deploy.yml) validates and deploys on `main` and is scheduled daily at 18:11 UTC. Before launch, players can already play puzzle #1. It stays on the home page throughout launch day, and puzzle #2 takes over at the following midnight UTC. The release build stages the following UTC date’s approved puzzle so it can appear on time. Approved future answers in a public repository remain inspectable in source. The workspace’s local draft export is excluded from version control.
 
 ## Verify
 

@@ -9,6 +9,7 @@
     "edit:dishes": "python3 scripts/edit-dishes.py",
     "edit:reveals": "node scripts/edit-reveals.mjs",
     "build": "node scripts/build.mjs",
+    "export:release": "node scripts/export-game.mjs --mode release --through all",
     "test": "node --test tests/*.test.mjs",
     "test:pipeline": "python3 -m unittest discover -s tests -p 'test_*.py'",
     "test:browser": "node --test tests/browser/smoke.mjs",

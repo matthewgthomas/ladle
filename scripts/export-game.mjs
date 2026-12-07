@@ -4,7 +4,8 @@ import { dirname, join, resolve } from 'node:path';
 import { parseArgs } from 'node:util';
 import {
   CLUE_CATEGORIES, chooseClue, compareDishes, createSimilarityContext, fingerprintForRecipe, freshState,
-  normalizeSearch, searchDishes, selectReferenceCorpus, submitGuess, takeSpoonful, utcDate, viewGame,
+  isUtcDate as isDate, normalizeSearch, scheduleForLaunch, searchDishes, selectReferenceCorpus,
+  submitGuess, takeSpoonful, utcDate, viewGame,
 } from '../src/core/index.js';
 import { isLocalDishImage } from '../src/html.js';
 
@@ -54,11 +55,6 @@ async function writeJson(file, data, pretty = false) {
   const staging = `${file}.${process.pid}.tmp`;
   await writeFile(staging, `${JSON.stringify(data, null, pretty ? 2 : 0)}\n`);
   await rename(staging, file);
-}
-
-function isDate(date) {
-  return typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date)
-    && Number.isFinite(Date.parse(date)) && utcDate(date) === date;
 }
 
 function index(items, identify, label) {
@@ -436,6 +432,7 @@ async function validateEditorial() {
     index(dish.source_ids, id => id, `${dish.id} source ID`);
   }
   const { puzzles, entries } = verifyEditorialIndex(editorial, schedule);
+  scheduleForLaunch({entries}, schedule.launch_date);
   for (const puzzle of puzzles.values()) {
     const dish = dishes.get(puzzle.dish_id);
     assert(dish && dish.source_ids.some(id => `recipe-${id}` === puzzle.reference_recipe_id),
@@ -459,7 +456,9 @@ async function exportGame() {
     readJson(options.recipes), readJson(options.puzzles), readJson(options.schedule), readJson(options.config),
   ]);
   const { entries: ordered, puzzles } = verifyEditorialIndex(editorial, schedule);
-  const entries = ordered.map(entry => ({ ...entry, file: `puzzles/${versionKey(entry)}.json` }));
+  const launchDate = options.mode === 'release' ? schedule.launch_date : undefined;
+  const calendar = scheduleForLaunch({entries: ordered}, launchDate);
+  const entries = calendar.entries.map(entry => ({ ...entry, file: `puzzles/${versionKey(entry)}.json` }));
   const analytical = {
     dishes: index(source.dishes, dish => dish.id, 'analytical dish'),
     recipes: index(source.recipes, recipe => String(recipe.id), 'analytical recipe'),
@@ -484,7 +483,8 @@ async function exportGame() {
     }
   }
 
-  const active = entries.filter(entry => options.mode === 'preview' || entry.date <= options.through);
+  const active = entries.filter(entry => options.mode === 'preview' || options.through === 'all'
+    || entry.date <= options.through || (launchDate && entry.number === 1));
   const practiceSelection = schedule.practice;
   const practice = practiceSelection
     ? { ...practiceSelection, file: `puzzles/${versionKey(practiceSelection)}.json` }
@@ -509,7 +509,10 @@ async function exportGame() {
     const previousPath = join(options.output, 'schedule.json');
     try {
       const previous = JSON.parse(await readFile(previousPath, 'utf8'));
-      if (previous.mode === 'release') previouslyPublished.push(...previous.entries, ...previous.retained_versions ?? []);
+      if (previous.mode === 'release') {
+        const dated = scheduleForLaunch(previous, previous.entries.length ? launchDate : undefined);
+        previouslyPublished.push(...dated.entries, ...dated.retained_versions ?? []);
+      }
     } catch (error) {
       if (error.code !== 'ENOENT') throw error;
     }
@@ -572,7 +575,7 @@ async function exportGame() {
 
 try {
   assert(['preview', 'release'].includes(options.mode), 'Use --mode preview or --mode release.');
-  assert(isDate(options.through), '--through must use YYYY-MM-DD.');
+  assert(options.through === 'all' || isDate(options.through), '--through must use YYYY-MM-DD or all.');
   assert(!(options['validate-snapshot'] && options['validate-editorial']), 'Choose either snapshot or editorial validation.');
   if (options['validate-editorial']) {
     await validateEditorial();

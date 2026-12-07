@@ -75,6 +75,28 @@ export function loadProgress(storage) {
   return readProgress(storage);
 }
 
+function mergeProgress(saved, state) {
+  const key = keyFor(state);
+  const previous = saved.get(key);
+  if (previous?.status === 'solved') return;
+  if (!previous || ['solved', 'unsolved'].includes(state.status)
+    || state.guesses.length > previous.guesses.length
+    || (state.guesses.length === previous.guesses.length && state.unlocked.length > previous.unlocked.length)) {
+    saved.set(key, state);
+  }
+}
+
+export function rescheduleOpeningProgress(storage, opening) {
+  const states = readProgress(storage);
+  const hasOldDate = state => state.mode === 'daily' && state.number === opening.number
+    && state.puzzleId === opening.puzzle_id && state.date && state.date !== opening.date;
+  const previous = states.filter(hasOldDate);
+  if (!previous.length) return;
+  const updated = new Map(states.filter(state => !hasOldDate(state)).map(state => [keyFor(state), state]));
+  for (const state of previous) mergeProgress(updated, {...state, date: opening.date});
+  writeProgress(storage, [...updated.values()]);
+}
+
 export function exportProgress(storage) {
   return JSON.stringify({ version: 1, states: readProgress(storage) }, null, 2);
 }
@@ -84,16 +106,7 @@ export function importProgress(storage, input) {
     const data = JSON.parse(input);
     if (data?.version !== 1 || !Array.isArray(data.states) || !data.states.every(validState)) return false;
     const saved = new Map(readProgress(storage).map(state => [keyFor(state), state]));
-    for (const state of data.states) {
-      const key = keyFor(state);
-      const previous = saved.get(key);
-      if (previous?.status === 'solved') continue;
-      if (!previous || ['solved', 'unsolved'].includes(state.status)
-        || state.guesses.length > previous.guesses.length
-        || (state.guesses.length === previous.guesses.length && state.unlocked.length > previous.unlocked.length)) {
-        saved.set(key, state);
-      }
-    }
+    for (const state of data.states) mergeProgress(saved, state);
     return writeProgress(storage, [...saved.values()]);
   } catch {
     return false;

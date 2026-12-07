@@ -141,17 +141,12 @@ function renderAttachedRecipes() {
 
 function setSources(ids, representative) {
   const representativeChanged = representative !== activeDish.representative_source_id;
-  const hasNewSource = ids.some(id => !activeDish.source_ids.includes(id));
   activeDish.source_ids = ids;
   activeDish.representative_source_id = representative;
-  if (representativeChanged) delete activeDish.source_url;
-  if (representativeChanged || hasNewSource) {
+  if (representativeChanged) {
+    delete activeDish.source_url;
     activeDish.source_rights = 'unconfirmed';
-    if (representativeChanged) {
-      notice('Unsaved changes. Review the new representative’s rights and attribution.');
-    } else {
-      notice('Unsaved changes. Review source rights for the added recipe.');
-    }
+    notice('Unsaved changes. Review the new representative’s rights and attribution.');
   } else {
     notice();
   }

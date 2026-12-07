@@ -251,6 +251,34 @@ function dailyIssue(page, day) {
   return page.locator(`.issue-date[datetime="${day}"]`);
 }
 
+test('puzzle #1 keeps its early progress when launch is postponed and at midnight', async t => {
+  const page = await browser.newPage();
+  t.after(() => page.close());
+  const launch = Date.parse(entry.date);
+  const beforeLaunch = new Date(launch - 1000);
+  let liveSchedule = {...manifest, mode: 'release'};
+  await page.route('**/data/schedule.json', route => route.fulfill({json: liveSchedule}));
+  await page.clock.install({time: new Date(launch - 60_000)});
+  await page.clock.pauseAt(beforeLaunch);
+  await page.goto(url);
+  await dailyIssue(page, entry.date).waitFor();
+  await guess(page, wrongDishes[0]);
+  await page.getByText('5 of 6 guesses left').waitFor();
+
+  const postponed = new Date(launch + 86_400_000);
+  const postponedDay = postponed.toISOString().slice(0, 10);
+  liveSchedule = {...liveSchedule, entries: [{...entry, date: postponedDay}]};
+  await page.reload();
+  await dailyIssue(page, postponedDay).waitFor();
+  await page.getByText('5 of 6 guesses left').waitFor();
+
+  await page.clock.setSystemTime(postponed);
+  await page.reload();
+  await dailyIssue(page, postponedDay).waitFor();
+  await page.getByText('5 of 6 guesses left').waitFor();
+  assert.equal(await page.getByRole('button', {name: 'Open today’s puzzle'}).count(), 0);
+});
+
 test('a staged puzzle goes live at midnight UTC for fresh visits and idle tabs', {skip: !nextEntry}, async () => {
   const page = await browser.newPage({timezoneId: 'America/Los_Angeles'});
   await pauseBeforeMidnight(page);

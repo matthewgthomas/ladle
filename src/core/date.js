@@ -8,8 +8,34 @@ export function nextReset(now = new Date()) {
   return new Date(Date.parse(utcDate(now)) + DAY);
 }
 
+export function isUtcDate(date) {
+  return typeof date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(date)
+    && Number.isFinite(Date.parse(date)) && utcDate(date) === date;
+}
+
+export function scheduleForLaunch(schedule, launchDate) {
+  if (launchDate === undefined) return schedule;
+  const first = schedule.entries[0];
+  if (!isUtcDate(launchDate) || first?.number !== 1) {
+    throw new Error('launch_date requires a valid UTC date and an opening puzzle numbered 1.');
+  }
+  if (first.date === launchDate) return schedule;
+  const offset = Date.parse(launchDate) - Date.parse(first.date);
+  const shift = entry => ({...entry, date: utcDate(Date.parse(entry.date) + offset)});
+  return {
+    ...schedule,
+    entries: schedule.entries.map(shift),
+    ...(schedule.retained_versions && {retained_versions: schedule.retained_versions.map(shift)}),
+  };
+}
+
 function entries(schedule) {
   return Array.isArray(schedule) ? schedule : schedule.entries ?? [];
+}
+
+export function openingPuzzle(schedule) {
+  const first = schedule?.entries?.[0];
+  return schedule?.mode === 'release' && first?.number === 1 ? first : null;
 }
 
 export function dailyPuzzle(schedule, date = utcDate()) {

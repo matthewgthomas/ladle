@@ -213,5 +213,20 @@ test('the Pages build stages tomorrow’s puzzle and artwork without shipping la
     assert.deepEqual(manifest.entries.map(entry => entry.date), ['2026-12-06', '2026-12-07']);
     assert.deepEqual((await readdir(join(workspace, 'dist/data/puzzles'))).sort(), ['test-puzzle-v1.json', 'tomorrow-puzzle-v1.json']);
     assert.deepEqual((await readdir(join(workspace, 'dist/images/dishes'))).sort(), ['today.svg', 'tomorrow.svg']);
+
+    const editorial = join(workspace, 'data/editorial');
+    await mkdir(editorial, {recursive: true});
+    await Promise.all([
+      cp(site, join(workspace, 'public/data'), {recursive: true}),
+      writeFile(join(editorial, 'schedule.json'), JSON.stringify({launch_date: '2026-12-10'})),
+    ]);
+    const postponed = spawnSync(process.execPath, ['--import', clock, 'scripts/build.mjs', '--release'], {
+      cwd: workspace, encoding: 'utf8',
+    });
+    assert.equal(postponed.status, 0, postponed.stderr);
+    const early = JSON.parse(await readFile(join(workspace, 'dist/data/schedule.json'), 'utf8'));
+    assert.deepEqual(early.entries.map(({number, date}) => [number, date]), [[1, '2026-12-10']]);
+    assert.deepEqual(await readdir(join(workspace, 'dist/data/puzzles')), ['test-puzzle-v1.json']);
+    assert.deepEqual(await readdir(join(workspace, 'dist/images/dishes')), ['today.svg']);
   });
 });
