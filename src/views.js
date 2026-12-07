@@ -1,5 +1,5 @@
 import {MAX_GUESSES, MAX_SPOONFULS, SPOONFUL_COST} from './core/index.js';
-import {blockLabel, renderTreemap} from './fingerprint.js';
+import {renderTileDetails, renderTreemap} from './fingerprint.js';
 import {dateLabel, escapeHtml as e, externalUrl, isLocalDishImage, issueLabel, percent} from './html.js';
 import {icon} from './icons.js';
 
@@ -156,11 +156,9 @@ export function renderGame({puzzle, state, game, entry, selectedBlock, expandedI
       <div class="section-head"><h2 id="fingerprint-title">Ingredient fingerprint</h2>
         <button type="button" class="text-button" data-action="key">Colour key</button></div>
       <figure>
+        ${game.blocks.length ? `<div id="tile-inspector" class="tile-inspector">${renderTileDetails(block)}</div>` : ''}
         ${renderTreemap(game.blocks, {selected: selectedBlock})}
-        <figcaption class="fingerprint-caption">
-          <span id="tile-inspector" class="tile-inspector">${block ? e(blockLabel(block)) : 'Select a block for details.'}</span>
-          <span>${e(puzzle.fingerprint_note ?? 'By ingredient weight')}</span>
-        </figcaption>
+        <figcaption class="fingerprint-caption">${e(puzzle.fingerprint_note ?? 'By ingredient weight')}</figcaption>
       </figure>
     </section>
     ${renderClues(puzzle, game)}

@@ -3,7 +3,7 @@ import {
   loadStatistics, nextReset, normalizeSearch, openingPuzzle, rescheduleOpeningProgress, restoreState, saveState, searchDishes,
   shareResult, takeSpoonful, submitGuess, utcDate, viewGame,
 } from './core/index.js';
-import {blockLabel, renderKey} from './fingerprint.js';
+import {blockLabel, renderKey, renderTileDetails} from './fingerprint.js';
 import {escapeHtml as e} from './html.js';
 import {icon} from './icons.js';
 import {
@@ -544,13 +544,15 @@ document.addEventListener('click', event => {
   }
   const block = event.target.closest('[data-block]');
   if (block && active) {
-    selectedBlock = block.dataset.block;
-    const target = viewGame(active.puzzle, active.state).blocks.find(item => item.id === selectedBlock);
+    const target = viewGame(active.puzzle, active.state).blocks.find(item => item.id === block.dataset.block);
     if (!target) return;
-    main.querySelectorAll('[data-block]').forEach(button => button.setAttribute('aria-pressed', String(button === block)));
-    const inspector = document.querySelector('#tile-inspector');
-    inspector.textContent = blockLabel(target);
-    announce(inspector.textContent);
+    if (selectedBlock !== target.id) {
+      main.querySelector('[data-block][aria-pressed="true"]')?.setAttribute('aria-pressed', 'false');
+      selectedBlock = target.id;
+      block.setAttribute('aria-pressed', 'true');
+      main.querySelector('#tile-inspector').innerHTML = renderTileDetails(target, {highlight: true});
+    }
+    announce(blockLabel(target));
     return;
   }
   const clue = event.target.closest('[data-clue]');

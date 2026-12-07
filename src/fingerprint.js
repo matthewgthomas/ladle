@@ -40,13 +40,26 @@ export function familyFor(id) {
 }
 
 export function blockLabel(block) {
-  const ingredient = block.revealed ? block.name : 'Hidden ingredient';
-  return `${ingredient}, ${ingredientPercent(block)}% (${familyFor(block.family).name})`;
+  return `${ingredientName(block)}, ${ingredientPercent(block)}% (${familyFor(block.family).name})`;
+}
+
+function ingredientName(block) {
+  return block.revealed ? block.name : 'Hidden ingredient';
 }
 
 function ingredientPercent(block) {
   const rounded = Math.round(block.proportion * 100);
   return rounded || (block.proportion > 0 ? '<1' : 0);
+}
+
+export function renderTileDetails(block, {highlight = false} = {}) {
+  if (!block) return `<p class="tile-details tile-details-prompt">${icon('grid')}<span>Select a block to see its details.</span></p>`;
+  const family = familyFor(block.family);
+  return `<p class="tile-details${highlight ? ' tile-details-highlight' : ''}">
+    <span class="swatch" style="--tile:${family.color}" aria-hidden="true"></span>
+    <span class="tile-details-copy"><strong>${e(ingredientName(block))}</strong><span>${e(family.name)}</span></span>
+    <span class="tile-details-share">${e(ingredientPercent(block))}%</span>
+  </p>`;
 }
 
 export function renderTreemap(blocks, {selected, decorative = false, interactive = true} = {}) {

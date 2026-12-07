@@ -6,6 +6,7 @@ import {join} from 'node:path';
 import {after, before, test} from 'node:test';
 import {chromium, firefox, webkit} from 'playwright';
 import {createStaticServer} from '../../scripts/serve.mjs';
+import {freshState, submitGuess} from '../../src/core/index.js';
 
 const engine = process.env.LADLE_BROWSER ?? 'chromium';
 const browserType = {chromium, firefox, webkit}[engine];
@@ -108,10 +109,38 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
     await page.screenshot({path: process.env.LADLE_SCREENSHOTS + '/desktop.png', fullPage: true});
   }
 
-  const block = page.getByRole('button', {name: /^Hidden ingredient/}).first();
+  const map = page.getByRole('group', {name: 'Ingredient proportions'});
+  const inspector = page.locator('#tile-inspector');
+  const note = page.locator('.fingerprint-caption');
+  await inspector.getByText('Select a block to see its details.', {exact: true}).waitFor();
+  assert.equal(await note.textContent(), puzzle.fingerprint_note ?? 'By ingredient weight');
+  const mapBefore = await map.boundingBox();
+  const detailsBefore = await inspector.boundingBox();
+  assert.ok(detailsBefore.y + detailsBefore.height <= mapBefore.y);
+
+  const firstBlock = map.getByRole('button', {name: /^(?!Hidden ingredient)/}).first();
+  await firstBlock.click();
+  assert.equal(await firstBlock.getAttribute('aria-pressed'), 'true');
+
+  const [firstClue] = submitGuess(puzzle, freshState(puzzle), wrongDishes[0]).state.unlocked;
+  const block = map.locator(`[data-block=${JSON.stringify(firstClue.ingredient_id)}]`);
   await block.focus();
   await block.press('Space');
   assert.equal(await block.getAttribute('aria-pressed'), 'true');
+  assert.equal(await firstBlock.getAttribute('aria-pressed'), 'false');
+  assert.equal(await block.evaluate(button => document.activeElement === button), true);
+  const hiddenLabel = await block.getAttribute('aria-label');
+  const [, percentage, family] = /^Hidden ingredient, (<?\d+%) \((.+)\)$/.exec(hiddenLabel);
+  assert.equal(await inspector.locator('strong').textContent(), 'Hidden ingredient');
+  await inspector.getByText(family, {exact: true}).waitFor();
+  await inspector.getByText(percentage, {exact: true}).waitFor();
+  assert.equal(await page.locator('#announcement').textContent(), hiddenLabel);
+  assert.deepEqual(await map.boundingBox(), mapBefore);
+  assert.equal(await note.isVisible(), true);
+  if (process.env.LADLE_SCREENSHOTS) {
+    await page.locator('.fingerprint figure').screenshot({path: process.env.LADLE_SCREENSHOTS + '/desktop-tile.png'});
+  }
+
   await page.getByRole('button', {name: 'Colour key'}).click();
   await page.getByRole('dialog', {name: 'Ingredient colour key'}).waitFor();
   await page.keyboard.press('Escape');
@@ -122,6 +151,8 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   await guess(page, wrongDishes[0], 'keyboard');
   await page.getByText('5 of 6 guesses left').waitFor();
   await page.getByText('Ingredient revealed', {exact: true}).waitFor();
+  assert.equal(await inspector.locator('strong').textContent(), firstClue.text);
+  assert.equal(await block.getAttribute('aria-pressed'), 'true');
   await search.fill(wrongDishes[0].name);
   assert.equal(await page.getByRole('option', {name: wrongDishes[0].name, exact: true}).count(), 0);
   await guess(page, wrongDishes[1]);
@@ -156,6 +187,8 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   assert.ok(![puzzle.dish.name, wrongDishes[0].name, wrongDishes[1].name].some(name => share.includes(name)));
   await page.keyboard.press('Escape');
 
+  await block.click();
+  assert.equal(await block.getAttribute('aria-pressed'), 'true');
   await solvedDishesLink.click();
   await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
@@ -174,6 +207,8 @@ test('keyboard and pointer play, clue choices, saved progress, spoiler-free shar
   await page.goto(url + '#today');
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
   await solvedDishesLink.waitFor();
+  await inspector.getByText('Select a block to see its details.', {exact: true}).waitFor();
+  assert.equal(await map.getByRole('button', {pressed: true}).count(), 0);
   await page.goto(url + '#passport');
   await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
   await page.getByRole('heading', {name: puzzle.dish.name, exact: true}).waitFor();
@@ -204,8 +239,29 @@ test('narrow touch layout, reduced motion and unavailable storage', async () => 
   await page.getByRole('heading', {name: 'Solved dishes', exact: true}).waitFor();
   await page.getByRole('link', {name: 'Play today’s Ladle', exact: true}).click();
   await page.getByRole('heading', {name: 'Ingredient fingerprint'}).waitFor();
+  await page.evaluate(async () => { await document.fonts.ready; });
+  const map = page.getByRole('group', {name: 'Ingredient proportions'});
+  const measureMap = () => map.evaluate(element => {
+    const {width, height, top} = element.getBoundingClientRect();
+    return {width, height, insetTop: top - element.parentElement.getBoundingClientRect().top};
+  });
+  const mapBefore = await measureMap();
+  const block = map.getByRole('button', {name: /^Hidden ingredient/}).first();
+  await block.tap();
+  assert.equal(await block.getAttribute('aria-pressed'), 'true');
+  const inspector = page.locator('#tile-inspector');
+  await inspector.getByText('Hidden ingredient', {exact: true}).waitFor();
+  assert.deepEqual(await measureMap(), mapBefore);
+
   await page.addStyleTag({content: ':root { font-size: 125%; }'});
+  const nextBlock = map.getByRole('button', {pressed: false}).first();
+  await nextBlock.tap();
+  assert.equal(await block.getAttribute('aria-pressed'), 'false');
+  assert.equal(await inspector.locator('.tile-details').evaluate(details => getComputedStyle(details).animationName), 'none');
   assert.equal(await page.evaluate(fits), true);
+  if (process.env.LADLE_SCREENSHOTS) {
+    await page.locator('.fingerprint figure').screenshot({path: process.env.LADLE_SCREENSHOTS + '/mobile-tile.png'});
+  }
   await guess(page, wrongDishes[0], 'touch');
   await page.getByText('5 of 6 guesses left').waitFor();
   await page.getByText('Progress can only be saved while this page is open.').waitFor();
