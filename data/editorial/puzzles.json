@@ -362,7 +362,8 @@
           "apple-pie",
           "apple-strudel",
           "lemon-tart"
-        ]
+        ],
+        "context": "Legend has it the dish was created by accident at the Hôtel Tatin when Stéphanie Tatin left apples cooking in butter and sugar for too long."
       },
       "review_status": "approved",
       "source_url": "https://www.bbcgoodfood.com/recipes/tarte-tatin",
@@ -503,7 +504,7 @@
       "accepted_dish_ids": [],
       "editorial_explanation": {
         "description": "This seafood paella cooks rice, monkfish and shellfish together in a wide, shallow pan.",
-        "technique": "The shallow layer encourages even absorption. Letting the grains settle can also create a toasted layer on the bottom.",
+        "technique": "The shallow layer encourages even absorption. Letting the grains settle can also create a toasted layer on the bottom called socarrat.",
         "related_dish_ids": [
           "jollof-rice",
           "jambalaya",
