@@ -227,8 +227,7 @@ An initial colour taxonomy might include:
 | Grains and starches | Ochre and golden tones |
 | Meat | Rust and terracotta |
 | Fish and seafood | Slate and sea blue |
-| Dairy | Cream and pale lavender |
-| Eggs | Golden yellow |
+| Dairy and eggs | Pale lavender |
 | Legumes | Muted earthy tones |
 | Nuts and seeds | Warm browns |
 | Fats and oils | Olive and amber |

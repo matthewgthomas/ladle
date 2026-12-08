@@ -8,8 +8,7 @@ export const families = {
   grains: {name: 'Grains & starches', color: '#e9b757', ink: '#382913', motif: 'seed'},
   meat: {name: 'Meat', color: '#a74833', ink: '#fff9ec', motif: 'wave'},
   seafood: {name: 'Fish & seafood', color: '#7798aa', ink: '#172b38', motif: 'wave'},
-  dairy: {name: 'Dairy', color: '#cec0db', ink: '#33263d', motif: 'orb'},
-  eggs: {name: 'Eggs', color: '#edc65e', ink: '#392b13', motif: 'orb'},
+  dairy_eggs: {name: 'Dairy & eggs', color: '#cec0db', ink: '#33263d', motif: 'wave'},
   legumes: {name: 'Legumes', color: '#bb895b', ink: '#2e2118', motif: 'seed'},
   nuts: {name: 'Nuts & seeds', color: '#b37b55', ink: '#211407', motif: 'seed'},
   fats: {name: 'Fats & oils', color: '#b5a45a', ink: '#332909', motif: 'wave'},
@@ -19,9 +18,10 @@ export const families = {
   other: {name: 'Mixed ingredients', color: '#b1a0af', ink: '#352840', motif: 'seed'},
 };
 
-const synonyms = {
+const familyAliases = {
   vegetable: 'vegetables', fungi: 'vegetables', fruits: 'fruit', grain: 'grains',
-  starches: 'grains', fish: 'seafood', egg: 'eggs', legume: 'legumes', seeds: 'nuts',
+  starches: 'grains', fish: 'seafood', dairy: 'dairy_eggs', egg: 'dairy_eggs', eggs: 'dairy_eggs',
+  legume: 'legumes', seeds: 'nuts',
   nuts_seeds: 'nuts', oil: 'fats', oils: 'fats', fats_oils: 'fats', spices: 'herbs',
   herbs_spices: 'herbs', liquid: 'liquids', sweetener: 'sweeteners', mixed: 'other',
 };
@@ -35,7 +35,7 @@ const motifs = {
 };
 
 export function familyFor(id) {
-  const family = Object.hasOwn(synonyms, id) ? synonyms[id] : id;
+  const family = Object.hasOwn(familyAliases, id) ? familyAliases[id] : id;
   return Object.hasOwn(families, family) ? families[family] : families.other;
 }
 
