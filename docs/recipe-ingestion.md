@@ -1,8 +1,8 @@
 # Recipe ingestion
 
-The current library contains 11,569 recipes, 109,302 ingredient lines and 37,548 method steps. Each recipe has ingredient rows, method rows and a companion text file. The source titles contain 64 groups that coincide after name normalisation. Matching titles help an editor find variants. An editor assigns sources to dishes in the selection file.
+The imported library contains 11,569 recipes, 109,302 ingredient lines and 37,548 method steps. Each imported recipe has ingredient rows, method rows and a companion text file. The source titles contain 64 groups that coincide after name normalisation. Matching titles help an editor find variants. An editor assigns sources to dishes in the selection file.
 
-The prototype selection contains 362 proposed dishes and 390 source recipes. The working report tracks ingredient mappings, weight estimates and unquantified ingredients across the full selection.
+The selection contains 371 dishes and 399 source recipes. The working report tracks ingredient mappings, weight estimates and unquantified ingredients across the full selection.
 
 ## Import and review
 
@@ -14,6 +14,8 @@ python3 -m unittest discover -s tests -p 'test_*.py'
 ```
 
 Add a dish to `data/editorial/dishes.json` with a stable ID, canonical display name, optional search aliases and one or more `source_ids`. Set `representative_source_id` to the source used for guesses. Keep alternate recipe IDs in the same dish record unless they describe distinct playable dishes. Separate dish IDs must have distinct names and aliases after normalisation.
+
+The importer and dish editor also load [Ladle’s original recipe records](../data/editorial/original-recipes.json). Their numeric IDs share the dish roster’s source ID namespace. Original records supply an ingredient list, and the dish roster supplies techniques, formats and release status.
 
 Add curated `techniques`, `formats`, `flavours`, `culinary_associations` and `serving_temperature` as available. The importer can infer technique and format from literal cues in the method and title. Review these tags before using them in clues. `review_status` records the current editorial workflow. Setting `puzzle_eligible` requests a mass-quality check for the representative recipe. The approved puzzle and schedule are maintained in the editorial puzzle files.
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640">
+  <title>Leftover roast turkey curry with peas</title>
+  <defs>
+    <pattern id="grain" width="37" height="31" patternUnits="userSpaceOnUse">
+      <path d="M4 6h2m16 17h2m9-15h2m-20 8h1m-5 14h2" stroke="#562b28" opacity=".25" stroke-linecap="round"/>
+      <path d="M10 3h1m18 16h2m-13-7h2m13 16h1m-32-9h2" stroke="#fff3ca" opacity=".55" stroke-linecap="round"/>
+    </pattern>
+    <path id="turkey" d="M-37-23l39-21 41 23-5 33-32 20-44-18z"/>
+    <path id="turkey-face" d="M-37-23l39-21 41 23-37 21z"/>
+    <path id="turkey-side" d="M6 0l37-21-5 33-32 20z"/>
+    <g id="chunk">
+      <use href="#turkey" fill="#c8956f"/>
+      <use href="#turkey-face" fill="#f6d2a0"/>
+      <use href="#turkey-side" fill="#aa6948"/>
+      <use href="#turkey" fill="url(#grain)"/>
+    </g>
+    <g id="pea">
+      <path d="M-10 1q1-11 12-12 11 0 12 10 0 11-12 13-12-1-12-11z" fill="#647137"/>
+      <path d="M-8-2q2-7 10-7 7 0 9 5-2 8-11 8-7 0-8-6z" fill="#a1a94c"/>
+    </g>
+    <path id="leaf" d="M0 0q-18-6-20-19 0-7 8-5-1-9 7-8 8 1 8 12 6-4 10 1Q17-10 0 0z"/>
+  </defs>
+  <path fill="#f1e6ce" d="M0 0h960v640H0z"/>
+  <path fill="#e5d8b8" d="M0 539L960 447v193H0z"/>
+  <path d="M72 138l250 31-48 409L26 538z" fill="#c4c1a5"/>
+  <path d="M104 142L59 542m81-392L92 547m80-394l-46 400" fill="none" stroke="#dcdbc0" stroke-width="4"/>
+  <ellipse cx="508" cy="487" rx="342" ry="68" fill="#8a6146" opacity=".22"/>
+  <path d="M191 300l635 1c-15 120-111 223-315 230-191-3-299-83-320-231z" fill="#315f59"/>
+  <path d="M209 371q102 100 297 105 188 0 302-100c-39 96-136 150-296 155-157-1-251-58-303-160z" fill="#254c49"/>
+  <ellipse cx="509" cy="300" rx="321" ry="168" fill="#a2b8a3"/>
+  <ellipse cx="509" cy="304" rx="298" ry="147" fill="#773826"/>
+  <path d="M214 312c5-78 127-136 295-140 157-3 282 58 296 130 14 76-127 145-291 146-164 0-307-61-300-136z" fill="#bf552e"/>
+  <path d="M238 308c50-50 133-80 230-89 147-15 258 25 315 97-53 59-163 94-272 92-125 4-220-29-273-100z" fill="#d8793a"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M253 289q58-43 123-55m277 157q55-11 100-47m-485 10q37 26 91 39m224-204q80 6 133 30" stroke="#f39b50" stroke-width="8" opacity=".8"/>
+    <path d="M306 331q54-52 103-53m47 127q60 9 104-2m-10-174q51-6 97 18m32 75q34-12 63-5" stroke="#a7452d" stroke-width="7" opacity=".75"/>
+  </g>
+  <g>
+    <use href="#chunk" transform="translate(330 275) rotate(-12) scale(.81)"/>
+    <use href="#chunk" transform="translate(425 224) rotate(9) scale(.76)"/>
+    <use href="#chunk" transform="translate(544 244) rotate(21) scale(.93)"/>
+    <use href="#chunk" transform="translate(660 235) rotate(-12) scale(.72)"/>
+    <use href="#chunk" transform="translate(720 302) rotate(11) scale(.89)"/>
+    <use href="#chunk" transform="translate(614 309) rotate(-19) scale(1.04)"/>
+    <use href="#chunk" transform="translate(468 307) rotate(8)"/>
+    <use href="#chunk" transform="translate(373 356) rotate(17) scale(.9)"/>
+    <use href="#chunk" transform="translate(533 380) rotate(-14) scale(.84)"/>
+    <use href="#chunk" transform="translate(661 373) rotate(9) scale(.76)"/>
+  </g>
+  <g>
+    <use href="#pea" x="287" y="311"/><use href="#pea" x="319" y="333"/>
+    <use href="#pea" x="384" y="268"/><use href="#pea" x="419" y="351"/>
+    <use href="#pea" x="460" y="394"/><use href="#pea" x="483" y="214"/>
+    <use href="#pea" x="519" y="318"/><use href="#pea" x="566" y="335"/>
+    <use href="#pea" x="584" y="199"/><use href="#pea" x="613" y="258"/>
+    <use href="#pea" x="604" y="394"/><use href="#pea" x="684" y="278"/>
+    <use href="#pea" x="703" y="345"/><use href="#pea" x="758" y="320"/>
+  </g>
+  <g fill="#536b37">
+    <use href="#leaf" transform="translate(424 283) rotate(-45)"/>
+    <use href="#leaf" transform="translate(427 281) rotate(46) scale(.83)"/>
+    <use href="#leaf" transform="translate(626 352) rotate(76)"/>
+    <use href="#leaf" transform="translate(626 352) rotate(-34) scale(.8)"/>
+    <use href="#leaf" transform="translate(566 280) rotate(-35) scale(.62)"/>
+  </g>
+  <path fill="url(#grain)" d="M0 0h960v640H0z" opacity=".5"/>
+</svg>

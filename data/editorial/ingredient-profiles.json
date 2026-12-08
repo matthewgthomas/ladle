@@ -4547,6 +4547,20 @@
       "parsley": 20,
       "salt": 5
     },
+    "recipe-900001": {
+      "turkey": 420,
+      "canned_tomato": 400,
+      "coconut_milk": 200,
+      "onion": 160,
+      "green_pea": 100,
+      "cooking_oil": 20,
+      "curry_powder": 15,
+      "lemon_juice": 15,
+      "ginger": 14,
+      "garlic": 12,
+      "fresh_coriander": 8,
+      "salt": 4
+    },
     "recipe-9836": {
       "udon": 590,
       "cabbage": 285,
@@ -4561,6 +4575,107 @@
       "sesame_oil": 18,
       "garlic": 16,
       "ginger": 18
+    },
+    "recipe-900002": {
+      "potato": 650,
+      "onion": 115,
+      "egg": 52,
+      "flour": 36,
+      "cooking_oil": 45,
+      "salt": 5,
+      "black_pepper": 2
+    },
+    "recipe-900003": {
+      "pumpkin": 750,
+      "beef_stock": 780,
+      "beef": 380,
+      "cabbage": 190,
+      "plantain": 150,
+      "carrot": 130,
+      "onion": 90,
+      "pasta": 85,
+      "celery": 70,
+      "lime_juice": 25,
+      "garlic": 14,
+      "scotch_bonnet": 9,
+      "thyme": 5,
+      "salt": 5
+    },
+    "recipe-900004": {
+      "korean_rice_cake": 450,
+      "beef_stock": 780,
+      "beef": 125,
+      "egg": 95,
+      "spring_onion": 32,
+      "soy_sauce": 18,
+      "garlic": 10,
+      "sesame_oil": 7,
+      "nori": 5,
+      "salt": 3,
+      "black_pepper": 1
+    },
+    "recipe-900005": {
+      "chicken_thigh": 680,
+      "coconut_milk": 590,
+      "shallot": 100,
+      "lemongrass": 27,
+      "galangal": 25,
+      "cooking_oil": 25,
+      "garlic": 16,
+      "sugar": 8,
+      "ground_coriander": 7,
+      "salt": 6,
+      "turmeric": 5,
+      "lime_leaf": 4
+    },
+    "recipe-900006": {
+      "white_fish": 600,
+      "basmati_rice": 310,
+      "dill": 55,
+      "parsley": 52,
+      "fresh_coriander": 50,
+      "butter": 35,
+      "chives": 34,
+      "cooking_oil": 30,
+      "lemon_juice": 25,
+      "garlic": 14,
+      "salt": 8,
+      "saffron": 1
+    },
+    "recipe-900007": {
+      "lotus_seed_paste": 420,
+      "flour": 145,
+      "golden_syrup": 110,
+      "salted_duck_egg_yolk": 80,
+      "cooking_oil": 35,
+      "egg": 12
+    },
+    "recipe-900008": {
+      "milk_powder": 155,
+      "flour": 40,
+      "ghee": 28,
+      "milk": 90,
+      "baking_powder": 3,
+      "sugar": 270,
+      "water": {
+        "grams": 200,
+        "role": "main"
+      },
+      "cardamom": 3,
+      "rose_water": 6,
+      "lemon_juice": 7,
+      "cooking_oil": 25
+    },
+    "recipe-900009": {
+      "bread_flour": 500,
+      "egg": 155,
+      "butter": 120,
+      "milk": 155,
+      "sugar": 135,
+      "yeast": 8,
+      "orange_zest": 12,
+      "orange_blossom_water": 12,
+      "salt": 7
     }
   }
 }

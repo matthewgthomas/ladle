@@ -102,6 +102,51 @@
       "review_status": "approved"
     },
     {
+      "id": "gulab-jamun",
+      "name": "Gulab jamun",
+      "aliases": [
+        "Gulaab jamun",
+        "Gulab jamuns",
+        "Gulab jamoon"
+      ],
+      "source_ids": [
+        "900008"
+      ],
+      "representative_source_id": "900008",
+      "source_rights": "approved",
+      "techniques": [
+        "deep_frying",
+        "soaking"
+      ],
+      "formats": [
+        "confection"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "lotus-seed-mooncake",
+      "name": "Lotus seed mooncake",
+      "aliases": [
+        "Mooncake",
+        "Moon cake",
+        "Lotus mooncake",
+        "Lotus paste mooncake",
+        "Cantonese mooncake"
+      ],
+      "source_ids": [
+        "900007"
+      ],
+      "representative_source_id": "900007",
+      "source_rights": "approved",
+      "techniques": [
+        "baking"
+      ],
+      "formats": [
+        "pastry"
+      ],
+      "review_status": "approved"
+    },
+    {
       "id": "oaty-apple-crumble",
       "name": "Apple crumble",
       "aliases": [],
@@ -4114,6 +4159,28 @@
       "review_status": "approved"
     },
     {
+      "id": "opor-ayam",
+      "name": "Opor ayam",
+      "aliases": [
+        "Chicken opor",
+        "Indonesian coconut chicken",
+        "Opor chicken"
+      ],
+      "source_ids": [
+        "900005"
+      ],
+      "representative_source_id": "900005",
+      "source_rights": "approved",
+      "techniques": [
+        "sauteing",
+        "simmering"
+      ],
+      "formats": [
+        "curry"
+      ],
+      "review_status": "approved"
+    },
+    {
       "id": "osso-buco",
       "name": "Osso buco",
       "aliases": [
@@ -4165,6 +4232,29 @@
       ],
       "serving_temperature": [
         "hot"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "pan-de-muerto",
+      "name": "Pan de muerto",
+      "aliases": [
+        "Pan de los muertos",
+        "Pan de muertos",
+        "Bread of the dead",
+        "Mexican Day of the Dead bread"
+      ],
+      "source_ids": [
+        "900009"
+      ],
+      "representative_source_id": "900009",
+      "source_rights": "approved",
+      "techniques": [
+        "baking",
+        "fermentation"
+      ],
+      "formats": [
+        "bread"
       ],
       "review_status": "approved"
     },
@@ -4602,6 +4692,27 @@
       "review_status": "approved"
     },
     {
+      "id": "potato-latkes",
+      "name": "Potato latkes",
+      "aliases": [
+        "Latkes",
+        "Potato latke",
+        "Potato pancakes"
+      ],
+      "source_ids": [
+        "900002"
+      ],
+      "representative_source_id": "900002",
+      "source_rights": "approved",
+      "techniques": [
+        "shallow_frying"
+      ],
+      "formats": [
+        "pancake"
+      ],
+      "review_status": "approved"
+    },
+    {
       "id": "poutine",
       "name": "Poutine",
       "aliases": [],
@@ -4950,6 +5061,29 @@
       ],
       "serving_temperature": [
         "hot"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "sabzi-polo-ba-mahi",
+      "name": "Sabzi polo ba mahi",
+      "aliases": [
+        "Sabzi polo mahi",
+        "Sabzi polow mahi",
+        "Sabzi polo with fish",
+        "Persian herbed rice with fish"
+      ],
+      "source_ids": [
+        "900006"
+      ],
+      "representative_source_id": "900006",
+      "source_rights": "approved",
+      "techniques": [
+        "steaming",
+        "shallow_frying"
+      ],
+      "formats": [
+        "rice-dish"
       ],
       "review_status": "approved"
     },
@@ -5347,6 +5481,29 @@
       "source_rights": "permission-confirmed",
       "formats": [
         "bread"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "soup-joumou",
+      "name": "Soup joumou",
+      "aliases": [
+        "Joumou soup",
+        "Soupe joumou",
+        "Haitian pumpkin soup",
+        "Giraumon soup"
+      ],
+      "source_ids": [
+        "900003"
+      ],
+      "representative_source_id": "900003",
+      "source_rights": "approved",
+      "techniques": [
+        "simmering",
+        "blending"
+      ],
+      "formats": [
+        "soup"
       ],
       "review_status": "approved"
     },
@@ -6031,6 +6188,50 @@
       "source_rights": "permission-confirmed",
       "formats": [
         "meringue-dessert"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "tteokguk",
+      "name": "Tteokguk",
+      "aliases": [
+        "Tteok-guk",
+        "Ddeokguk",
+        "Korean rice cake soup",
+        "Rice cake soup"
+      ],
+      "source_ids": [
+        "900004"
+      ],
+      "representative_source_id": "900004",
+      "source_rights": "approved",
+      "techniques": [
+        "simmering"
+      ],
+      "formats": [
+        "soup"
+      ],
+      "review_status": "approved"
+    },
+    {
+      "id": "turkey-curry",
+      "name": "Turkey curry",
+      "aliases": [
+        "Leftover turkey curry",
+        "Boxing Day turkey curry",
+        "Christmas turkey curry"
+      ],
+      "source_ids": [
+        "900001"
+      ],
+      "representative_source_id": "900001",
+      "source_rights": "approved",
+      "techniques": [
+        "sauteing",
+        "simmering"
+      ],
+      "formats": [
+        "curry"
       ],
       "review_status": "approved"
     },

@@ -3,1838 +3,2615 @@
   "mode": "release",
   "entries": [
     {
-      "date": "2026-12-08",
+      "date": "2026-12-17",
       "puzzle_id": "shakshuka",
       "version": 1,
       "number": 1,
       "file": "puzzles/shakshuka-v1.json"
     },
     {
-      "date": "2026-12-09",
+      "date": "2026-12-18",
       "puzzle_id": "tiramisu",
       "version": 1,
       "number": 2,
       "file": "puzzles/tiramisu-v1.json"
     },
     {
-      "date": "2026-12-10",
+      "date": "2026-12-19",
       "puzzle_id": "jollof-rice",
       "version": 1,
       "number": 3,
       "file": "puzzles/jollof-rice-v1.json"
     },
     {
-      "date": "2026-12-11",
+      "date": "2026-12-20",
       "puzzle_id": "okonomiyaki",
       "version": 1,
       "number": 4,
       "file": "puzzles/okonomiyaki-v1.json"
     },
     {
-      "date": "2026-12-12",
-      "puzzle_id": "tarte-tatin",
+      "date": "2026-12-21",
+      "puzzle_id": "potato-latkes",
       "version": 1,
       "number": 5,
-      "file": "puzzles/tarte-tatin-v1.json"
+      "file": "puzzles/potato-latkes-v1.json"
     },
     {
-      "date": "2026-12-13",
+      "date": "2026-12-22",
       "puzzle_id": "hummus",
       "version": 1,
       "number": 6,
       "file": "puzzles/hummus-v1.json"
     },
     {
-      "date": "2026-12-14",
+      "date": "2026-12-23",
       "puzzle_id": "seafood-paella",
       "version": 1,
       "number": 7,
       "file": "puzzles/seafood-paella-v1.json"
     },
     {
-      "date": "2026-12-15",
+      "date": "2026-12-24",
       "puzzle_id": "creme-brulee",
       "version": 1,
       "number": 8,
       "file": "puzzles/creme-brulee-v1.json"
     },
     {
-      "date": "2026-12-16",
-      "puzzle_id": "pad-thai",
-      "version": 1,
-      "number": 9,
-      "file": "puzzles/pad-thai-v1.json"
-    },
-    {
-      "date": "2026-12-17",
-      "puzzle_id": "tabbouleh",
-      "version": 1,
-      "number": 10,
-      "file": "puzzles/tabbouleh-v1.json"
-    },
-    {
-      "date": "2026-12-18",
-      "puzzle_id": "cornbread",
-      "version": 1,
-      "number": 11,
-      "file": "puzzles/cornbread-v1.json"
-    },
-    {
-      "date": "2026-12-19",
-      "puzzle_id": "guacamole",
-      "version": 1,
-      "number": 12,
-      "file": "puzzles/guacamole-v1.json"
-    },
-    {
-      "date": "2026-12-20",
-      "puzzle_id": "beef-rendang",
-      "version": 1,
-      "number": 13,
-      "file": "puzzles/beef-rendang-v1.json"
-    },
-    {
-      "date": "2026-12-21",
-      "puzzle_id": "lemon-posset",
-      "version": 1,
-      "number": 14,
-      "file": "puzzles/lemon-posset-v1.json"
-    },
-    {
-      "date": "2026-12-22",
-      "puzzle_id": "ratatouille",
-      "version": 1,
-      "number": 15,
-      "file": "puzzles/ratatouille-v1.json"
-    },
-    {
-      "date": "2026-12-23",
-      "puzzle_id": "baklava",
-      "version": 1,
-      "number": 16,
-      "file": "puzzles/baklava-v1.json"
-    },
-    {
-      "date": "2026-12-24",
-      "puzzle_id": "nasi-goreng",
-      "version": 1,
-      "number": 17,
-      "file": "puzzles/nasi-goreng-v1.json"
-    },
-    {
       "date": "2026-12-25",
-      "puzzle_id": "pesto-alla-genovese",
-      "version": 1,
-      "number": 18,
-      "file": "puzzles/pesto-alla-genovese-v1.json"
+      "puzzle_id": "christmas-pudding",
+      "version": 2,
+      "number": 9,
+      "file": "puzzles/christmas-pudding-v2.json"
     },
     {
       "date": "2026-12-26",
-      "puzzle_id": "saag-paneer",
+      "puzzle_id": "turkey-curry",
       "version": 1,
-      "number": 19,
-      "file": "puzzles/saag-paneer-v1.json"
+      "number": 10,
+      "file": "puzzles/turkey-curry-v1.json"
     },
     {
       "date": "2026-12-27",
-      "puzzle_id": "ceviche",
+      "puzzle_id": "pad-thai",
       "version": 1,
-      "number": 20,
-      "file": "puzzles/ceviche-v1.json"
+      "number": 11,
+      "file": "puzzles/pad-thai-v1.json"
     },
     {
       "date": "2026-12-28",
-      "puzzle_id": "irish-soda-bread",
+      "puzzle_id": "tabbouleh",
       "version": 1,
-      "number": 21,
-      "file": "puzzles/irish-soda-bread-v1.json"
+      "number": 12,
+      "file": "puzzles/tabbouleh-v1.json"
     },
     {
       "date": "2026-12-29",
-      "puzzle_id": "tom-yum",
+      "puzzle_id": "cornbread",
       "version": 1,
-      "number": 22,
-      "file": "puzzles/tom-yum-v1.json"
+      "number": 13,
+      "file": "puzzles/cornbread-v1.json"
     },
     {
       "date": "2026-12-30",
-      "puzzle_id": "chocolate-mousse",
+      "puzzle_id": "guacamole",
       "version": 1,
-      "number": 23,
-      "file": "puzzles/chocolate-mousse-v1.json"
+      "number": 14,
+      "file": "puzzles/guacamole-v1.json"
     },
     {
       "date": "2026-12-31",
-      "puzzle_id": "chana-masala",
+      "puzzle_id": "beef-rendang",
       "version": 1,
-      "number": 24,
-      "file": "puzzles/chana-masala-v1.json"
+      "number": 15,
+      "file": "puzzles/beef-rendang-v1.json"
     },
     {
       "date": "2027-01-01",
-      "puzzle_id": "spanakopita",
+      "puzzle_id": "soup-joumou",
       "version": 1,
-      "number": 25,
-      "file": "puzzles/spanakopita-v1.json"
+      "number": 16,
+      "file": "puzzles/soup-joumou-v1.json"
     },
     {
       "date": "2027-01-02",
+      "puzzle_id": "lemon-posset",
+      "version": 1,
+      "number": 17,
+      "file": "puzzles/lemon-posset-v1.json"
+    },
+    {
+      "date": "2027-01-03",
+      "puzzle_id": "ratatouille",
+      "version": 1,
+      "number": 18,
+      "file": "puzzles/ratatouille-v1.json"
+    },
+    {
+      "date": "2027-01-04",
+      "puzzle_id": "baklava",
+      "version": 1,
+      "number": 19,
+      "file": "puzzles/baklava-v1.json"
+    },
+    {
+      "date": "2027-01-05",
+      "puzzle_id": "nasi-goreng",
+      "version": 1,
+      "number": 20,
+      "file": "puzzles/nasi-goreng-v1.json"
+    },
+    {
+      "date": "2027-01-06",
+      "puzzle_id": "ceviche",
+      "version": 1,
+      "number": 21,
+      "file": "puzzles/ceviche-v1.json"
+    },
+    {
+      "date": "2027-01-07",
+      "puzzle_id": "irish-soda-bread",
+      "version": 1,
+      "number": 22,
+      "file": "puzzles/irish-soda-bread-v1.json"
+    },
+    {
+      "date": "2027-01-08",
+      "puzzle_id": "tom-yum",
+      "version": 1,
+      "number": 23,
+      "file": "puzzles/tom-yum-v1.json"
+    },
+    {
+      "date": "2027-01-09",
+      "puzzle_id": "chocolate-mousse",
+      "version": 1,
+      "number": 24,
+      "file": "puzzles/chocolate-mousse-v1.json"
+    },
+    {
+      "date": "2027-01-10",
+      "puzzle_id": "chana-masala",
+      "version": 1,
+      "number": 25,
+      "file": "puzzles/chana-masala-v1.json"
+    },
+    {
+      "date": "2027-01-11",
       "puzzle_id": "gazpacho",
       "version": 1,
       "number": 26,
       "file": "puzzles/gazpacho-v1.json"
     },
     {
-      "date": "2027-01-03",
+      "date": "2027-01-12",
       "puzzle_id": "mushroom-risotto",
       "version": 1,
       "number": 27,
       "file": "puzzles/mushroom-risotto-v1.json"
     },
     {
-      "date": "2027-01-04",
+      "date": "2027-01-13",
       "puzzle_id": "tzatziki",
       "version": 1,
       "number": 28,
       "file": "puzzles/tzatziki-v1.json"
     },
     {
-      "date": "2027-01-05",
+      "date": "2027-01-14",
       "puzzle_id": "falafel",
       "version": 1,
       "number": 29,
       "file": "puzzles/falafel-v1.json"
     },
     {
-      "date": "2027-01-06",
+      "date": "2027-01-15",
       "puzzle_id": "moussaka",
       "version": 1,
       "number": 30,
       "file": "puzzles/moussaka-v1.json"
     },
     {
-      "date": "2027-01-07",
+      "date": "2027-01-16",
       "puzzle_id": "aioli",
       "version": 1,
       "number": 31,
       "file": "puzzles/aioli-v1.json"
     },
     {
-      "date": "2027-01-08",
+      "date": "2027-01-17",
       "puzzle_id": "buffalo-wings",
       "version": 1,
       "number": 32,
       "file": "puzzles/buffalo-wings-v1.json"
     },
     {
-      "date": "2027-01-09",
+      "date": "2027-01-18",
       "puzzle_id": "aloo-gobi",
       "version": 1,
       "number": 33,
       "file": "puzzles/aloo-gobi-v1.json"
     },
     {
-      "date": "2027-01-10",
+      "date": "2027-01-19",
       "puzzle_id": "affogato",
       "version": 1,
       "number": 34,
       "file": "puzzles/affogato-v1.json"
     },
     {
-      "date": "2027-01-11",
+      "date": "2027-01-20",
       "puzzle_id": "baba-ganoush",
       "version": 1,
       "number": 35,
       "file": "puzzles/baba-ganoush-v1.json"
     },
     {
-      "date": "2027-01-12",
+      "date": "2027-01-21",
       "puzzle_id": "cacio-e-pepe",
       "version": 1,
       "number": 36,
       "file": "puzzles/cacio-e-pepe-v1.json"
     },
     {
-      "date": "2027-01-13",
+      "date": "2027-01-22",
       "puzzle_id": "swiss-roll",
       "version": 1,
       "number": 37,
       "file": "puzzles/swiss-roll-v1.json"
     },
     {
-      "date": "2027-01-14",
+      "date": "2027-01-23",
       "puzzle_id": "butter-chicken",
       "version": 1,
       "number": 38,
       "file": "puzzles/butter-chicken-v1.json"
     },
     {
-      "date": "2027-01-15",
+      "date": "2027-01-24",
       "puzzle_id": "baguette",
       "version": 1,
       "number": 39,
       "file": "puzzles/baguette-v1.json"
     },
     {
-      "date": "2027-01-16",
+      "date": "2027-01-25",
       "puzzle_id": "black-olive-tapenade",
       "version": 1,
       "number": 40,
       "file": "puzzles/black-olive-tapenade-v1.json"
     },
     {
-      "date": "2027-01-17",
+      "date": "2027-01-26",
       "puzzle_id": "chocolate-eclairs",
       "version": 1,
       "number": 41,
       "file": "puzzles/chocolate-eclairs-v1.json"
     },
     {
-      "date": "2027-01-18",
+      "date": "2027-01-27",
       "puzzle_id": "bulgogi",
       "version": 1,
       "number": 42,
       "file": "puzzles/bulgogi-v1.json"
     },
     {
-      "date": "2027-01-19",
+      "date": "2027-01-28",
       "puzzle_id": "bechamel",
       "version": 1,
       "number": 43,
       "file": "puzzles/bechamel-v1.json"
     },
     {
-      "date": "2027-01-20",
+      "date": "2027-01-29",
       "puzzle_id": "bara-brith",
       "version": 1,
       "number": 44,
       "file": "puzzles/bara-brith-v1.json"
     },
     {
-      "date": "2027-01-21",
+      "date": "2027-01-30",
       "puzzle_id": "chicken-balti",
       "version": 1,
       "number": 45,
       "file": "puzzles/chicken-balti-v1.json"
     },
     {
-      "date": "2027-01-22",
+      "date": "2027-01-31",
       "puzzle_id": "cheese-scones",
       "version": 1,
       "number": 46,
       "file": "puzzles/cheese-scones-v1.json"
     },
     {
-      "date": "2027-01-23",
+      "date": "2027-02-01",
       "puzzle_id": "chicken-jalfrezi",
       "version": 1,
       "number": 47,
       "file": "puzzles/chicken-jalfrezi-v1.json"
     },
     {
-      "date": "2027-01-24",
+      "date": "2027-02-02",
       "puzzle_id": "almond-biscotti",
       "version": 1,
       "number": 48,
       "file": "puzzles/almond-biscotti-v1.json"
     },
     {
-      "date": "2027-01-25",
+      "date": "2027-02-03",
       "puzzle_id": "chicken-madras",
       "version": 1,
       "number": 49,
       "file": "puzzles/chicken-madras-v1.json"
     },
     {
-      "date": "2027-01-26",
+      "date": "2027-02-04",
       "puzzle_id": "bagels",
       "version": 1,
       "number": 50,
       "file": "puzzles/bagels-v1.json"
     },
     {
-      "date": "2027-01-27",
+      "date": "2027-02-05",
       "puzzle_id": "caramel-sauce",
       "version": 1,
       "number": 51,
       "file": "puzzles/caramel-sauce-v1.json"
     },
     {
-      "date": "2027-01-28",
+      "date": "2027-02-06",
       "puzzle_id": "banh-mi",
       "version": 1,
       "number": 52,
       "file": "puzzles/banh-mi-v1.json"
     },
     {
-      "date": "2027-01-29",
-      "puzzle_id": "salmon-gravlax",
+      "date": "2027-02-07",
+      "puzzle_id": "tteokguk",
       "version": 1,
       "number": 53,
-      "file": "puzzles/salmon-gravlax-v1.json"
-    },
-    {
-      "date": "2027-01-30",
-      "puzzle_id": "christmas-pudding",
-      "version": 1,
-      "number": 54,
-      "file": "puzzles/christmas-pudding-v1.json"
-    },
-    {
-      "date": "2027-01-31",
-      "puzzle_id": "chicken-shawarma",
-      "version": 1,
-      "number": 55,
-      "file": "puzzles/chicken-shawarma-v1.json"
-    },
-    {
-      "date": "2027-02-01",
-      "puzzle_id": "congee-with-soy-eggs",
-      "version": 1,
-      "number": 56,
-      "file": "puzzles/congee-with-soy-eggs-v1.json"
-    },
-    {
-      "date": "2027-02-02",
-      "puzzle_id": "beef-stroganoff",
-      "version": 1,
-      "number": 57,
-      "file": "puzzles/beef-stroganoff-v1.json"
-    },
-    {
-      "date": "2027-02-03",
-      "puzzle_id": "granola",
-      "version": 1,
-      "number": 58,
-      "file": "puzzles/granola-v1.json"
-    },
-    {
-      "date": "2027-02-04",
-      "puzzle_id": "chicken-tikka-masala",
-      "version": 1,
-      "number": 59,
-      "file": "puzzles/chicken-tikka-masala-v1.json"
-    },
-    {
-      "date": "2027-02-05",
-      "puzzle_id": "ciabatta",
-      "version": 1,
-      "number": 60,
-      "file": "puzzles/ciabatta-v1.json"
-    },
-    {
-      "date": "2027-02-06",
-      "puzzle_id": "gooseberry-fool",
-      "version": 1,
-      "number": 61,
-      "file": "puzzles/gooseberry-fool-v1.json"
-    },
-    {
-      "date": "2027-02-07",
-      "puzzle_id": "beef-bourguignon",
-      "version": 1,
-      "number": 62,
-      "file": "puzzles/beef-bourguignon-v1.json"
+      "file": "puzzles/tteokguk-v1.json"
     },
     {
       "date": "2027-02-08",
+      "puzzle_id": "salmon-gravlax",
+      "version": 1,
+      "number": 54,
+      "file": "puzzles/salmon-gravlax-v1.json"
+    },
+    {
+      "date": "2027-02-09",
+      "puzzle_id": "pesto-alla-genovese",
+      "version": 1,
+      "number": 55,
+      "file": "puzzles/pesto-alla-genovese-v1.json"
+    },
+    {
+      "date": "2027-02-10",
+      "puzzle_id": "chicken-shawarma",
+      "version": 1,
+      "number": 56,
+      "file": "puzzles/chicken-shawarma-v1.json"
+    },
+    {
+      "date": "2027-02-11",
+      "puzzle_id": "congee-with-soy-eggs",
+      "version": 1,
+      "number": 57,
+      "file": "puzzles/congee-with-soy-eggs-v1.json"
+    },
+    {
+      "date": "2027-02-12",
+      "puzzle_id": "beef-stroganoff",
+      "version": 1,
+      "number": 58,
+      "file": "puzzles/beef-stroganoff-v1.json"
+    },
+    {
+      "date": "2027-02-13",
+      "puzzle_id": "granola",
+      "version": 1,
+      "number": 59,
+      "file": "puzzles/granola-v1.json"
+    },
+    {
+      "date": "2027-02-14",
+      "puzzle_id": "chicken-tikka-masala",
+      "version": 1,
+      "number": 60,
+      "file": "puzzles/chicken-tikka-masala-v1.json"
+    },
+    {
+      "date": "2027-02-15",
+      "puzzle_id": "ciabatta",
+      "version": 1,
+      "number": 61,
+      "file": "puzzles/ciabatta-v1.json"
+    },
+    {
+      "date": "2027-02-16",
+      "puzzle_id": "gooseberry-fool",
+      "version": 1,
+      "number": 62,
+      "file": "puzzles/gooseberry-fool-v1.json"
+    },
+    {
+      "date": "2027-02-17",
       "puzzle_id": "mashed-potatoes",
       "version": 1,
       "number": 63,
       "file": "puzzles/mashed-potatoes-v1.json"
     },
     {
-      "date": "2027-02-09",
+      "date": "2027-02-18",
       "puzzle_id": "beef-goulash",
       "version": 1,
       "number": 64,
       "file": "puzzles/beef-goulash-v1.json"
     },
     {
-      "date": "2027-02-10",
+      "date": "2027-02-19",
       "puzzle_id": "chocolate-rice-crispy-cakes",
       "version": 1,
       "number": 65,
       "file": "puzzles/chocolate-rice-crispy-cakes-v1.json"
     },
     {
-      "date": "2027-02-11",
+      "date": "2027-02-20",
       "puzzle_id": "celeriac-remoulade",
       "version": 1,
       "number": 66,
       "file": "puzzles/celeriac-remoulade-v1.json"
     },
     {
-      "date": "2027-02-12",
+      "date": "2027-02-21",
       "puzzle_id": "crepes",
       "version": 1,
       "number": 67,
       "file": "puzzles/crepes-v1.json"
     },
     {
-      "date": "2027-02-13",
+      "date": "2027-02-22",
       "puzzle_id": "chocolate-orange-tart",
       "version": 1,
       "number": 68,
       "file": "puzzles/chocolate-orange-tart-v1.json"
     },
     {
-      "date": "2027-02-14",
+      "date": "2027-02-23",
       "puzzle_id": "garlic-bread",
       "version": 1,
       "number": 69,
       "file": "puzzles/garlic-bread-v1.json"
     },
     {
-      "date": "2027-02-15",
+      "date": "2027-02-24",
       "puzzle_id": "chicken-adobo",
       "version": 1,
       "number": 70,
       "file": "puzzles/chicken-adobo-v1.json"
     },
     {
-      "date": "2027-02-16",
+      "date": "2027-02-25",
       "puzzle_id": "fattoush",
       "version": 1,
       "number": 71,
       "file": "puzzles/fattoush-v1.json"
     },
     {
-      "date": "2027-02-17",
+      "date": "2027-02-26",
       "puzzle_id": "butter-fudge",
       "version": 1,
       "number": 72,
       "file": "puzzles/butter-fudge-v1.json"
     },
     {
-      "date": "2027-02-18",
+      "date": "2027-02-27",
       "puzzle_id": "chilli-chicken-and-peanut-noodles",
       "version": 1,
       "number": 73,
       "file": "puzzles/chilli-chicken-and-peanut-noodles-v1.json"
     },
     {
-      "date": "2027-02-19",
+      "date": "2027-02-28",
       "puzzle_id": "cheese-souffle",
       "version": 1,
       "number": 74,
       "file": "puzzles/cheese-souffle-v1.json"
     },
     {
-      "date": "2027-02-20",
+      "date": "2027-03-01",
       "puzzle_id": "seville-orange-marmalade",
       "version": 1,
       "number": 75,
       "file": "puzzles/seville-orange-marmalade-v1.json"
     },
     {
-      "date": "2027-02-21",
+      "date": "2027-03-02",
       "puzzle_id": "aubergine-parmigiana",
       "version": 1,
       "number": 76,
       "file": "puzzles/aubergine-parmigiana-v1.json"
     },
     {
-      "date": "2027-02-22",
+      "date": "2027-03-03",
       "puzzle_id": "chicken-laksa",
       "version": 1,
       "number": 77,
       "file": "puzzles/chicken-laksa-v1.json"
     },
     {
-      "date": "2027-02-23",
+      "date": "2027-03-04",
       "puzzle_id": "creme-caramel",
       "version": 1,
       "number": 78,
       "file": "puzzles/creme-caramel-v1.json"
     },
     {
-      "date": "2027-02-24",
+      "date": "2027-03-05",
       "puzzle_id": "chicken-gumbo",
       "version": 1,
       "number": 79,
       "file": "puzzles/chicken-gumbo-v1.json"
     },
     {
-      "date": "2027-02-25",
+      "date": "2027-03-06",
       "puzzle_id": "french-toast",
       "version": 1,
       "number": 80,
       "file": "puzzles/french-toast-v1.json"
     },
     {
-      "date": "2027-02-26",
+      "date": "2027-03-07",
       "puzzle_id": "chilli-con-carne",
       "version": 1,
       "number": 81,
       "file": "puzzles/chilli-con-carne-v1.json"
     },
     {
-      "date": "2027-02-27",
+      "date": "2027-03-08",
       "puzzle_id": "american-pancakes",
       "version": 1,
       "number": 82,
       "file": "puzzles/american-pancakes-v1.json"
     },
     {
-      "date": "2027-02-28",
+      "date": "2027-03-09",
       "puzzle_id": "lamb-tagine",
       "version": 1,
       "number": 83,
       "file": "puzzles/lamb-tagine-v1.json"
     },
     {
-      "date": "2027-03-01",
-      "puzzle_id": "croissants",
+      "date": "2027-03-10",
+      "puzzle_id": "opor-ayam",
       "version": 1,
       "number": 84,
-      "file": "puzzles/croissants-v1.json"
-    },
-    {
-      "date": "2027-03-02",
-      "puzzle_id": "strawberry-granita",
-      "version": 1,
-      "number": 85,
-      "file": "puzzles/strawberry-granita-v1.json"
-    },
-    {
-      "date": "2027-03-03",
-      "puzzle_id": "beef-wellington",
-      "version": 1,
-      "number": 86,
-      "file": "puzzles/beef-wellington-v1.json"
-    },
-    {
-      "date": "2027-03-04",
-      "puzzle_id": "oat-porridge",
-      "version": 1,
-      "number": 87,
-      "file": "puzzles/oat-porridge-v1.json"
-    },
-    {
-      "date": "2027-03-05",
-      "puzzle_id": "chicken-souvlaki",
-      "version": 1,
-      "number": 88,
-      "file": "puzzles/chicken-souvlaki-v1.json"
-    },
-    {
-      "date": "2027-03-06",
-      "puzzle_id": "chocolate-truffles",
-      "version": 1,
-      "number": 89,
-      "file": "puzzles/chocolate-truffles-v1.json"
-    },
-    {
-      "date": "2027-03-07",
-      "puzzle_id": "beef-massaman-curry",
-      "version": 1,
-      "number": 90,
-      "file": "puzzles/beef-massaman-curry-v1.json"
-    },
-    {
-      "date": "2027-03-08",
-      "puzzle_id": "greek-salad",
-      "version": 1,
-      "number": 91,
-      "file": "puzzles/greek-salad-v1.json"
-    },
-    {
-      "date": "2027-03-09",
-      "puzzle_id": "strawberry-sorbet",
-      "version": 1,
-      "number": 92,
-      "file": "puzzles/strawberry-sorbet-v1.json"
-    },
-    {
-      "date": "2027-03-10",
-      "puzzle_id": "arancini-al-ragu",
-      "version": 1,
-      "number": 93,
-      "file": "puzzles/arancini-al-ragu-v1.json"
+      "file": "puzzles/opor-ayam-v1.json"
     },
     {
       "date": "2027-03-11",
+      "puzzle_id": "croissants",
+      "version": 1,
+      "number": 85,
+      "file": "puzzles/croissants-v1.json"
+    },
+    {
+      "date": "2027-03-12",
+      "puzzle_id": "strawberry-granita",
+      "version": 1,
+      "number": 86,
+      "file": "puzzles/strawberry-granita-v1.json"
+    },
+    {
+      "date": "2027-03-13",
+      "puzzle_id": "beef-wellington",
+      "version": 1,
+      "number": 87,
+      "file": "puzzles/beef-wellington-v1.json"
+    },
+    {
+      "date": "2027-03-14",
+      "puzzle_id": "oat-porridge",
+      "version": 1,
+      "number": 88,
+      "file": "puzzles/oat-porridge-v1.json"
+    },
+    {
+      "date": "2027-03-15",
+      "puzzle_id": "chicken-souvlaki",
+      "version": 1,
+      "number": 89,
+      "file": "puzzles/chicken-souvlaki-v1.json"
+    },
+    {
+      "date": "2027-03-16",
+      "puzzle_id": "chocolate-truffles",
+      "version": 1,
+      "number": 90,
+      "file": "puzzles/chocolate-truffles-v1.json"
+    },
+    {
+      "date": "2027-03-17",
+      "puzzle_id": "beef-massaman-curry",
+      "version": 1,
+      "number": 91,
+      "file": "puzzles/beef-massaman-curry-v1.json"
+    },
+    {
+      "date": "2027-03-18",
+      "puzzle_id": "greek-salad",
+      "version": 1,
+      "number": 92,
+      "file": "puzzles/greek-salad-v1.json"
+    },
+    {
+      "date": "2027-03-19",
+      "puzzle_id": "strawberry-sorbet",
+      "version": 1,
+      "number": 93,
+      "file": "puzzles/strawberry-sorbet-v1.json"
+    },
+    {
+      "date": "2027-03-20",
       "puzzle_id": "porchetta",
       "version": 1,
       "number": 94,
       "file": "puzzles/porchetta-v1.json"
     },
     {
-      "date": "2027-03-12",
-      "puzzle_id": "corn-chowder",
+      "date": "2027-03-21",
+      "puzzle_id": "sabzi-polo-ba-mahi",
       "version": 1,
       "number": 95,
-      "file": "puzzles/corn-chowder-v1.json"
-    },
-    {
-      "date": "2027-03-13",
-      "puzzle_id": "eton-mess",
-      "version": 1,
-      "number": 96,
-      "file": "puzzles/eton-mess-v1.json"
-    },
-    {
-      "date": "2027-03-14",
-      "puzzle_id": "blt",
-      "version": 1,
-      "number": 97,
-      "file": "puzzles/blt-v1.json"
-    },
-    {
-      "date": "2027-03-15",
-      "puzzle_id": "tandoori-chicken",
-      "version": 1,
-      "number": 98,
-      "file": "puzzles/tandoori-chicken-v1.json"
-    },
-    {
-      "date": "2027-03-16",
-      "puzzle_id": "mango-sticky-rice",
-      "version": 1,
-      "number": 99,
-      "file": "puzzles/mango-sticky-rice-v1.json"
-    },
-    {
-      "date": "2027-03-17",
-      "puzzle_id": "jerk-chicken",
-      "version": 1,
-      "number": 100,
-      "file": "puzzles/jerk-chicken-v1.json"
-    },
-    {
-      "date": "2027-03-18",
-      "puzzle_id": "fettuccine-alfredo",
-      "version": 1,
-      "number": 101,
-      "file": "puzzles/fettuccine-alfredo-v1.json"
-    },
-    {
-      "date": "2027-03-19",
-      "puzzle_id": "carrot-cake",
-      "version": 1,
-      "number": 102,
-      "file": "puzzles/carrot-cake-v1.json"
-    },
-    {
-      "date": "2027-03-20",
-      "puzzle_id": "feijoada",
-      "version": 1,
-      "number": 103,
-      "file": "puzzles/feijoada-v1.json"
-    },
-    {
-      "date": "2027-03-21",
-      "puzzle_id": "vietnamese-prawn-summer-rolls",
-      "version": 1,
-      "number": 104,
-      "file": "puzzles/vietnamese-prawn-summer-rolls-v1.json"
+      "file": "puzzles/sabzi-polo-ba-mahi-v1.json"
     },
     {
       "date": "2027-03-22",
+      "puzzle_id": "corn-chowder",
+      "version": 1,
+      "number": 96,
+      "file": "puzzles/corn-chowder-v1.json"
+    },
+    {
+      "date": "2027-03-23",
+      "puzzle_id": "eton-mess",
+      "version": 1,
+      "number": 97,
+      "file": "puzzles/eton-mess-v1.json"
+    },
+    {
+      "date": "2027-03-24",
+      "puzzle_id": "blt",
+      "version": 1,
+      "number": 98,
+      "file": "puzzles/blt-v1.json"
+    },
+    {
+      "date": "2027-03-25",
+      "puzzle_id": "tandoori-chicken",
+      "version": 1,
+      "number": 99,
+      "file": "puzzles/tandoori-chicken-v1.json"
+    },
+    {
+      "date": "2027-03-26",
+      "puzzle_id": "mango-sticky-rice",
+      "version": 1,
+      "number": 100,
+      "file": "puzzles/mango-sticky-rice-v1.json"
+    },
+    {
+      "date": "2027-03-27",
+      "puzzle_id": "jerk-chicken",
+      "version": 1,
+      "number": 101,
+      "file": "puzzles/jerk-chicken-v1.json"
+    },
+    {
+      "date": "2027-03-28",
+      "puzzle_id": "fettuccine-alfredo",
+      "version": 1,
+      "number": 102,
+      "file": "puzzles/fettuccine-alfredo-v1.json"
+    },
+    {
+      "date": "2027-03-29",
+      "puzzle_id": "carrot-cake",
+      "version": 1,
+      "number": 103,
+      "file": "puzzles/carrot-cake-v1.json"
+    },
+    {
+      "date": "2027-03-30",
+      "puzzle_id": "feijoada",
+      "version": 1,
+      "number": 104,
+      "file": "puzzles/feijoada-v1.json"
+    },
+    {
+      "date": "2027-03-31",
       "puzzle_id": "bearnaise-sauce",
       "version": 1,
       "number": 105,
       "file": "puzzles/bearnaise-sauce-v1.json"
     },
     {
-      "date": "2027-03-23",
+      "date": "2027-04-01",
       "puzzle_id": "banoffee-pie",
       "version": 1,
       "number": 106,
       "file": "puzzles/banoffee-pie-v1.json"
     },
     {
-      "date": "2027-03-24",
+      "date": "2027-04-02",
       "puzzle_id": "chimichurri",
       "version": 1,
       "number": 107,
       "file": "puzzles/chimichurri-v1.json"
     },
     {
-      "date": "2027-03-25",
+      "date": "2027-04-03",
       "puzzle_id": "bobotie",
       "version": 1,
       "number": 108,
       "file": "puzzles/bobotie-v1.json"
     },
     {
-      "date": "2027-03-26",
+      "date": "2027-04-04",
       "puzzle_id": "coffee-semifreddo",
       "version": 1,
       "number": 109,
       "file": "puzzles/coffee-semifreddo-v1.json"
     },
     {
-      "date": "2027-03-27",
+      "date": "2027-04-05",
       "puzzle_id": "samosas",
       "version": 1,
       "number": 110,
       "file": "puzzles/samosas-v1.json"
     },
     {
-      "date": "2027-03-28",
+      "date": "2027-04-06",
       "puzzle_id": "braised-red-cabbage",
       "version": 1,
       "number": 111,
       "file": "puzzles/braised-red-cabbage-v1.json"
     },
     {
-      "date": "2027-03-29",
+      "date": "2027-04-07",
       "puzzle_id": "southern-fried-chicken",
       "version": 1,
       "number": 112,
       "file": "puzzles/southern-fried-chicken-v1.json"
     },
     {
-      "date": "2027-03-30",
+      "date": "2027-04-08",
       "puzzle_id": "lemon-curd",
       "version": 1,
       "number": 113,
       "file": "puzzles/lemon-curd-v1.json"
     },
     {
-      "date": "2027-03-31",
+      "date": "2027-04-09",
       "puzzle_id": "chow-mein",
       "version": 1,
       "number": 114,
       "file": "puzzles/chow-mein-v1.json"
     },
     {
-      "date": "2027-04-01",
+      "date": "2027-04-10",
       "puzzle_id": "hollandaise",
       "version": 1,
       "number": 115,
       "file": "puzzles/hollandaise-v1.json"
     },
     {
-      "date": "2027-04-02",
+      "date": "2027-04-11",
       "puzzle_id": "lamingtons",
       "version": 1,
       "number": 116,
       "file": "puzzles/lamingtons-v1.json"
     },
     {
-      "date": "2027-04-03",
+      "date": "2027-04-12",
       "puzzle_id": "cock-a-leekie-soup",
       "version": 1,
       "number": 117,
       "file": "puzzles/cock-a-leekie-soup-v1.json"
     },
     {
-      "date": "2027-04-04",
+      "date": "2027-04-13",
       "puzzle_id": "spicy-bean-burgers",
       "version": 1,
       "number": 118,
       "file": "puzzles/spicy-bean-burgers-v1.json"
     },
     {
-      "date": "2027-04-05",
+      "date": "2027-04-14",
       "puzzle_id": "lemon-syllabub",
       "version": 1,
       "number": 119,
       "file": "puzzles/lemon-syllabub-v1.json"
     },
     {
-      "date": "2027-04-06",
+      "date": "2027-04-15",
       "puzzle_id": "bhaji-frittata",
       "version": 1,
       "number": 120,
       "file": "puzzles/bhaji-frittata-v1.json"
     },
     {
-      "date": "2027-04-07",
+      "date": "2027-04-16",
       "puzzle_id": "sourdough-bread",
       "version": 1,
       "number": 121,
       "file": "puzzles/sourdough-bread-v1.json"
     },
     {
-      "date": "2027-04-08",
+      "date": "2027-04-17",
       "puzzle_id": "green-goddess-salad",
       "version": 1,
       "number": 122,
       "file": "puzzles/green-goddess-salad-v1.json"
     },
     {
-      "date": "2027-04-09",
+      "date": "2027-04-18",
       "puzzle_id": "cinnamon-rolls",
       "version": 1,
       "number": 123,
       "file": "puzzles/cinnamon-rolls-v1.json"
     },
     {
-      "date": "2027-04-10",
+      "date": "2027-04-19",
       "puzzle_id": "kimchi",
       "version": 1,
       "number": 124,
       "file": "puzzles/kimchi-v1.json"
     },
     {
-      "date": "2027-04-11",
+      "date": "2027-04-20",
       "puzzle_id": "fish-pie",
       "version": 1,
       "number": 125,
       "file": "puzzles/fish-pie-v1.json"
     },
     {
-      "date": "2027-04-12",
+      "date": "2027-04-21",
       "puzzle_id": "rocky-road",
       "version": 1,
       "number": 126,
       "file": "puzzles/rocky-road-v1.json"
     },
     {
-      "date": "2027-04-13",
+      "date": "2027-04-22",
       "puzzle_id": "bouillabaisse",
       "version": 1,
       "number": 127,
       "file": "puzzles/bouillabaisse-v1.json"
     },
     {
-      "date": "2027-04-14",
+      "date": "2027-04-23",
       "puzzle_id": "chicken-schnitzel",
       "version": 1,
       "number": 128,
       "file": "puzzles/chicken-schnitzel-v1.json"
     },
     {
-      "date": "2027-04-15",
+      "date": "2027-04-24",
       "puzzle_id": "makhani-dhal",
       "version": 1,
       "number": 129,
       "file": "puzzles/makhani-dhal-v1.json"
     },
     {
-      "date": "2027-04-16",
-      "puzzle_id": "bircher-muesli",
-      "version": 1,
-      "number": 130,
-      "file": "puzzles/bircher-muesli-v1.json"
-    },
-    {
-      "date": "2027-04-17",
-      "puzzle_id": "coq-au-vin",
-      "version": 1,
-      "number": 131,
-      "file": "puzzles/coq-au-vin-v1.json"
-    },
-    {
-      "date": "2027-04-18",
-      "puzzle_id": "taramasalata",
-      "version": 1,
-      "number": 132,
-      "file": "puzzles/taramasalata-v1.json"
-    },
-    {
-      "date": "2027-04-19",
-      "puzzle_id": "ginger-cake",
-      "version": 1,
-      "number": 133,
-      "file": "puzzles/ginger-cake-v1.json"
-    },
-    {
-      "date": "2027-04-20",
-      "puzzle_id": "coleslaw",
-      "version": 1,
-      "number": 134,
-      "file": "puzzles/coleslaw-v1.json"
-    },
-    {
-      "date": "2027-04-21",
-      "puzzle_id": "beef-pho",
-      "version": 1,
-      "number": 135,
-      "file": "puzzles/beef-pho-v1.json"
-    },
-    {
-      "date": "2027-04-22",
-      "puzzle_id": "salmon-and-dill-fishcakes",
-      "version": 1,
-      "number": 136,
-      "file": "puzzles/salmon-and-dill-fishcakes-v1.json"
-    },
-    {
-      "date": "2027-04-23",
-      "puzzle_id": "stollen-wreath",
-      "version": 1,
-      "number": 137,
-      "file": "puzzles/stollen-wreath-v1.json"
-    },
-    {
-      "date": "2027-04-24",
-      "puzzle_id": "pea-and-ham-soup",
-      "version": 1,
-      "number": 138,
-      "file": "puzzles/pea-and-ham-soup-v1.json"
-    },
-    {
       "date": "2027-04-25",
-      "puzzle_id": "fish-tacos",
-      "version": 1,
-      "number": 139,
-      "file": "puzzles/fish-tacos-v1.json"
+      "puzzle_id": "anzac-biscuits",
+      "version": 2,
+      "number": 130,
+      "file": "puzzles/anzac-biscuits-v2.json"
     },
     {
       "date": "2027-04-26",
+      "puzzle_id": "bircher-muesli",
+      "version": 1,
+      "number": 131,
+      "file": "puzzles/bircher-muesli-v1.json"
+    },
+    {
+      "date": "2027-04-27",
+      "puzzle_id": "coq-au-vin",
+      "version": 1,
+      "number": 132,
+      "file": "puzzles/coq-au-vin-v1.json"
+    },
+    {
+      "date": "2027-04-28",
+      "puzzle_id": "taramasalata",
+      "version": 1,
+      "number": 133,
+      "file": "puzzles/taramasalata-v1.json"
+    },
+    {
+      "date": "2027-04-29",
+      "puzzle_id": "ginger-cake",
+      "version": 1,
+      "number": 134,
+      "file": "puzzles/ginger-cake-v1.json"
+    },
+    {
+      "date": "2027-04-30",
+      "puzzle_id": "coleslaw",
+      "version": 1,
+      "number": 135,
+      "file": "puzzles/coleslaw-v1.json"
+    },
+    {
+      "date": "2027-05-01",
+      "puzzle_id": "beef-pho",
+      "version": 1,
+      "number": 136,
+      "file": "puzzles/beef-pho-v1.json"
+    },
+    {
+      "date": "2027-05-02",
+      "puzzle_id": "salmon-and-dill-fishcakes",
+      "version": 1,
+      "number": 137,
+      "file": "puzzles/salmon-and-dill-fishcakes-v1.json"
+    },
+    {
+      "date": "2027-05-03",
+      "puzzle_id": "stollen-wreath",
+      "version": 1,
+      "number": 138,
+      "file": "puzzles/stollen-wreath-v1.json"
+    },
+    {
+      "date": "2027-05-04",
+      "puzzle_id": "pea-and-ham-soup",
+      "version": 1,
+      "number": 139,
+      "file": "puzzles/pea-and-ham-soup-v1.json"
+    },
+    {
+      "date": "2027-05-05",
       "puzzle_id": "baked-alaska",
       "version": 1,
       "number": 140,
       "file": "puzzles/baked-alaska-v1.json"
     },
     {
-      "date": "2027-04-27",
+      "date": "2027-05-06",
       "puzzle_id": "chicken-tagine",
       "version": 1,
       "number": 141,
       "file": "puzzles/chicken-tagine-v1.json"
     },
     {
-      "date": "2027-04-28",
+      "date": "2027-05-07",
       "puzzle_id": "fried-calamari",
       "version": 1,
       "number": 142,
       "file": "puzzles/fried-calamari-v1.json"
     },
     {
-      "date": "2027-04-29",
+      "date": "2027-05-08",
       "puzzle_id": "panettone",
       "version": 1,
       "number": 143,
       "file": "puzzles/panettone-v1.json"
     },
     {
-      "date": "2027-04-30",
+      "date": "2027-05-09",
       "puzzle_id": "salsa-verde",
       "version": 1,
       "number": 144,
       "file": "puzzles/salsa-verde-v1.json"
     },
     {
-      "date": "2027-05-01",
+      "date": "2027-05-10",
       "puzzle_id": "bibimbap",
       "version": 1,
       "number": 145,
       "file": "puzzles/bibimbap-v1.json"
     },
     {
-      "date": "2027-05-02",
+      "date": "2027-05-11",
       "puzzle_id": "lamb-souvlaki",
       "version": 1,
       "number": 146,
       "file": "puzzles/lamb-souvlaki-v1.json"
     },
     {
-      "date": "2027-05-03",
+      "date": "2027-05-12",
       "puzzle_id": "shortbread",
       "version": 1,
       "number": 147,
       "file": "puzzles/shortbread-v1.json"
     },
     {
-      "date": "2027-05-04",
+      "date": "2027-05-13",
       "puzzle_id": "egg-drop-chicken-soup",
       "version": 1,
       "number": 148,
       "file": "puzzles/egg-drop-chicken-soup-v1.json"
     },
     {
-      "date": "2027-05-05",
+      "date": "2027-05-14",
       "puzzle_id": "pasta-primavera",
       "version": 1,
       "number": 149,
       "file": "puzzles/pasta-primavera-v1.json"
     },
     {
-      "date": "2027-05-06",
+      "date": "2027-05-15",
       "puzzle_id": "mango-lassi",
       "version": 1,
       "number": 150,
       "file": "puzzles/mango-lassi-v1.json"
     },
     {
-      "date": "2027-05-07",
+      "date": "2027-05-16",
       "puzzle_id": "chicken-katsu-curry",
       "version": 1,
       "number": 151,
       "file": "puzzles/chicken-katsu-curry-v1.json"
     },
     {
-      "date": "2027-05-08",
+      "date": "2027-05-17",
       "puzzle_id": "pico-de-gallo",
       "version": 1,
       "number": 152,
       "file": "puzzles/pico-de-gallo-v1.json"
     },
     {
-      "date": "2027-05-09",
+      "date": "2027-05-18",
       "puzzle_id": "korean-hot-dogs",
       "version": 1,
       "number": 153,
       "file": "puzzles/korean-hot-dogs-v1.json"
     },
     {
-      "date": "2027-05-10",
+      "date": "2027-05-19",
       "puzzle_id": "macarons",
       "version": 1,
       "number": 154,
       "file": "puzzles/macarons-v1.json"
     },
     {
-      "date": "2027-05-11",
+      "date": "2027-05-20",
       "puzzle_id": "rabbit-stew",
       "version": 1,
       "number": 155,
       "file": "puzzles/rabbit-stew-v1.json"
     },
     {
-      "date": "2027-05-12",
+      "date": "2027-05-21",
       "puzzle_id": "pao-de-queijo",
       "version": 1,
       "number": 156,
       "file": "puzzles/pao-de-queijo-v1.json"
     },
     {
-      "date": "2027-05-13",
+      "date": "2027-05-22",
       "puzzle_id": "chilled-cheesecake",
       "version": 1,
       "number": 157,
       "file": "puzzles/chilled-cheesecake-v1.json"
     },
     {
-      "date": "2027-05-14",
+      "date": "2027-05-23",
       "puzzle_id": "french-cassoulet",
       "version": 1,
       "number": 158,
       "file": "puzzles/french-cassoulet-v1.json"
     },
     {
-      "date": "2027-05-15",
+      "date": "2027-05-24",
       "puzzle_id": "crumpets",
       "version": 1,
       "number": 159,
       "file": "puzzles/crumpets-v1.json"
     },
     {
-      "date": "2027-05-16",
+      "date": "2027-05-25",
       "puzzle_id": "scotch-broth",
       "version": 1,
       "number": 160,
       "file": "puzzles/scotch-broth-v1.json"
     },
     {
-      "date": "2027-05-17",
+      "date": "2027-05-26",
       "puzzle_id": "baked-lemon-cheesecake",
       "version": 1,
       "number": 161,
       "file": "puzzles/baked-lemon-cheesecake-v1.json"
     },
     {
-      "date": "2027-05-18",
+      "date": "2027-05-27",
       "puzzle_id": "pork-vindaloo",
       "version": 1,
       "number": 162,
       "file": "puzzles/pork-vindaloo-v1.json"
     },
     {
-      "date": "2027-05-19",
+      "date": "2027-05-28",
       "puzzle_id": "lobster-rolls",
       "version": 1,
       "number": 163,
       "file": "puzzles/lobster-rolls-v1.json"
     },
     {
-      "date": "2027-05-20",
+      "date": "2027-05-29",
       "puzzle_id": "hot-cross-buns",
       "version": 1,
       "number": 164,
       "file": "puzzles/hot-cross-buns-v1.json"
     },
     {
-      "date": "2027-05-21",
+      "date": "2027-05-30",
       "puzzle_id": "prawn-cocktail",
       "version": 1,
       "number": 165,
       "file": "puzzles/prawn-cocktail-v1.json"
     },
     {
-      "date": "2027-05-22",
+      "date": "2027-05-31",
       "puzzle_id": "khao-soi",
       "version": 1,
       "number": 166,
       "file": "puzzles/khao-soi-v1.json"
     },
     {
-      "date": "2027-05-23",
+      "date": "2027-06-01",
       "puzzle_id": "strawberry-ice-cream",
       "version": 1,
       "number": 167,
       "file": "puzzles/strawberry-ice-cream-v1.json"
     },
     {
-      "date": "2027-05-24",
+      "date": "2027-06-02",
       "puzzle_id": "harira",
       "version": 1,
       "number": 168,
       "file": "puzzles/harira-v1.json"
     },
     {
-      "date": "2027-05-25",
+      "date": "2027-06-03",
       "puzzle_id": "brioche-buns",
       "version": 1,
       "number": 169,
       "file": "puzzles/brioche-buns-v1.json"
     },
     {
-      "date": "2027-05-26",
+      "date": "2027-06-04",
       "puzzle_id": "tarka-dhal",
       "version": 1,
       "number": 170,
       "file": "puzzles/tarka-dhal-v1.json"
     },
     {
-      "date": "2027-05-27",
+      "date": "2027-06-05",
       "puzzle_id": "apple-pie",
       "version": 1,
       "number": 171,
       "file": "puzzles/apple-pie-v1.json"
     },
     {
-      "date": "2027-05-28",
+      "date": "2027-06-06",
       "puzzle_id": "chicken-korma",
       "version": 1,
       "number": 172,
       "file": "puzzles/chicken-korma-v1.json"
     },
     {
-      "date": "2027-05-29",
+      "date": "2027-06-07",
       "puzzle_id": "rosemary-and-thyme-focaccia",
       "version": 1,
       "number": 173,
       "file": "puzzles/rosemary-and-thyme-focaccia-v1.json"
     },
     {
-      "date": "2027-05-30",
+      "date": "2027-06-08",
       "puzzle_id": "panna-cotta",
       "version": 1,
       "number": 174,
       "file": "puzzles/panna-cotta-v1.json"
     },
     {
-      "date": "2027-05-31",
+      "date": "2027-06-09",
       "puzzle_id": "singapore-noodles",
       "version": 1,
       "number": 175,
       "file": "puzzles/singapore-noodles-v1.json"
     },
     {
-      "date": "2027-06-01",
+      "date": "2027-06-10",
       "puzzle_id": "macaroni-cheese",
       "version": 1,
       "number": 176,
       "file": "puzzles/macaroni-cheese-v1.json"
     },
     {
-      "date": "2027-06-02",
+      "date": "2027-06-11",
       "puzzle_id": "herby-chicken-gyros",
       "version": 1,
       "number": 177,
       "file": "puzzles/herby-chicken-gyros-v1.json"
     },
     {
-      "date": "2027-06-03",
+      "date": "2027-06-12",
       "puzzle_id": "chocolate-souffle",
       "version": 1,
       "number": 178,
       "file": "puzzles/chocolate-souffle-v1.json"
     },
     {
-      "date": "2027-06-04",
+      "date": "2027-06-13",
       "puzzle_id": "korean-fried-chicken",
       "version": 1,
       "number": 179,
       "file": "puzzles/korean-fried-chicken-v1.json"
     },
     {
-      "date": "2027-06-05",
+      "date": "2027-06-14",
       "puzzle_id": "raita",
       "version": 1,
       "number": 180,
       "file": "puzzles/raita-v1.json"
     },
     {
-      "date": "2027-06-06",
+      "date": "2027-06-15",
       "puzzle_id": "red-velvet-cake",
       "version": 1,
       "number": 181,
       "file": "puzzles/red-velvet-cake-v1.json"
     },
     {
-      "date": "2027-06-07",
+      "date": "2027-06-16",
       "puzzle_id": "lentil-soup",
       "version": 1,
       "number": 182,
       "file": "puzzles/lentil-soup-v1.json"
     },
     {
-      "date": "2027-06-08",
+      "date": "2027-06-17",
       "puzzle_id": "empanadas",
       "version": 1,
       "number": 183,
       "file": "puzzles/empanadas-v1.json"
     },
     {
-      "date": "2027-06-09",
+      "date": "2027-06-18",
       "puzzle_id": "new-potato-salad",
       "version": 1,
       "number": 184,
       "file": "puzzles/new-potato-salad-v1.json"
     },
     {
-      "date": "2027-06-10",
+      "date": "2027-06-19",
       "puzzle_id": "tropical-pavlova",
       "version": 1,
       "number": 185,
       "file": "puzzles/tropical-pavlova-v1.json"
     },
     {
-      "date": "2027-06-11",
+      "date": "2027-06-20",
       "puzzle_id": "jambalaya",
       "version": 1,
       "number": 186,
       "file": "puzzles/jambalaya-v1.json"
     },
     {
-      "date": "2027-06-12",
+      "date": "2027-06-21",
       "puzzle_id": "naan",
       "version": 1,
       "number": 187,
       "file": "puzzles/naan-v1.json"
     },
     {
-      "date": "2027-06-13",
+      "date": "2027-06-22",
       "puzzle_id": "pistachio-and-rose-kulfi",
       "version": 1,
       "number": 188,
       "file": "puzzles/pistachio-and-rose-kulfi-v1.json"
     },
     {
-      "date": "2027-06-14",
+      "date": "2027-06-23",
       "puzzle_id": "vegetable-biryani",
       "version": 1,
       "number": 189,
       "file": "puzzles/vegetable-biryani-v1.json"
     },
     {
-      "date": "2027-06-15",
+      "date": "2027-06-24",
       "puzzle_id": "crab-cakes",
       "version": 1,
       "number": 190,
       "file": "puzzles/crab-cakes-v1.json"
     },
     {
-      "date": "2027-06-16",
+      "date": "2027-06-25",
       "puzzle_id": "rhubarb-crumble",
       "version": 1,
       "number": 191,
       "file": "puzzles/rhubarb-crumble-v1.json"
     },
     {
-      "date": "2027-06-17",
+      "date": "2027-06-26",
       "puzzle_id": "chicken-ramen",
       "version": 1,
       "number": 192,
       "file": "puzzles/chicken-ramen-v1.json"
     },
     {
-      "date": "2027-06-18",
+      "date": "2027-06-27",
       "puzzle_id": "harissa",
       "version": 1,
       "number": 193,
       "file": "puzzles/harissa-v1.json"
     },
     {
-      "date": "2027-06-19",
+      "date": "2027-06-28",
       "puzzle_id": "clam-chowder",
       "version": 1,
       "number": 194,
       "file": "puzzles/clam-chowder-v1.json"
     },
     {
-      "date": "2027-06-20",
+      "date": "2027-06-29",
       "puzzle_id": "eccles-cakes",
       "version": 1,
       "number": 195,
       "file": "puzzles/eccles-cakes-v1.json"
     },
     {
-      "date": "2027-06-21",
+      "date": "2027-06-30",
       "puzzle_id": "lamb-rogan-josh",
       "version": 1,
       "number": 196,
       "file": "puzzles/lamb-rogan-josh-v1.json"
     },
     {
-      "date": "2027-06-22",
+      "date": "2027-07-01",
       "puzzle_id": "crab-ravioli",
       "version": 1,
       "number": 197,
       "file": "puzzles/crab-ravioli-v1.json"
     },
     {
-      "date": "2027-06-23",
+      "date": "2027-07-02",
       "puzzle_id": "eton-mess-trifle",
       "version": 1,
       "number": 198,
       "file": "puzzles/eton-mess-trifle-v1.json"
     },
     {
-      "date": "2027-06-24",
+      "date": "2027-07-03",
       "puzzle_id": "beef-cobbler",
       "version": 1,
       "number": 199,
       "file": "puzzles/beef-cobbler-v1.json"
     },
     {
-      "date": "2027-06-25",
+      "date": "2027-07-04",
       "puzzle_id": "pesto-pasta",
       "version": 1,
       "number": 200,
       "file": "puzzles/pesto-pasta-v1.json"
     },
     {
-      "date": "2027-06-26",
+      "date": "2027-07-05",
       "puzzle_id": "sloppy-joes",
       "version": 1,
       "number": 201,
       "file": "puzzles/sloppy-joes-v1.json"
     },
     {
-      "date": "2027-06-27",
+      "date": "2027-07-06",
       "puzzle_id": "battenberg-cake",
       "version": 1,
       "number": 202,
       "file": "puzzles/battenberg-cake-v1.json"
     },
     {
-      "date": "2027-06-28",
+      "date": "2027-07-07",
       "puzzle_id": "osso-buco",
       "version": 1,
       "number": 203,
       "file": "puzzles/osso-buco-v1.json"
     },
     {
-      "date": "2027-06-29",
+      "date": "2027-07-08",
       "puzzle_id": "quiche-lorraine",
       "version": 1,
       "number": 204,
       "file": "puzzles/quiche-lorraine-v1.json"
     },
     {
-      "date": "2027-06-30",
+      "date": "2027-07-09",
       "puzzle_id": "churros",
       "version": 1,
       "number": 205,
       "file": "puzzles/churros-v1.json"
     },
     {
-      "date": "2027-07-01",
+      "date": "2027-07-10",
       "puzzle_id": "lasagne",
       "version": 1,
       "number": 206,
       "file": "puzzles/lasagne-v1.json"
     },
     {
-      "date": "2027-07-02",
+      "date": "2027-07-11",
       "puzzle_id": "pulled-pork",
       "version": 1,
       "number": 207,
       "file": "puzzles/pulled-pork-v1.json"
     },
     {
-      "date": "2027-07-03",
+      "date": "2027-07-12",
       "puzzle_id": "blackberry-doughnuts",
       "version": 1,
       "number": 208,
       "file": "puzzles/blackberry-doughnuts-v1.json"
     },
     {
-      "date": "2027-07-04",
+      "date": "2027-07-13",
       "puzzle_id": "winter-panzanella",
       "version": 1,
       "number": 209,
       "file": "puzzles/winter-panzanella-v1.json"
     },
     {
-      "date": "2027-07-05",
+      "date": "2027-07-14",
       "puzzle_id": "char-siu",
       "version": 1,
       "number": 210,
       "file": "puzzles/char-siu-v1.json"
     },
     {
-      "date": "2027-07-06",
+      "date": "2027-07-15",
       "puzzle_id": "malai-kofta",
       "version": 1,
       "number": 211,
       "file": "puzzles/malai-kofta-v1.json"
     },
     {
-      "date": "2027-07-07",
+      "date": "2027-07-16",
       "puzzle_id": "chocolate-fondant",
       "version": 1,
       "number": 212,
       "file": "puzzles/chocolate-fondant-v1.json"
     },
     {
-      "date": "2027-07-08",
+      "date": "2027-07-17",
       "puzzle_id": "seafood-linguine",
       "version": 1,
       "number": 213,
       "file": "puzzles/seafood-linguine-v1.json"
     },
     {
-      "date": "2027-07-09",
+      "date": "2027-07-18",
       "puzzle_id": "chicken-satay",
       "version": 1,
       "number": 214,
       "file": "puzzles/chicken-satay-v1.json"
     },
     {
-      "date": "2027-07-10",
+      "date": "2027-07-19",
       "puzzle_id": "vanilla-ice-cream",
       "version": 1,
       "number": 215,
       "file": "puzzles/vanilla-ice-cream-v1.json"
     },
     {
-      "date": "2027-07-11",
+      "date": "2027-07-20",
       "puzzle_id": "shepherds-pie",
       "version": 1,
       "number": 216,
       "file": "puzzles/shepherds-pie-v1.json"
     },
     {
-      "date": "2027-07-12",
+      "date": "2027-07-21",
       "puzzle_id": "teriyaki-salmon",
       "version": 1,
       "number": 217,
       "file": "puzzles/teriyaki-salmon-v1.json"
     },
     {
-      "date": "2027-07-13",
+      "date": "2027-07-22",
       "puzzle_id": "cottage-pie",
       "version": 1,
       "number": 218,
       "file": "puzzles/cottage-pie-v1.json"
     },
     {
-      "date": "2027-07-14",
+      "date": "2027-07-23",
       "puzzle_id": "key-lime-pie",
       "version": 1,
       "number": 219,
       "file": "puzzles/key-lime-pie-v1.json"
     },
     {
-      "date": "2027-07-15",
+      "date": "2027-07-24",
       "puzzle_id": "vegan-haggis",
       "version": 1,
       "number": 220,
       "file": "puzzles/vegan-haggis-v1.json"
     },
     {
-      "date": "2027-07-16",
+      "date": "2027-07-25",
       "puzzle_id": "roast-chicken",
       "version": 1,
       "number": 221,
       "file": "puzzles/roast-chicken-v1.json"
     },
     {
-      "date": "2027-07-17",
+      "date": "2027-07-26",
       "puzzle_id": "crepes-suzette",
       "version": 1,
       "number": 222,
       "file": "puzzles/crepes-suzette-v1.json"
     },
     {
-      "date": "2027-07-18",
+      "date": "2027-07-27",
       "puzzle_id": "chicken-cacciatore",
       "version": 1,
       "number": 223,
       "file": "puzzles/chicken-cacciatore-v1.json"
     },
     {
-      "date": "2027-07-19",
+      "date": "2027-07-28",
       "puzzle_id": "spanish-tortilla",
       "version": 1,
       "number": 224,
       "file": "puzzles/spanish-tortilla-v1.json"
     },
     {
-      "date": "2027-07-20",
+      "date": "2027-07-29",
       "puzzle_id": "teriyaki-chicken-skewers",
       "version": 1,
       "number": 225,
       "file": "puzzles/teriyaki-chicken-skewers-v1.json"
     },
     {
-      "date": "2027-07-21",
+      "date": "2027-07-30",
       "puzzle_id": "waffles",
       "version": 1,
       "number": 226,
       "file": "puzzles/waffles-v1.json"
     },
     {
-      "date": "2027-07-22",
+      "date": "2027-07-31",
       "puzzle_id": "vegetable-tagine",
       "version": 1,
       "number": 227,
       "file": "puzzles/vegetable-tagine-v1.json"
     },
     {
-      "date": "2027-07-23",
+      "date": "2027-08-01",
       "puzzle_id": "croque-madame",
       "version": 1,
       "number": 228,
       "file": "puzzles/croque-madame-v1.json"
     },
     {
-      "date": "2027-07-24",
+      "date": "2027-08-02",
       "puzzle_id": "oaty-apple-crumble",
       "version": 1,
       "number": 229,
       "file": "puzzles/oaty-apple-crumble-v1.json"
     },
     {
-      "date": "2027-07-25",
+      "date": "2027-08-03",
       "puzzle_id": "gado-gado",
       "version": 1,
       "number": 230,
       "file": "puzzles/gado-gado-v1.json"
     },
     {
-      "date": "2027-07-26",
+      "date": "2027-08-04",
       "puzzle_id": "galbi",
       "version": 1,
       "number": 231,
       "file": "puzzles/galbi-v1.json"
     },
     {
-      "date": "2027-07-27",
+      "date": "2027-08-05",
       "puzzle_id": "blackcurrant-queen-of-puddings",
       "version": 1,
       "number": 232,
       "file": "puzzles/blackcurrant-queen-of-puddings-v1.json"
     },
     {
-      "date": "2027-07-28",
+      "date": "2027-08-06",
       "puzzle_id": "yaki-udon",
       "version": 1,
       "number": 233,
       "file": "puzzles/yaki-udon-v1.json"
     },
     {
-      "date": "2027-07-29",
+      "date": "2027-08-07",
       "puzzle_id": "lemon-chicken",
       "version": 1,
       "number": 234,
       "file": "puzzles/lemon-chicken-v1.json"
     },
     {
-      "date": "2027-07-30",
+      "date": "2027-08-08",
       "puzzle_id": "spaghetti-bolognese",
       "version": 1,
       "number": 235,
       "file": "puzzles/spaghetti-bolognese-v1.json"
     },
     {
-      "date": "2027-07-31",
+      "date": "2027-08-09",
       "puzzle_id": "apple-strudel",
       "version": 1,
       "number": 236,
       "file": "puzzles/apple-strudel-v1.json"
     },
     {
-      "date": "2027-08-01",
+      "date": "2027-08-10",
       "puzzle_id": "chicken-biryani",
       "version": 1,
       "number": 237,
       "file": "puzzles/chicken-biryani-v1.json"
     },
     {
-      "date": "2027-08-02",
+      "date": "2027-08-11",
       "puzzle_id": "fish-and-chips",
       "version": 1,
       "number": 238,
       "file": "puzzles/fish-and-chips-v1.json"
     },
     {
-      "date": "2027-08-03",
+      "date": "2027-08-12",
       "puzzle_id": "bread-and-butter-pudding",
       "version": 1,
       "number": 239,
       "file": "puzzles/bread-and-butter-pudding-v1.json"
     },
     {
-      "date": "2027-08-04",
+      "date": "2027-08-13",
       "puzzle_id": "chicken-tacos",
       "version": 1,
       "number": 240,
       "file": "puzzles/chicken-tacos-v1.json"
     },
     {
-      "date": "2027-08-05",
+      "date": "2027-08-14",
       "puzzle_id": "couscous-salad",
       "version": 1,
       "number": 241,
       "file": "puzzles/couscous-salad-v1.json"
     },
     {
-      "date": "2027-08-06",
+      "date": "2027-08-15",
       "puzzle_id": "tempura-squid",
       "version": 1,
       "number": 242,
       "file": "puzzles/tempura-squid-v1.json"
     },
     {
-      "date": "2027-08-07",
+      "date": "2027-08-16",
       "puzzle_id": "rice-pudding",
       "version": 1,
       "number": 243,
       "file": "puzzles/rice-pudding-v1.json"
     },
     {
-      "date": "2027-08-08",
+      "date": "2027-08-17",
       "puzzle_id": "sweet-and-sour-chicken",
       "version": 1,
       "number": 244,
       "file": "puzzles/sweet-and-sour-chicken-v1.json"
     },
     {
-      "date": "2027-08-09",
+      "date": "2027-08-18",
       "puzzle_id": "poutine",
       "version": 1,
       "number": 245,
       "file": "puzzles/poutine-v1.json"
     },
     {
-      "date": "2027-08-10",
+      "date": "2027-08-19",
       "puzzle_id": "black-forest-gateau",
       "version": 1,
       "number": 246,
       "file": "puzzles/black-forest-gateau-v1.json"
     },
     {
-      "date": "2027-08-11",
+      "date": "2027-08-20",
       "puzzle_id": "gyoza",
       "version": 1,
       "number": 247,
       "file": "puzzles/gyoza-v1.json"
     },
     {
-      "date": "2027-08-12",
+      "date": "2027-08-21",
       "puzzle_id": "dauphinoise-potatoes",
       "version": 1,
       "number": 248,
       "file": "puzzles/dauphinoise-potatoes-v1.json"
     },
     {
-      "date": "2027-08-13",
+      "date": "2027-08-22",
       "puzzle_id": "lamb-biryani",
       "version": 1,
       "number": 249,
       "file": "puzzles/lamb-biryani-v1.json"
     },
     {
-      "date": "2027-08-14",
+      "date": "2027-08-23",
       "puzzle_id": "new-york-cheesecake",
       "version": 1,
       "number": 250,
       "file": "puzzles/new-york-cheesecake-v1.json"
     },
     {
-      "date": "2027-08-15",
+      "date": "2027-08-24",
       "puzzle_id": "minestrone",
       "version": 1,
       "number": 251,
       "file": "puzzles/minestrone-v1.json"
     },
     {
-      "date": "2027-08-16",
+      "date": "2027-08-25",
       "puzzle_id": "chicken-kyiv",
       "version": 1,
       "number": 252,
       "file": "puzzles/chicken-kyiv-v1.json"
     },
     {
-      "date": "2027-08-17",
+      "date": "2027-08-26",
       "puzzle_id": "spotted-dick",
       "version": 1,
       "number": 253,
       "file": "puzzles/spotted-dick-v1.json"
     },
     {
-      "date": "2027-08-18",
+      "date": "2027-08-27",
       "puzzle_id": "green-shakshuka",
       "version": 1,
       "number": 254,
       "file": "puzzles/green-shakshuka-v1.json"
     },
     {
-      "date": "2027-08-19",
+      "date": "2027-08-28",
       "puzzle_id": "chicago-deep-dish-pizza",
       "version": 1,
       "number": 255,
       "file": "puzzles/chicago-deep-dish-pizza-v1.json"
     },
     {
-      "date": "2027-08-20",
+      "date": "2027-08-29",
       "puzzle_id": "lemon-tart",
       "version": 1,
       "number": 256,
       "file": "puzzles/lemon-tart-v1.json"
     },
     {
-      "date": "2027-08-21",
+      "date": "2027-08-30",
       "puzzle_id": "chicken-chasseur",
       "version": 1,
       "number": 257,
       "file": "puzzles/chicken-chasseur-v1.json"
     },
     {
-      "date": "2027-08-22",
+      "date": "2027-08-31",
       "puzzle_id": "steamed-bao-buns",
       "version": 1,
       "number": 258,
       "file": "puzzles/steamed-bao-buns-v1.json"
     },
     {
-      "date": "2027-08-23",
+      "date": "2027-09-01",
       "puzzle_id": "wedge-salad",
       "version": 1,
       "number": 259,
       "file": "puzzles/wedge-salad-v1.json"
     },
     {
-      "date": "2027-08-24",
+      "date": "2027-09-02",
       "puzzle_id": "banana-bread-daily",
       "version": 1,
       "number": 260,
       "file": "puzzles/banana-bread-daily-v1.json"
     },
     {
-      "date": "2027-08-25",
+      "date": "2027-09-03",
       "puzzle_id": "prawn-moqueca",
       "version": 1,
       "number": 261,
       "file": "puzzles/prawn-moqueca-v1.json"
     },
     {
-      "date": "2027-08-26",
+      "date": "2027-09-04",
       "puzzle_id": "pork-schnitzel",
       "version": 1,
       "number": 262,
       "file": "puzzles/pork-schnitzel-v1.json"
+    },
+    {
+      "date": "2027-09-05",
+      "puzzle_id": "fish-tacos",
+      "version": 1,
+      "number": 263,
+      "file": "puzzles/fish-tacos-v1.json"
+    },
+    {
+      "date": "2027-09-06",
+      "puzzle_id": "huevos-rancheros",
+      "version": 1,
+      "number": 264,
+      "file": "puzzles/huevos-rancheros-v1.json"
+    },
+    {
+      "date": "2027-09-07",
+      "puzzle_id": "croque-monsieur",
+      "version": 1,
+      "number": 265,
+      "file": "puzzles/croque-monsieur-v1.json"
+    },
+    {
+      "date": "2027-09-08",
+      "puzzle_id": "spaghetti-puttanesca",
+      "version": 1,
+      "number": 266,
+      "file": "puzzles/spaghetti-puttanesca-v1.json"
+    },
+    {
+      "date": "2027-09-09",
+      "puzzle_id": "profiteroles",
+      "version": 1,
+      "number": 267,
+      "file": "puzzles/profiteroles-v1.json"
+    },
+    {
+      "date": "2027-09-10",
+      "puzzle_id": "lomo-saltado",
+      "version": 1,
+      "number": 268,
+      "file": "puzzles/lomo-saltado-v1.json"
+    },
+    {
+      "date": "2027-09-11",
+      "puzzle_id": "seeded-oatcakes",
+      "version": 1,
+      "number": 269,
+      "file": "puzzles/seeded-oatcakes-v1.json"
+    },
+    {
+      "date": "2027-09-12",
+      "puzzle_id": "pumpkin-pie",
+      "version": 1,
+      "number": 270,
+      "file": "puzzles/pumpkin-pie-v1.json"
+    },
+    {
+      "date": "2027-09-13",
+      "puzzle_id": "prawn-and-coconut-laksa",
+      "version": 1,
+      "number": 271,
+      "file": "puzzles/prawn-and-coconut-laksa-v1.json"
+    },
+    {
+      "date": "2027-09-14",
+      "puzzle_id": "piri-piri-chicken",
+      "version": 1,
+      "number": 272,
+      "file": "puzzles/piri-piri-chicken-v1.json"
+    },
+    {
+      "date": "2027-09-15",
+      "puzzle_id": "lotus-seed-mooncake",
+      "version": 1,
+      "number": 273,
+      "file": "puzzles/lotus-seed-mooncake-v1.json"
+    },
+    {
+      "date": "2027-09-16",
+      "puzzle_id": "potato-gnocchi",
+      "version": 1,
+      "number": 274,
+      "file": "puzzles/potato-gnocchi-v1.json"
+    },
+    {
+      "date": "2027-09-17",
+      "puzzle_id": "jam-roly-poly",
+      "version": 1,
+      "number": 275,
+      "file": "puzzles/jam-roly-poly-v1.json"
+    },
+    {
+      "date": "2027-09-18",
+      "puzzle_id": "thai-green-chicken-curry",
+      "version": 1,
+      "number": 276,
+      "file": "puzzles/thai-green-chicken-curry-v1.json"
+    },
+    {
+      "date": "2027-09-19",
+      "puzzle_id": "black-bean-tostadas",
+      "version": 1,
+      "number": 277,
+      "file": "puzzles/black-bean-tostadas-v1.json"
+    },
+    {
+      "date": "2027-09-20",
+      "puzzle_id": "honey-and-vanilla-madeleines",
+      "version": 1,
+      "number": 278,
+      "file": "puzzles/honey-and-vanilla-madeleines-v1.json"
+    },
+    {
+      "date": "2027-09-21",
+      "puzzle_id": "thai-red-curry",
+      "version": 1,
+      "number": 279,
+      "file": "puzzles/thai-red-curry-v1.json"
+    },
+    {
+      "date": "2027-09-22",
+      "puzzle_id": "caesar-salad",
+      "version": 1,
+      "number": 280,
+      "file": "puzzles/caesar-salad-v1.json"
+    },
+    {
+      "date": "2027-09-23",
+      "puzzle_id": "millionaires-shortbread",
+      "version": 1,
+      "number": 281,
+      "file": "puzzles/millionaires-shortbread-v1.json"
+    },
+    {
+      "date": "2027-09-24",
+      "puzzle_id": "tomato-soup",
+      "version": 1,
+      "number": 282,
+      "file": "puzzles/tomato-soup-v1.json"
+    },
+    {
+      "date": "2027-09-25",
+      "puzzle_id": "tomato-ketchup",
+      "version": 1,
+      "number": 283,
+      "file": "puzzles/tomato-ketchup-v1.json"
+    },
+    {
+      "date": "2027-09-26",
+      "puzzle_id": "mince-pies",
+      "version": 1,
+      "number": 284,
+      "file": "puzzles/mince-pies-v1.json"
+    },
+    {
+      "date": "2027-09-27",
+      "puzzle_id": "chicken-arrabbiata",
+      "version": 1,
+      "number": 285,
+      "file": "puzzles/chicken-arrabbiata-v1.json"
+    },
+    {
+      "date": "2027-09-28",
+      "puzzle_id": "soft-pretzels",
+      "version": 1,
+      "number": 286,
+      "file": "puzzles/soft-pretzels-v1.json"
+    },
+    {
+      "date": "2027-09-29",
+      "puzzle_id": "peach-cobbler",
+      "version": 1,
+      "number": 287,
+      "file": "puzzles/peach-cobbler-v1.json"
+    },
+    {
+      "date": "2027-09-30",
+      "puzzle_id": "vietnamese-caramel-pork",
+      "version": 1,
+      "number": 288,
+      "file": "puzzles/vietnamese-caramel-pork-v1.json"
+    },
+    {
+      "date": "2027-10-01",
+      "puzzle_id": "onion-bhajis",
+      "version": 1,
+      "number": 289,
+      "file": "puzzles/onion-bhajis-v1.json"
+    },
+    {
+      "date": "2027-10-02",
+      "puzzle_id": "eggs-benedict",
+      "version": 1,
+      "number": 290,
+      "file": "puzzles/eggs-benedict-v1.json"
+    },
+    {
+      "date": "2027-10-03",
+      "puzzle_id": "pumpkin-bread",
+      "version": 1,
+      "number": 291,
+      "file": "puzzles/pumpkin-bread-v1.json"
+    },
+    {
+      "date": "2027-10-04",
+      "puzzle_id": "cullen-skink",
+      "version": 1,
+      "number": 292,
+      "file": "puzzles/cullen-skink-v1.json"
+    },
+    {
+      "date": "2027-10-05",
+      "puzzle_id": "chicken-fajitas",
+      "version": 1,
+      "number": 293,
+      "file": "puzzles/chicken-fajitas-v1.json"
+    },
+    {
+      "date": "2027-10-06",
+      "puzzle_id": "jam-tarts",
+      "version": 1,
+      "number": 294,
+      "file": "puzzles/jam-tarts-v1.json"
+    },
+    {
+      "date": "2027-10-07",
+      "puzzle_id": "chicken-noodle-soup",
+      "version": 1,
+      "number": 295,
+      "file": "puzzles/chicken-noodle-soup-v1.json"
+    },
+    {
+      "date": "2027-10-08",
+      "puzzle_id": "courgette-fritters",
+      "version": 1,
+      "number": 296,
+      "file": "puzzles/courgette-fritters-v1.json"
+    },
+    {
+      "date": "2027-10-09",
+      "puzzle_id": "selkirk-bannock",
+      "version": 1,
+      "number": 297,
+      "file": "puzzles/selkirk-bannock-v1.json"
+    },
+    {
+      "date": "2027-10-10",
+      "puzzle_id": "chicken-matzo-ball-soup",
+      "version": 1,
+      "number": 298,
+      "file": "puzzles/chicken-matzo-ball-soup-v1.json"
+    },
+    {
+      "date": "2027-10-11",
+      "puzzle_id": "pizza-margherita",
+      "version": 1,
+      "number": 299,
+      "file": "puzzles/pizza-margherita-v1.json"
+    },
+    {
+      "date": "2027-10-12",
+      "puzzle_id": "scotch-eggs",
+      "version": 1,
+      "number": 300,
+      "file": "puzzles/scotch-eggs-v1.json"
+    },
+    {
+      "date": "2027-10-13",
+      "puzzle_id": "bread-pudding",
+      "version": 1,
+      "number": 301,
+      "file": "puzzles/bread-pudding-v1.json"
+    },
+    {
+      "date": "2027-10-14",
+      "puzzle_id": "miso-chicken-and-rice-soup",
+      "version": 1,
+      "number": 302,
+      "file": "puzzles/miso-chicken-and-rice-soup-v1.json"
+    },
+    {
+      "date": "2027-10-15",
+      "puzzle_id": "parsnip-croquettes",
+      "version": 1,
+      "number": 303,
+      "file": "puzzles/parsnip-croquettes-v1.json"
+    },
+    {
+      "date": "2027-10-16",
+      "puzzle_id": "pasteis-de-nata",
+      "version": 1,
+      "number": 304,
+      "file": "puzzles/pasteis-de-nata-v1.json"
+    },
+    {
+      "date": "2027-10-17",
+      "puzzle_id": "chicken-provencal",
+      "version": 1,
+      "number": 305,
+      "file": "puzzles/chicken-provencal-v1.json"
+    },
+    {
+      "date": "2027-10-18",
+      "puzzle_id": "egg-fried-rice",
+      "version": 1,
+      "number": 306,
+      "file": "puzzles/egg-fried-rice-v1.json"
+    },
+    {
+      "date": "2027-10-19",
+      "puzzle_id": "roast-beef",
+      "version": 1,
+      "number": 307,
+      "file": "puzzles/roast-beef-v1.json"
+    },
+    {
+      "date": "2027-10-20",
+      "puzzle_id": "raspberry-bakewell-tart",
+      "version": 1,
+      "number": 308,
+      "file": "puzzles/raspberry-bakewell-tart-v1.json"
+    },
+    {
+      "date": "2027-10-21",
+      "puzzle_id": "chicken-enchiladas",
+      "version": 1,
+      "number": 309,
+      "file": "puzzles/chicken-enchiladas-v1.json"
+    },
+    {
+      "date": "2027-10-22",
+      "puzzle_id": "salmon-en-croute",
+      "version": 1,
+      "number": 310,
+      "file": "puzzles/salmon-en-croute-v1.json"
+    },
+    {
+      "date": "2027-10-23",
+      "puzzle_id": "lemon-meringue-pie",
+      "version": 1,
+      "number": 311,
+      "file": "puzzles/lemon-meringue-pie-v1.json"
+    },
+    {
+      "date": "2027-10-24",
+      "puzzle_id": "veggie-burger",
+      "version": 1,
+      "number": 312,
+      "file": "puzzles/veggie-burger-v1.json"
+    },
+    {
+      "date": "2027-10-25",
+      "puzzle_id": "sticky-glazed-ribs",
+      "version": 1,
+      "number": 313,
+      "file": "puzzles/sticky-glazed-ribs-v1.json"
+    },
+    {
+      "date": "2027-10-26",
+      "puzzle_id": "hash-browns",
+      "version": 1,
+      "number": 314,
+      "file": "puzzles/hash-browns-v1.json"
+    },
+    {
+      "date": "2027-10-27",
+      "puzzle_id": "chocolate-cake",
+      "version": 1,
+      "number": 315,
+      "file": "puzzles/chocolate-cake-v1.json"
+    },
+    {
+      "date": "2027-10-28",
+      "puzzle_id": "irish-stew",
+      "version": 1,
+      "number": 316,
+      "file": "puzzles/irish-stew-v1.json"
+    },
+    {
+      "date": "2027-10-29",
+      "puzzle_id": "gulab-jamun",
+      "version": 1,
+      "number": 317,
+      "file": "puzzles/gulab-jamun-v1.json"
+    },
+    {
+      "date": "2027-10-30",
+      "puzzle_id": "tomato-baked-eggs",
+      "version": 1,
+      "number": 318,
+      "file": "puzzles/tomato-baked-eggs-v1.json"
+    },
+    {
+      "date": "2027-10-31",
+      "puzzle_id": "pear-frangipane-tart",
+      "version": 1,
+      "number": 319,
+      "file": "puzzles/pear-frangipane-tart-v1.json"
+    },
+    {
+      "date": "2027-11-01",
+      "puzzle_id": "uzbek-plov",
+      "version": 1,
+      "number": 320,
+      "file": "puzzles/uzbek-plov-v1.json"
+    },
+    {
+      "date": "2027-11-02",
+      "puzzle_id": "pan-de-muerto",
+      "version": 1,
+      "number": 321,
+      "file": "puzzles/pan-de-muerto-v1.json"
+    },
+    {
+      "date": "2027-11-03",
+      "puzzle_id": "calzone",
+      "version": 1,
+      "number": 322,
+      "file": "puzzles/calzone-v1.json"
+    },
+    {
+      "date": "2027-11-04",
+      "puzzle_id": "pecan-pie",
+      "version": 1,
+      "number": 323,
+      "file": "puzzles/pecan-pie-v1.json"
+    },
+    {
+      "date": "2027-11-05",
+      "puzzle_id": "chicken-quesadillas",
+      "version": 1,
+      "number": 324,
+      "file": "puzzles/chicken-quesadillas-v1.json"
+    },
+    {
+      "date": "2027-11-06",
+      "puzzle_id": "salmon-and-cucumber-maki",
+      "version": 1,
+      "number": 325,
+      "file": "puzzles/salmon-and-cucumber-maki-v1.json"
+    },
+    {
+      "date": "2027-11-07",
+      "puzzle_id": "stuffed-peppers",
+      "version": 1,
+      "number": 326,
+      "file": "puzzles/stuffed-peppers-v1.json"
+    },
+    {
+      "date": "2027-11-08",
+      "puzzle_id": "oatmeal-raisin-cookies",
+      "version": 1,
+      "number": 327,
+      "file": "puzzles/oatmeal-raisin-cookies-v1.json"
+    },
+    {
+      "date": "2027-11-09",
+      "puzzle_id": "spaghetti-carbonara",
+      "version": 1,
+      "number": 328,
+      "file": "puzzles/spaghetti-carbonara-v1.json"
+    },
+    {
+      "date": "2027-11-10",
+      "puzzle_id": "fruitcake",
+      "version": 1,
+      "number": 329,
+      "file": "puzzles/fruitcake-v1.json"
+    },
+    {
+      "date": "2027-11-11",
+      "puzzle_id": "nduja-pasta",
+      "version": 1,
+      "number": 330,
+      "file": "puzzles/nduja-pasta-v1.json"
+    },
+    {
+      "date": "2027-11-12",
+      "puzzle_id": "kedgeree",
+      "version": 1,
+      "number": 331,
+      "file": "puzzles/kedgeree-v1.json"
+    },
+    {
+      "date": "2027-11-13",
+      "puzzle_id": "chelsea-buns",
+      "version": 1,
+      "number": 332,
+      "file": "puzzles/chelsea-buns-v1.json"
+    },
+    {
+      "date": "2027-11-14",
+      "puzzle_id": "mushroom-pilaf",
+      "version": 1,
+      "number": 333,
+      "file": "puzzles/mushroom-pilaf-v1.json"
+    },
+    {
+      "date": "2027-11-15",
+      "puzzle_id": "pork-and-prawn-wontons",
+      "version": 1,
+      "number": 334,
+      "file": "puzzles/pork-and-prawn-wontons-v1.json"
+    },
+    {
+      "date": "2027-11-16",
+      "puzzle_id": "welsh-cakes",
+      "version": 1,
+      "number": 335,
+      "file": "puzzles/welsh-cakes-v1.json"
+    },
+    {
+      "date": "2027-11-17",
+      "puzzle_id": "peking-duck",
+      "version": 1,
+      "number": 336,
+      "file": "puzzles/peking-duck-v1.json"
+    },
+    {
+      "date": "2027-11-18",
+      "puzzle_id": "chilaquiles",
+      "version": 1,
+      "number": 337,
+      "file": "puzzles/chilaquiles-v1.json"
+    },
+    {
+      "date": "2027-11-19",
+      "puzzle_id": "colcannon",
+      "version": 1,
+      "number": 338,
+      "file": "puzzles/colcannon-v1.json"
+    },
+    {
+      "date": "2027-11-20",
+      "puzzle_id": "victoria-sponge",
+      "version": 1,
+      "number": 339,
+      "file": "puzzles/victoria-sponge-v1.json"
+    },
+    {
+      "date": "2027-11-21",
+      "puzzle_id": "patatas-bravas",
+      "version": 1,
+      "number": 340,
+      "file": "puzzles/patatas-bravas-v1.json"
+    },
+    {
+      "date": "2027-11-22",
+      "puzzle_id": "chicken-leek-mushroom-pie",
+      "version": 1,
+      "number": 341,
+      "file": "puzzles/chicken-leek-mushroom-pie-v1.json"
+    },
+    {
+      "date": "2027-11-23",
+      "puzzle_id": "gingerbread",
+      "version": 1,
+      "number": 342,
+      "file": "puzzles/gingerbread-v1.json"
+    },
+    {
+      "date": "2027-11-24",
+      "puzzle_id": "vichyssoise",
+      "version": 1,
+      "number": 343,
+      "file": "puzzles/vichyssoise-v1.json"
+    },
+    {
+      "date": "2027-11-25",
+      "puzzle_id": "sausage-rolls",
+      "version": 1,
+      "number": 344,
+      "file": "puzzles/sausage-rolls-v1.json"
+    },
+    {
+      "date": "2027-11-26",
+      "puzzle_id": "sticky-toffee-pudding",
+      "version": 1,
+      "number": 345,
+      "file": "puzzles/sticky-toffee-pudding-v1.json"
+    },
+    {
+      "date": "2027-11-27",
+      "puzzle_id": "lamb-kleftiko",
+      "version": 1,
+      "number": 346,
+      "file": "puzzles/lamb-kleftiko-v1.json"
+    },
+    {
+      "date": "2027-11-28",
+      "puzzle_id": "sauerkraut-pierogi",
+      "version": 1,
+      "number": 347,
+      "file": "puzzles/sauerkraut-pierogi-v1.json"
+    },
+    {
+      "date": "2027-11-29",
+      "puzzle_id": "chicken-parmesan",
+      "version": 1,
+      "number": 348,
+      "file": "puzzles/chicken-parmesan-v1.json"
+    },
+    {
+      "date": "2027-11-30",
+      "puzzle_id": "galette-des-rois",
+      "version": 1,
+      "number": 349,
+      "file": "puzzles/galette-des-rois-v1.json"
+    },
+    {
+      "date": "2027-12-01",
+      "puzzle_id": "french-onion-soup",
+      "version": 1,
+      "number": 350,
+      "file": "puzzles/french-onion-soup-v1.json"
+    },
+    {
+      "date": "2027-12-02",
+      "puzzle_id": "cobb-salad",
+      "version": 1,
+      "number": 351,
+      "file": "puzzles/cobb-salad-v1.json"
+    },
+    {
+      "date": "2027-12-03",
+      "puzzle_id": "parkin",
+      "version": 1,
+      "number": 352,
+      "file": "puzzles/parkin-v1.json"
+    },
+    {
+      "date": "2027-12-04",
+      "puzzle_id": "lancashire-hotpot",
+      "version": 1,
+      "number": 353,
+      "file": "puzzles/lancashire-hotpot-v1.json"
+    },
+    {
+      "date": "2027-12-05",
+      "puzzle_id": "spring-rolls",
+      "version": 1,
+      "number": 354,
+      "file": "puzzles/spring-rolls-v1.json"
+    },
+    {
+      "date": "2027-12-06",
+      "puzzle_id": "frittata",
+      "version": 1,
+      "number": 355,
+      "file": "puzzles/frittata-v1.json"
+    },
+    {
+      "date": "2027-12-07",
+      "puzzle_id": "white-chocolate-blondies",
+      "version": 1,
+      "number": 356,
+      "file": "puzzles/white-chocolate-blondies-v1.json"
+    },
+    {
+      "date": "2027-12-08",
+      "puzzle_id": "pissaladiere",
+      "version": 1,
+      "number": 357,
+      "file": "puzzles/pissaladiere-v1.json"
+    },
+    {
+      "date": "2027-12-09",
+      "puzzle_id": "cheeseburger",
+      "version": 1,
+      "number": 358,
+      "file": "puzzles/cheeseburger-v1.json"
+    },
+    {
+      "date": "2027-12-10",
+      "puzzle_id": "lemon-drizzle-cake",
+      "version": 1,
+      "number": 359,
+      "file": "puzzles/lemon-drizzle-cake-v1.json"
+    },
+    {
+      "date": "2027-12-11",
+      "puzzle_id": "cornish-pasty",
+      "version": 1,
+      "number": 360,
+      "file": "puzzles/cornish-pasty-v1.json"
+    },
+    {
+      "date": "2027-12-12",
+      "puzzle_id": "pepperoni-pizza",
+      "version": 1,
+      "number": 361,
+      "file": "puzzles/pepperoni-pizza-v1.json"
+    },
+    {
+      "date": "2027-12-13",
+      "puzzle_id": "madeira-cake",
+      "version": 1,
+      "number": 362,
+      "file": "puzzles/madeira-cake-v1.json"
+    },
+    {
+      "date": "2027-12-14",
+      "puzzle_id": "saag-paneer",
+      "version": 1,
+      "number": 363,
+      "file": "puzzles/saag-paneer-v1.json"
+    },
+    {
+      "date": "2027-12-15",
+      "puzzle_id": "tarte-tatin",
+      "version": 1,
+      "number": 364,
+      "file": "puzzles/tarte-tatin-v1.json"
+    },
+    {
+      "date": "2027-12-16",
+      "puzzle_id": "spanakopita",
+      "version": 1,
+      "number": 365,
+      "file": "puzzles/spanakopita-v1.json"
+    },
+    {
+      "date": "2027-12-17",
+      "puzzle_id": "beef-bourguignon",
+      "version": 1,
+      "number": 366,
+      "file": "puzzles/beef-bourguignon-v1.json"
+    },
+    {
+      "date": "2027-12-18",
+      "puzzle_id": "arancini-al-ragu",
+      "version": 1,
+      "number": 367,
+      "file": "puzzles/arancini-al-ragu-v1.json"
+    },
+    {
+      "date": "2027-12-19",
+      "puzzle_id": "vietnamese-prawn-summer-rolls",
+      "version": 1,
+      "number": 368,
+      "file": "puzzles/vietnamese-prawn-summer-rolls-v1.json"
+    },
+    {
+      "date": "2027-12-20",
+      "puzzle_id": "toad-in-the-hole",
+      "version": 1,
+      "number": 369,
+      "file": "puzzles/toad-in-the-hole-v1.json"
+    },
+    {
+      "date": "2027-12-21",
+      "puzzle_id": "soba-noodle-and-edamame-salad",
+      "version": 1,
+      "number": 370,
+      "file": "puzzles/soba-noodle-and-edamame-salad-v1.json"
+    },
+    {
+      "date": "2027-12-22",
+      "puzzle_id": "club-sandwich",
+      "version": 1,
+      "number": 371,
+      "file": "puzzles/club-sandwich-v1.json"
+    }
+  ],
+  "practice": {
+    "puzzle_id": "banana-bread",
+    "version": 1,
+    "file": "puzzles/banana-bread-v1.json"
+  },
+  "retained_versions": [
+    {
+      "date": "2026-12-25",
+      "puzzle_id": "christmas-pudding",
+      "version": 1,
+      "number": 18,
+      "file": "puzzles/christmas-pudding-v1.json"
     },
     {
       "date": "2027-08-27",
@@ -1842,704 +2619,6 @@
       "version": 1,
       "number": 263,
       "file": "puzzles/anzac-biscuits-v1.json"
-    },
-    {
-      "date": "2027-08-28",
-      "puzzle_id": "huevos-rancheros",
-      "version": 1,
-      "number": 264,
-      "file": "puzzles/huevos-rancheros-v1.json"
-    },
-    {
-      "date": "2027-08-29",
-      "puzzle_id": "croque-monsieur",
-      "version": 1,
-      "number": 265,
-      "file": "puzzles/croque-monsieur-v1.json"
-    },
-    {
-      "date": "2027-08-30",
-      "puzzle_id": "spaghetti-puttanesca",
-      "version": 1,
-      "number": 266,
-      "file": "puzzles/spaghetti-puttanesca-v1.json"
-    },
-    {
-      "date": "2027-08-31",
-      "puzzle_id": "profiteroles",
-      "version": 1,
-      "number": 267,
-      "file": "puzzles/profiteroles-v1.json"
-    },
-    {
-      "date": "2027-09-01",
-      "puzzle_id": "lomo-saltado",
-      "version": 1,
-      "number": 268,
-      "file": "puzzles/lomo-saltado-v1.json"
-    },
-    {
-      "date": "2027-09-02",
-      "puzzle_id": "seeded-oatcakes",
-      "version": 1,
-      "number": 269,
-      "file": "puzzles/seeded-oatcakes-v1.json"
-    },
-    {
-      "date": "2027-09-03",
-      "puzzle_id": "pumpkin-pie",
-      "version": 1,
-      "number": 270,
-      "file": "puzzles/pumpkin-pie-v1.json"
-    },
-    {
-      "date": "2027-09-04",
-      "puzzle_id": "prawn-and-coconut-laksa",
-      "version": 1,
-      "number": 271,
-      "file": "puzzles/prawn-and-coconut-laksa-v1.json"
-    },
-    {
-      "date": "2027-09-05",
-      "puzzle_id": "piri-piri-chicken",
-      "version": 1,
-      "number": 272,
-      "file": "puzzles/piri-piri-chicken-v1.json"
-    },
-    {
-      "date": "2027-09-06",
-      "puzzle_id": "potato-gnocchi",
-      "version": 1,
-      "number": 273,
-      "file": "puzzles/potato-gnocchi-v1.json"
-    },
-    {
-      "date": "2027-09-07",
-      "puzzle_id": "jam-roly-poly",
-      "version": 1,
-      "number": 274,
-      "file": "puzzles/jam-roly-poly-v1.json"
-    },
-    {
-      "date": "2027-09-08",
-      "puzzle_id": "thai-green-chicken-curry",
-      "version": 1,
-      "number": 275,
-      "file": "puzzles/thai-green-chicken-curry-v1.json"
-    },
-    {
-      "date": "2027-09-09",
-      "puzzle_id": "black-bean-tostadas",
-      "version": 1,
-      "number": 276,
-      "file": "puzzles/black-bean-tostadas-v1.json"
-    },
-    {
-      "date": "2027-09-10",
-      "puzzle_id": "honey-and-vanilla-madeleines",
-      "version": 1,
-      "number": 277,
-      "file": "puzzles/honey-and-vanilla-madeleines-v1.json"
-    },
-    {
-      "date": "2027-09-11",
-      "puzzle_id": "thai-red-curry",
-      "version": 1,
-      "number": 278,
-      "file": "puzzles/thai-red-curry-v1.json"
-    },
-    {
-      "date": "2027-09-12",
-      "puzzle_id": "caesar-salad",
-      "version": 1,
-      "number": 279,
-      "file": "puzzles/caesar-salad-v1.json"
-    },
-    {
-      "date": "2027-09-13",
-      "puzzle_id": "millionaires-shortbread",
-      "version": 1,
-      "number": 280,
-      "file": "puzzles/millionaires-shortbread-v1.json"
-    },
-    {
-      "date": "2027-09-14",
-      "puzzle_id": "tomato-soup",
-      "version": 1,
-      "number": 281,
-      "file": "puzzles/tomato-soup-v1.json"
-    },
-    {
-      "date": "2027-09-15",
-      "puzzle_id": "toad-in-the-hole",
-      "version": 1,
-      "number": 282,
-      "file": "puzzles/toad-in-the-hole-v1.json"
-    },
-    {
-      "date": "2027-09-16",
-      "puzzle_id": "tomato-ketchup",
-      "version": 1,
-      "number": 283,
-      "file": "puzzles/tomato-ketchup-v1.json"
-    },
-    {
-      "date": "2027-09-17",
-      "puzzle_id": "mince-pies",
-      "version": 1,
-      "number": 284,
-      "file": "puzzles/mince-pies-v1.json"
-    },
-    {
-      "date": "2027-09-18",
-      "puzzle_id": "chicken-arrabbiata",
-      "version": 1,
-      "number": 285,
-      "file": "puzzles/chicken-arrabbiata-v1.json"
-    },
-    {
-      "date": "2027-09-19",
-      "puzzle_id": "soft-pretzels",
-      "version": 1,
-      "number": 286,
-      "file": "puzzles/soft-pretzels-v1.json"
-    },
-    {
-      "date": "2027-09-20",
-      "puzzle_id": "peach-cobbler",
-      "version": 1,
-      "number": 287,
-      "file": "puzzles/peach-cobbler-v1.json"
-    },
-    {
-      "date": "2027-09-21",
-      "puzzle_id": "vietnamese-caramel-pork",
-      "version": 1,
-      "number": 288,
-      "file": "puzzles/vietnamese-caramel-pork-v1.json"
-    },
-    {
-      "date": "2027-09-22",
-      "puzzle_id": "onion-bhajis",
-      "version": 1,
-      "number": 289,
-      "file": "puzzles/onion-bhajis-v1.json"
-    },
-    {
-      "date": "2027-09-23",
-      "puzzle_id": "eggs-benedict",
-      "version": 1,
-      "number": 290,
-      "file": "puzzles/eggs-benedict-v1.json"
-    },
-    {
-      "date": "2027-09-24",
-      "puzzle_id": "pumpkin-bread",
-      "version": 1,
-      "number": 291,
-      "file": "puzzles/pumpkin-bread-v1.json"
-    },
-    {
-      "date": "2027-09-25",
-      "puzzle_id": "cullen-skink",
-      "version": 1,
-      "number": 292,
-      "file": "puzzles/cullen-skink-v1.json"
-    },
-    {
-      "date": "2027-09-26",
-      "puzzle_id": "chicken-fajitas",
-      "version": 1,
-      "number": 293,
-      "file": "puzzles/chicken-fajitas-v1.json"
-    },
-    {
-      "date": "2027-09-27",
-      "puzzle_id": "jam-tarts",
-      "version": 1,
-      "number": 294,
-      "file": "puzzles/jam-tarts-v1.json"
-    },
-    {
-      "date": "2027-09-28",
-      "puzzle_id": "chicken-noodle-soup",
-      "version": 1,
-      "number": 295,
-      "file": "puzzles/chicken-noodle-soup-v1.json"
-    },
-    {
-      "date": "2027-09-29",
-      "puzzle_id": "courgette-fritters",
-      "version": 1,
-      "number": 296,
-      "file": "puzzles/courgette-fritters-v1.json"
-    },
-    {
-      "date": "2027-09-30",
-      "puzzle_id": "selkirk-bannock",
-      "version": 1,
-      "number": 297,
-      "file": "puzzles/selkirk-bannock-v1.json"
-    },
-    {
-      "date": "2027-10-01",
-      "puzzle_id": "chicken-matzo-ball-soup",
-      "version": 1,
-      "number": 298,
-      "file": "puzzles/chicken-matzo-ball-soup-v1.json"
-    },
-    {
-      "date": "2027-10-02",
-      "puzzle_id": "pizza-margherita",
-      "version": 1,
-      "number": 299,
-      "file": "puzzles/pizza-margherita-v1.json"
-    },
-    {
-      "date": "2027-10-03",
-      "puzzle_id": "scotch-eggs",
-      "version": 1,
-      "number": 300,
-      "file": "puzzles/scotch-eggs-v1.json"
-    },
-    {
-      "date": "2027-10-04",
-      "puzzle_id": "bread-pudding",
-      "version": 1,
-      "number": 301,
-      "file": "puzzles/bread-pudding-v1.json"
-    },
-    {
-      "date": "2027-10-05",
-      "puzzle_id": "miso-chicken-and-rice-soup",
-      "version": 1,
-      "number": 302,
-      "file": "puzzles/miso-chicken-and-rice-soup-v1.json"
-    },
-    {
-      "date": "2027-10-06",
-      "puzzle_id": "parsnip-croquettes",
-      "version": 1,
-      "number": 303,
-      "file": "puzzles/parsnip-croquettes-v1.json"
-    },
-    {
-      "date": "2027-10-07",
-      "puzzle_id": "pasteis-de-nata",
-      "version": 1,
-      "number": 304,
-      "file": "puzzles/pasteis-de-nata-v1.json"
-    },
-    {
-      "date": "2027-10-08",
-      "puzzle_id": "chicken-provencal",
-      "version": 1,
-      "number": 305,
-      "file": "puzzles/chicken-provencal-v1.json"
-    },
-    {
-      "date": "2027-10-09",
-      "puzzle_id": "egg-fried-rice",
-      "version": 1,
-      "number": 306,
-      "file": "puzzles/egg-fried-rice-v1.json"
-    },
-    {
-      "date": "2027-10-10",
-      "puzzle_id": "roast-beef",
-      "version": 1,
-      "number": 307,
-      "file": "puzzles/roast-beef-v1.json"
-    },
-    {
-      "date": "2027-10-11",
-      "puzzle_id": "raspberry-bakewell-tart",
-      "version": 1,
-      "number": 308,
-      "file": "puzzles/raspberry-bakewell-tart-v1.json"
-    },
-    {
-      "date": "2027-10-12",
-      "puzzle_id": "chicken-enchiladas",
-      "version": 1,
-      "number": 309,
-      "file": "puzzles/chicken-enchiladas-v1.json"
-    },
-    {
-      "date": "2027-10-13",
-      "puzzle_id": "salmon-en-croute",
-      "version": 1,
-      "number": 310,
-      "file": "puzzles/salmon-en-croute-v1.json"
-    },
-    {
-      "date": "2027-10-14",
-      "puzzle_id": "lemon-meringue-pie",
-      "version": 1,
-      "number": 311,
-      "file": "puzzles/lemon-meringue-pie-v1.json"
-    },
-    {
-      "date": "2027-10-15",
-      "puzzle_id": "veggie-burger",
-      "version": 1,
-      "number": 312,
-      "file": "puzzles/veggie-burger-v1.json"
-    },
-    {
-      "date": "2027-10-16",
-      "puzzle_id": "sticky-glazed-ribs",
-      "version": 1,
-      "number": 313,
-      "file": "puzzles/sticky-glazed-ribs-v1.json"
-    },
-    {
-      "date": "2027-10-17",
-      "puzzle_id": "hash-browns",
-      "version": 1,
-      "number": 314,
-      "file": "puzzles/hash-browns-v1.json"
-    },
-    {
-      "date": "2027-10-18",
-      "puzzle_id": "chocolate-cake",
-      "version": 1,
-      "number": 315,
-      "file": "puzzles/chocolate-cake-v1.json"
-    },
-    {
-      "date": "2027-10-19",
-      "puzzle_id": "irish-stew",
-      "version": 1,
-      "number": 316,
-      "file": "puzzles/irish-stew-v1.json"
-    },
-    {
-      "date": "2027-10-20",
-      "puzzle_id": "tomato-baked-eggs",
-      "version": 1,
-      "number": 317,
-      "file": "puzzles/tomato-baked-eggs-v1.json"
-    },
-    {
-      "date": "2027-10-21",
-      "puzzle_id": "pear-frangipane-tart",
-      "version": 1,
-      "number": 318,
-      "file": "puzzles/pear-frangipane-tart-v1.json"
-    },
-    {
-      "date": "2027-10-22",
-      "puzzle_id": "uzbek-plov",
-      "version": 1,
-      "number": 319,
-      "file": "puzzles/uzbek-plov-v1.json"
-    },
-    {
-      "date": "2027-10-23",
-      "puzzle_id": "calzone",
-      "version": 1,
-      "number": 320,
-      "file": "puzzles/calzone-v1.json"
-    },
-    {
-      "date": "2027-10-24",
-      "puzzle_id": "pecan-pie",
-      "version": 1,
-      "number": 321,
-      "file": "puzzles/pecan-pie-v1.json"
-    },
-    {
-      "date": "2027-10-25",
-      "puzzle_id": "chicken-quesadillas",
-      "version": 1,
-      "number": 322,
-      "file": "puzzles/chicken-quesadillas-v1.json"
-    },
-    {
-      "date": "2027-10-26",
-      "puzzle_id": "salmon-and-cucumber-maki",
-      "version": 1,
-      "number": 323,
-      "file": "puzzles/salmon-and-cucumber-maki-v1.json"
-    },
-    {
-      "date": "2027-10-27",
-      "puzzle_id": "stuffed-peppers",
-      "version": 1,
-      "number": 324,
-      "file": "puzzles/stuffed-peppers-v1.json"
-    },
-    {
-      "date": "2027-10-28",
-      "puzzle_id": "oatmeal-raisin-cookies",
-      "version": 1,
-      "number": 325,
-      "file": "puzzles/oatmeal-raisin-cookies-v1.json"
-    },
-    {
-      "date": "2027-10-29",
-      "puzzle_id": "soba-noodle-and-edamame-salad",
-      "version": 1,
-      "number": 326,
-      "file": "puzzles/soba-noodle-and-edamame-salad-v1.json"
-    },
-    {
-      "date": "2027-10-30",
-      "puzzle_id": "spaghetti-carbonara",
-      "version": 1,
-      "number": 327,
-      "file": "puzzles/spaghetti-carbonara-v1.json"
-    },
-    {
-      "date": "2027-10-31",
-      "puzzle_id": "fruitcake",
-      "version": 1,
-      "number": 328,
-      "file": "puzzles/fruitcake-v1.json"
-    },
-    {
-      "date": "2027-11-01",
-      "puzzle_id": "nduja-pasta",
-      "version": 1,
-      "number": 329,
-      "file": "puzzles/nduja-pasta-v1.json"
-    },
-    {
-      "date": "2027-11-02",
-      "puzzle_id": "club-sandwich",
-      "version": 1,
-      "number": 330,
-      "file": "puzzles/club-sandwich-v1.json"
-    },
-    {
-      "date": "2027-11-03",
-      "puzzle_id": "kedgeree",
-      "version": 1,
-      "number": 331,
-      "file": "puzzles/kedgeree-v1.json"
-    },
-    {
-      "date": "2027-11-04",
-      "puzzle_id": "chelsea-buns",
-      "version": 1,
-      "number": 332,
-      "file": "puzzles/chelsea-buns-v1.json"
-    },
-    {
-      "date": "2027-11-05",
-      "puzzle_id": "mushroom-pilaf",
-      "version": 1,
-      "number": 333,
-      "file": "puzzles/mushroom-pilaf-v1.json"
-    },
-    {
-      "date": "2027-11-06",
-      "puzzle_id": "pork-and-prawn-wontons",
-      "version": 1,
-      "number": 334,
-      "file": "puzzles/pork-and-prawn-wontons-v1.json"
-    },
-    {
-      "date": "2027-11-07",
-      "puzzle_id": "welsh-cakes",
-      "version": 1,
-      "number": 335,
-      "file": "puzzles/welsh-cakes-v1.json"
-    },
-    {
-      "date": "2027-11-08",
-      "puzzle_id": "peking-duck",
-      "version": 1,
-      "number": 336,
-      "file": "puzzles/peking-duck-v1.json"
-    },
-    {
-      "date": "2027-11-09",
-      "puzzle_id": "chilaquiles",
-      "version": 1,
-      "number": 337,
-      "file": "puzzles/chilaquiles-v1.json"
-    },
-    {
-      "date": "2027-11-10",
-      "puzzle_id": "colcannon",
-      "version": 1,
-      "number": 338,
-      "file": "puzzles/colcannon-v1.json"
-    },
-    {
-      "date": "2027-11-11",
-      "puzzle_id": "victoria-sponge",
-      "version": 1,
-      "number": 339,
-      "file": "puzzles/victoria-sponge-v1.json"
-    },
-    {
-      "date": "2027-11-12",
-      "puzzle_id": "patatas-bravas",
-      "version": 1,
-      "number": 340,
-      "file": "puzzles/patatas-bravas-v1.json"
-    },
-    {
-      "date": "2027-11-13",
-      "puzzle_id": "chicken-leek-mushroom-pie",
-      "version": 1,
-      "number": 341,
-      "file": "puzzles/chicken-leek-mushroom-pie-v1.json"
-    },
-    {
-      "date": "2027-11-14",
-      "puzzle_id": "gingerbread",
-      "version": 1,
-      "number": 342,
-      "file": "puzzles/gingerbread-v1.json"
-    },
-    {
-      "date": "2027-11-15",
-      "puzzle_id": "vichyssoise",
-      "version": 1,
-      "number": 343,
-      "file": "puzzles/vichyssoise-v1.json"
-    },
-    {
-      "date": "2027-11-16",
-      "puzzle_id": "sausage-rolls",
-      "version": 1,
-      "number": 344,
-      "file": "puzzles/sausage-rolls-v1.json"
-    },
-    {
-      "date": "2027-11-17",
-      "puzzle_id": "sticky-toffee-pudding",
-      "version": 1,
-      "number": 345,
-      "file": "puzzles/sticky-toffee-pudding-v1.json"
-    },
-    {
-      "date": "2027-11-18",
-      "puzzle_id": "lamb-kleftiko",
-      "version": 1,
-      "number": 346,
-      "file": "puzzles/lamb-kleftiko-v1.json"
-    },
-    {
-      "date": "2027-11-19",
-      "puzzle_id": "sauerkraut-pierogi",
-      "version": 1,
-      "number": 347,
-      "file": "puzzles/sauerkraut-pierogi-v1.json"
-    },
-    {
-      "date": "2027-11-20",
-      "puzzle_id": "chicken-parmesan",
-      "version": 1,
-      "number": 348,
-      "file": "puzzles/chicken-parmesan-v1.json"
-    },
-    {
-      "date": "2027-11-21",
-      "puzzle_id": "galette-des-rois",
-      "version": 1,
-      "number": 349,
-      "file": "puzzles/galette-des-rois-v1.json"
-    },
-    {
-      "date": "2027-11-22",
-      "puzzle_id": "french-onion-soup",
-      "version": 1,
-      "number": 350,
-      "file": "puzzles/french-onion-soup-v1.json"
-    },
-    {
-      "date": "2027-11-23",
-      "puzzle_id": "cobb-salad",
-      "version": 1,
-      "number": 351,
-      "file": "puzzles/cobb-salad-v1.json"
-    },
-    {
-      "date": "2027-11-24",
-      "puzzle_id": "parkin",
-      "version": 1,
-      "number": 352,
-      "file": "puzzles/parkin-v1.json"
-    },
-    {
-      "date": "2027-11-25",
-      "puzzle_id": "lancashire-hotpot",
-      "version": 1,
-      "number": 353,
-      "file": "puzzles/lancashire-hotpot-v1.json"
-    },
-    {
-      "date": "2027-11-26",
-      "puzzle_id": "spring-rolls",
-      "version": 1,
-      "number": 354,
-      "file": "puzzles/spring-rolls-v1.json"
-    },
-    {
-      "date": "2027-11-27",
-      "puzzle_id": "frittata",
-      "version": 1,
-      "number": 355,
-      "file": "puzzles/frittata-v1.json"
-    },
-    {
-      "date": "2027-11-28",
-      "puzzle_id": "white-chocolate-blondies",
-      "version": 1,
-      "number": 356,
-      "file": "puzzles/white-chocolate-blondies-v1.json"
-    },
-    {
-      "date": "2027-11-29",
-      "puzzle_id": "pissaladiere",
-      "version": 1,
-      "number": 357,
-      "file": "puzzles/pissaladiere-v1.json"
-    },
-    {
-      "date": "2027-11-30",
-      "puzzle_id": "cheeseburger",
-      "version": 1,
-      "number": 358,
-      "file": "puzzles/cheeseburger-v1.json"
-    },
-    {
-      "date": "2027-12-01",
-      "puzzle_id": "lemon-drizzle-cake",
-      "version": 1,
-      "number": 359,
-      "file": "puzzles/lemon-drizzle-cake-v1.json"
-    },
-    {
-      "date": "2027-12-02",
-      "puzzle_id": "cornish-pasty",
-      "version": 1,
-      "number": 360,
-      "file": "puzzles/cornish-pasty-v1.json"
-    },
-    {
-      "date": "2027-12-03",
-      "puzzle_id": "pepperoni-pizza",
-      "version": 1,
-      "number": 361,
-      "file": "puzzles/pepperoni-pizza-v1.json"
-    },
-    {
-      "date": "2027-12-04",
-      "puzzle_id": "madeira-cake",
-      "version": 1,
-      "number": 362,
-      "file": "puzzles/madeira-cake-v1.json"
     }
-  ],
-  "practice": {
-    "puzzle_id": "banana-bread",
-    "version": 1,
-    "file": "puzzles/banana-bread-v1.json"
-  }
+  ]
 }

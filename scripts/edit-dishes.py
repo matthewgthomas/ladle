@@ -14,7 +14,8 @@ from pathlib import Path
 from stat import S_IMODE
 from threading import Lock
 
-from ingest import ROOT, available_recipe_rows, csv_rows, read_json, source_provenance, validate_selection, write_json
+from ingest import (ORIGINAL_RECIPES, ROOT, available_recipe_rows, csv_rows, read_json, source_provenance,
+                    validate_selection, write_json)
 
 
 EDITORIAL = ROOT / "data/editorial"
@@ -44,7 +45,8 @@ class DishEditor:
         self.source = source
         self.selection = selection
         self.lock = Lock()
-        self.library = available_recipe_rows(source)
+        originals = read_json(ORIGINAL_RECIPES)
+        self.library = available_recipe_rows(source, originals)
         fields = ("name", "prep_time", "cook_time", "serves", "difficulty")
         self.recipes = [
             {"id": identity, **{field: row[field].strip() for field in fields if row.get(field) not in (None, "", "NA")}}
@@ -55,6 +57,7 @@ class DishEditor:
         if ingredient_file.is_file():
             for row in csv_rows(ingredient_file, ("recipe_id", "ingredient")):
                 self.ingredients[row["recipe_id"]].append(row["ingredient"])
+        self.ingredients.update((recipe["id"], recipe["ingredients"]) for recipe in originals)
 
     @staticmethod
     def puzzle_links():
@@ -157,9 +160,11 @@ class EditorHandler(BaseHTTPRequestHandler):
                 self.send_json(HTTPStatus.OK, editor.load())
             elif (match := re.fullmatch(r"/api/recipes/([0-9]+)", self.path)) and match[1] in editor.library:
                 identity = match[1]
+                raw = editor.library[identity]
+                source_url = None if isinstance(raw.get("ingredients"), list) else source_provenance(editor.source, identity)
                 self.send_json(HTTPStatus.OK, {
                     "ingredients": editor.ingredients.get(identity, []),
-                    "source_url": source_provenance(editor.source, identity),
+                    "source_url": source_url,
                 })
             else:
                 self.send_json(HTTPStatus.NOT_FOUND, {"error": "Page not found."})

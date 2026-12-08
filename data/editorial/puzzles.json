@@ -3626,6 +3626,66 @@
       }
     },
     {
+      "id": "christmas-pudding",
+      "version": 2,
+      "dish_id": "christmas-pudding",
+      "reference_recipe_id": "recipe-15668",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "mixed_dried_fruit"
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Served as dessert"
+      ],
+      "automatic_reveal_order": [
+        "apple",
+        "brown_sugar"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Steam the rich dried-fruit mixture in a covered basin."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The flavour is rounded out with brown sugar."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The dark dome is traditionally brought to the table at a winter feast."
+          },
+          {
+            "id": "context-2",
+            "text": "This version includes mixed dried fruit and apple."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "A dark round steamed fruit pudding with a pale sauce."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "A dark round steamed fruit pudding with a pale sauce.",
+        "technique": "Steam the rich dried-fruit mixture in a covered basin.",
+        "context": "Christmas Day marks the birth of Jesus in Christian tradition. A steamed fruit pudding became a fixture of British Christmas dinners. Some families still make it on Stir-up Sunday, taking turns to stir the mixture and make a wish."
+      },
+      "review_status": "approved",
+      "source_url": "https://www.bbcgoodfood.com/recipes/2310/7cup-christmas-pudding",
+      "source_name": "Good Food",
+      "image": {
+        "src": "images/dishes/christmas-pudding.svg",
+        "alt": "A dark round steamed fruit pudding with a pale sauce in cut paper"
+      }
+    },
+    {
       "id": "chicken-shawarma",
       "version": 1,
       "dish_id": "chicken-shawarma",
@@ -16163,6 +16223,66 @@
       }
     },
     {
+      "id": "anzac-biscuits",
+      "version": 2,
+      "dish_id": "anzac-biscuits",
+      "reference_recipe_id": "recipe-1660",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "brown_sugar"
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Small individual portions"
+      ],
+      "automatic_reveal_order": [
+        "flour",
+        "butter"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Golden syrup helps bind the oat and coconut dough together."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The flavour is rounded out with desiccated coconut."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The biscuits spread into craggy rounds as they bake."
+          },
+          {
+            "id": "context-2",
+            "text": "This version includes brown sugar and oats."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Flat golden oat biscuits with a rough coconut-speckled surface."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Flat golden oat biscuits with a rough coconut-speckled surface.",
+        "technique": "Golden syrup helps bind the oat and coconut dough together.",
+        "context": "Anzac Day, on 25 April, is a day of remembrance in Australia and New Zealand. It marks the anniversary of the 1915 Gallipoli landings and honours those who have served. Baking oat and golden syrup biscuits is one way Australians mark the day."
+      },
+      "review_status": "approved",
+      "source_url": "https://www.bbcgoodfood.com/recipes/3803/anzac-biscuits",
+      "source_name": "Good Food",
+      "image": {
+        "src": "images/dishes/anzac-biscuits.svg",
+        "alt": "Flat golden oat biscuits with a rough coconut-speckled surface in cut paper"
+      }
+    },
+    {
       "id": "huevos-rancheros",
       "version": 1,
       "dish_id": "huevos-rancheros",
@@ -22099,6 +22219,555 @@
       "image": {
         "src": "images/dishes/madeira-cake.svg",
         "alt": "A plain golden sponge loaf with a deep central crack in cut paper"
+      }
+    },
+    {
+      "id": "turkey-curry",
+      "version": 1,
+      "dish_id": "turkey-curry",
+      "reference_recipe_id": "recipe-900001",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "onion"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "One pan"
+      ],
+      "automatic_reveal_order": [
+        "canned_tomato",
+        "turkey"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Fry the spices with softened onion before adding the tomatoes."
+          },
+          {
+            "id": "technique-2",
+            "text": "The meat goes in near the end because it is already cooked."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Coconut milk softens the heat, and lemon juice brightens the sauce."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "In Britain this is a familiar way to give the previous day’s festive roast a second outing."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Leftover Christmas roast bird, warmed through in a spiced tomato and coconut sauce with peas."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Turkey curry turns the remains of the Christmas roast into a Boxing Day meal. This version uses tomatoes, coconut milk and peas.",
+        "technique": "Let the spiced sauce thicken before adding the cooked turkey. The meat then needs only enough time in the pan to heat through.",
+        "related_dish_ids": [
+          "chicken-jalfrezi",
+          "chicken-tikka-masala"
+        ],
+        "context": "Boxing Day falls on 26 December in the UK. When it falls on a weekend, the bank holiday is observed on a weekday. Leftovers from Christmas dinner often make their way into Boxing Day meals."
+      },
+      "review_status": "approved",
+      "treemap_configuration": {
+        "groups": [
+          {
+            "id": "seasonings",
+            "name": "Seasonings",
+            "family": "herbs",
+            "ingredient_ids": [
+              "curry_powder",
+              "ginger",
+              "garlic",
+              "fresh_coriander",
+              "salt"
+            ]
+          }
+        ]
+      },
+      "image": {
+        "src": "images/dishes/turkey-curry.svg",
+        "alt": "Chunks of roast turkey and green peas in a red-orange curry, pictured in cut paper"
+      }
+    },
+    {
+      "id": "potato-latkes",
+      "version": 1,
+      "dish_id": "potato-latkes",
+      "reference_recipe_id": "recipe-900002",
+      "difficulty": "Easy",
+      "initial_reveals": [
+        "egg"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Fried in small rounds"
+      ],
+      "automatic_reveal_order": [
+        "onion",
+        "potato"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Squeeze moisture from the grated mixture, then press it flat in the pan."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The browned edges are crisp and a little sweet from the grated onion."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Some families serve these with applesauce or sour cream."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Grated potato and onion are bound with egg and fried into crisp little pancakes."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Potato latkes are shallow-fried pancakes with a tender middle and a crisp fringe of grated potato.",
+        "technique": "Squeeze moisture from the grated mixture, then press it flat in the pan.",
+        "context": "Hanukkah is an eight-day Jewish festival. Families add a light to the hanukkiah each night. Foods fried in oil recall the story of a small supply of oil lasting eight days after the rededication of the Temple in Jerusalem."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/potato-latkes.svg",
+        "alt": "Three crisp potato pancakes with a spoonful of sour cream on a blue plate in cut paper"
+      }
+    },
+    {
+      "id": "soup-joumou",
+      "version": 1,
+      "dish_id": "soup-joumou",
+      "reference_recipe_id": "recipe-900003",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "cabbage"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Soup"
+      ],
+      "automatic_reveal_order": [
+        "beef",
+        "pumpkin"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Cook the squash until it is soft enough to purée into the broth."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Lime gives the rich broth a bright edge, and Scotch bonnet adds heat."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The vegetables and meat share the bowl with pasta and chunks of plantain."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "A golden Haitian pumpkin soup with beef and vegetables, traditionally shared on New Year’s Day."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Soup joumou is a Haitian soup made with giraumon squash. Beef, cabbage, plantain and pasta make this version a meal in itself.",
+        "technique": "Cook the squash until it is soft enough to purée into the broth.",
+        "context": "Haiti declared independence from France on 1 January 1804. Sharing soup joumou on Independence Day celebrates that freedom, and for many Haitian families it is the first meal of the new year."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/soup-joumou.svg",
+        "alt": "Orange squash soup with beef, cabbage, pasta and plantain in a blue bowl in cut paper"
+      }
+    },
+    {
+      "id": "tteokguk",
+      "version": 1,
+      "dish_id": "tteokguk",
+      "reference_recipe_id": "recipe-900004",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "egg"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Soup"
+      ],
+      "automatic_reveal_order": [
+        "beef_stock",
+        "korean_rice_cake"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Simmer the oval slices until they are soft and still pleasantly chewy."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "A little sesame oil gives the clear broth a toasted aroma."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "Shredded egg, spring onion and seaweed can be scattered over each bowl."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Thin slices of Korean rice cake float in a clear broth served for Lunar New Year."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Tteokguk is a Korean soup of sliced rice cakes. This bowl pairs them with beef broth, egg, spring onion and strips of seaweed.",
+        "technique": "Simmer the oval slices until they are soft and still pleasantly chewy.",
+        "context": "Seollal is Korea’s Lunar New Year. Families often gather and younger relatives bow to their elders in a New Year’s greeting called sebae. Eating tteokguk is traditionally associated with growing a year older."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/tteokguk.svg",
+        "alt": "Pale oval rice cakes in broth with egg, green onion and seaweed in cut paper"
+      }
+    },
+    {
+      "id": "opor-ayam",
+      "version": 1,
+      "dish_id": "opor-ayam",
+      "reference_recipe_id": "recipe-900005",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "shallot"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Saucy main"
+      ],
+      "automatic_reveal_order": [
+        "coconut_milk",
+        "chicken_thigh"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Fry the ground aromatics before adding the liquid, then simmer the meat gently."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Lemongrass, galangal and lime leaves perfume the mellow sauce."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This Indonesian dish is often served with rice packed in a woven palm-leaf case."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Indonesian chicken in a gently spiced coconut sauce, often served at Lebaran."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Opor ayam is Indonesian chicken simmered in a sauce of coconut milk and aromatics. Turmeric gives this version a warm yellow colour.",
+        "technique": "Fry the ground aromatics before adding the liquid, then simmer the meat gently.",
+        "context": "Eid al-Fitr marks the end of Ramadan. In Indonesia, where the holiday is also called Lebaran, many people travel home to visit family. Opor ayam often comes with ketupat, rice cooked in woven palm leaves."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/opor-ayam.svg",
+        "alt": "Chicken in a pale yellow coconut sauce with lime leaves and a woven rice packet in cut paper"
+      }
+    },
+    {
+      "id": "sabzi-polo-ba-mahi",
+      "version": 1,
+      "dish_id": "sabzi-polo-ba-mahi",
+      "reference_recipe_id": "recipe-900006",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "basmati_rice"
+      ],
+      "starting_characteristics": [
+        "Savoury",
+        "Served hot",
+        "Two components"
+      ],
+      "automatic_reveal_order": [
+        "white_fish",
+        "herb_mix"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Steam the rice with the chopped greenery so the grains stay separate."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Dill gives the rice its fragrance, with lemon alongside the fish."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "In Iranian homes the rice and fish often share the table at the spring new year."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Persian herbed basmati rice flecked with dill and parsley, served with fish."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Sabzi polo ba mahi pairs Persian herbed rice with fish. Dill, parsley, coriander and chives run through the rice in this version.",
+        "technique": "Steam the rice with the chopped greenery so the grains stay separate.",
+        "context": "Nowruz marks the start of spring and the new year in Iran and many other communities. Iranian families may lay out a haft-seen table with seven symbolic items whose Persian names begin with the letter sin. Herbed rice with fish is a traditional New Year meal in Iran."
+      },
+      "review_status": "approved",
+      "treemap_configuration": {
+        "groups": [
+          {
+            "id": "herb_mix",
+            "name": "Fresh herbs",
+            "family": "herbs",
+            "ingredient_ids": [
+              "dill",
+              "parsley",
+              "fresh_coriander",
+              "chives"
+            ]
+          }
+        ]
+      },
+      "image": {
+        "src": "images/dishes/sabzi-polo-ba-mahi.svg",
+        "alt": "Persian herbed rice on a platter with golden fish and lemon wedges in cut paper"
+      }
+    },
+    {
+      "id": "lotus-seed-mooncake",
+      "version": 1,
+      "dish_id": "lotus-seed-mooncake",
+      "reference_recipe_id": "recipe-900007",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "flour"
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Filled pastry",
+        "Baked"
+      ],
+      "automatic_reveal_order": [
+        "lotus_seed_paste",
+        "salted_duck_egg_yolk"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Press the filled pastry into a carved mould before baking."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "The yolk gives a salty centre to the dense, sweet filling."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "This Cantonese sweet is usually cut into wedges to share."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "A stamped Cantonese pastry with sweet lotus seed paste and a round salted yolk at its centre."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "This Cantonese mooncake has a thin patterned crust around lotus seed paste and a salted duck egg yolk.",
+        "technique": "Press the filled pastry into a carved mould before baking.",
+        "context": "Hong Kong celebrates the Mid-Autumn Festival on the fifteenth day of the eighth lunar month. Families gather, light lanterns and share mooncakes. The round yolk in this version resembles a full moon when the cake is cut."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/lotus-seed-mooncake.svg",
+        "alt": "Stamped golden mooncakes with a cut wedge showing its round salted yolk in cut paper"
+      }
+    },
+    {
+      "id": "gulab-jamun",
+      "version": 1,
+      "dish_id": "gulab-jamun",
+      "reference_recipe_id": "recipe-900008",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "flour"
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Fried",
+        "Served in syrup"
+      ],
+      "automatic_reveal_order": [
+        "milk_powder",
+        "sugar_syrup"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Fry the little balls gently so they cook through as their outsides turn deep brown."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Cardamom and rose water perfume the syrup."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The balls soak until the syrup reaches their soft centres."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Indian milk dumplings, fried until mahogany-brown and soaked in rose-scented sugar syrup."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Gulab jamun are soft, fried milk dumplings soaked in fragrant syrup. This version uses milk powder in the dough and cardamom and rose water in the syrup.",
+        "technique": "Fry the little balls gently so they cook through as their outsides turn deep brown.",
+        "context": "Diwali, also called Deepavali, is celebrated in many ways across India and beyond. Many households light small oil lamps called diyas and share sweets with family and visitors. Gulab jamun is one sweet often served on a festive tray."
+      },
+      "review_status": "approved",
+      "treemap_configuration": {
+        "groups": [
+          {
+            "id": "sugar_syrup",
+            "name": "Sugar syrup",
+            "family": "sweeteners",
+            "ingredient_ids": [
+              "sugar",
+              "water",
+              "cardamom",
+              "rose_water",
+              "lemon_juice"
+            ]
+          }
+        ]
+      },
+      "image": {
+        "src": "images/dishes/gulab-jamun.svg",
+        "alt": "Mahogany milk dumplings in golden syrup with a few rose petals beside the bowl in cut paper"
+      }
+    },
+    {
+      "id": "pan-de-muerto",
+      "version": 1,
+      "dish_id": "pan-de-muerto",
+      "reference_recipe_id": "recipe-900009",
+      "difficulty": "Medium",
+      "initial_reveals": [
+        "bread_flour"
+      ],
+      "starting_characteristics": [
+        "Sweet",
+        "Baked",
+        "Yeasted dough"
+      ],
+      "automatic_reveal_order": [
+        "butter",
+        "orange_blossom_water"
+      ],
+      "hint_pools": {
+        "ingredients": [],
+        "technique": [
+          {
+            "id": "technique-1",
+            "text": "Lay shaped strips of dough across the round loaf before it goes into the oven."
+          }
+        ],
+        "flavour": [
+          {
+            "id": "flavour-1",
+            "text": "Orange zest and orange blossom water scent the enriched dough."
+          }
+        ],
+        "context": [
+          {
+            "id": "context-1",
+            "text": "The golden crust is brushed with butter and finished with a dusting of sugar."
+          }
+        ]
+      },
+      "final_clue": {
+        "id": "final",
+        "text": "Mexican sweet bread for Día de Muertos, with dough bones crossed over the top."
+      },
+      "accepted_dish_ids": [],
+      "editorial_explanation": {
+        "description": "Pan de muerto is a Mexican sweet bread. This round, orange-scented version has strips of dough shaped into bones and a dusting of sugar.",
+        "technique": "Lay shaped strips of dough across the round loaf before it goes into the oven.",
+        "context": "Around 1 and 2 November, many families in Mexico remember people who have died by setting out ofrendas with photographs and favourite foods. Pan de muerto often sits among the offerings. Its shapes and flavours vary across Mexico."
+      },
+      "review_status": "approved",
+      "image": {
+        "src": "images/dishes/pan-de-muerto.svg",
+        "alt": "Round sugar-dusted Mexican bread with crossed dough bones and an orange wedge in cut paper"
       }
     },
     {

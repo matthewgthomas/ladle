@@ -9,6 +9,7 @@ import math
 import re
 import tempfile
 from collections import Counter, defaultdict
+from itertools import chain
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -19,6 +20,7 @@ except ImportError:
 
 
 ROOT = Path(__file__).resolve().parents[1]
+ORIGINAL_RECIPES = ROOT / "data/editorial/original-recipes.json"
 SCHEMA_VERSION = 1
 INGREDIENT_FIELDS = (
     "id", "name", "family", "parent", "grams", "include_in_mass", "role", "optional",
@@ -91,9 +93,10 @@ def csv_rows(path, required):
             yield row
 
 
-def available_recipe_rows(source):
+def available_recipe_rows(source, originals=()):
     rows = {}
-    for row in csv_rows(source / "recipes.csv", ("id", "name")):
+    imported = csv_rows(source / "recipes.csv", ("id", "name"))
+    for row in chain(imported, originals):
         identity = row["id"].strip()
         if not identity.isdigit() or identity in rows or not row["name"].strip():
             raise ValueError(f"Invalid or duplicate source recipe ID {identity!r}")
@@ -312,10 +315,12 @@ def recipe_record(dish, raw, lines, methods, ontology, aliases, overrides, sourc
         by_ingredient[row["id"]] += row["grams"]
 
     is_representative = source_id == str(dish.get("representative_source_id", dish["source_ids"][0]))
+    source_url = dish.get("source_url") if is_representative else None
+    if not source_url and not isinstance(raw.get("ingredients"), list):
+        source_url = source_provenance(source, source_id)
     return {
         "id": f"recipe-{source_id}", "dish_id": dish["id"], "source_id": source_id,
-        "source_url": dish.get("source_url") if is_representative
-                      and dish.get("source_url") else source_provenance(source, source_id),
+        "source_url": source_url,
         "source_rights": dish.get("source_rights", "unconfirmed") if is_representative else "unconfirmed",
         "source_title": raw["name"],
         "servings": raw.get("serves"), "source_metadata": raw, "source_methods": source_methods,
@@ -399,13 +404,19 @@ def report_quality(raw_recipes, source_counts, dishes, recipes, overrides):
     }
 
 
-def build_dataset(source, selection, ontology, overrides=None):
+def build_dataset(source, selection, ontology, overrides=None, originals=()):
     source = Path(source)
     overrides = overrides or {}
     aliases = build_aliases(ontology, overrides)
-    raw_recipes = available_recipe_rows(source)
+    raw_recipes = available_recipe_rows(source, originals)
     selected = validate_selection(selection, raw_recipes)
-    lines, methods, counts = read_source_rows(source, selected)
+    original_ids = {identity for identity in selected if isinstance(raw_recipes[identity].get("ingredients"), list)}
+    lines, methods, counts = read_source_rows(source, selected.keys() - original_ids)
+    for identity in original_ids:
+        lines[identity] = [
+            {"ingredient_id": f"original-{identity}-{number}", "ingredient": ingredient}
+            for number, ingredient in enumerate(raw_recipes[identity]["ingredients"], start=1)
+        ]
     dishes, recipes = [], []
     for entry in sorted(selection["dishes"], key=lambda dish: dish["id"]):
         source_ids = [str(recipe_id) for recipe_id in entry["source_ids"]]
@@ -454,7 +465,9 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         overrides = read_json(args.overrides) if args.overrides.exists() else {}
-        projection, working, quality = build_dataset(args.source, read_json(args.selection), read_json(args.ontology), overrides)
+        projection, working, quality = build_dataset(
+            args.source, read_json(args.selection), read_json(args.ontology), overrides, read_json(ORIGINAL_RECIPES),
+        )
         write_json(args.output / "recipes.json", working)
         write_json(args.output / "quality.json", quality)
         write_json(args.projection or args.output / "projection.json", projection, compact=True)

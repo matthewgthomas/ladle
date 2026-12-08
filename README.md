@@ -14,7 +14,7 @@ npm run dev
 
 Open [Ladle on localhost](http://localhost:4173/). The game has no server-side application or runtime dependencies. The dev command builds the static site and serves it over loopback.
 
-The preview includes 362 approved daily puzzles, one for each guessable dish, and a separate practice puzzle. The preview calendar runs from 6 December 2026 through 2 December 2027 UTC. Outside that window, use the archive or practice link. See the [dish selection](docs/dish-selection.md) for the opening puzzles.
+The preview includes 371 approved daily puzzles, one for each guessable dish, and a separate practice puzzle. The preview calendar runs from 17 December 2026 through 22 December 2027 UTC. Outside that window, use the archive or practice link. See the [dish selection](docs/dish-selection.md) for the opening puzzles and holiday dates.
 
 ## Import and review recipes
 
@@ -39,7 +39,7 @@ Edit [puzzles](data/editorial/puzzles.json) to select a reference recipe, reveal
 
 Regenerate the preview and visit the puzzle’s scheduled date or its archive link. To preview a draft scheduled for the future without changing the live schedule, put its ID and version in the practice slot of a temporary schedule file, then export with `--schedule /path/to/temporary-schedule.json` and open `#practice`. The compiler validates hint availability, canonical IDs, normalized mass totals, and per-puzzle comparisons. The preview can also be exercised with the Playwright clock used in [the browser tests](tests/browser/smoke.mjs).
 
-The `launch_date` field at the top of the [editorial schedule](data/editorial/schedule.json) sets the public UTC date for puzzle #1. To move launch, edit that field and deploy again. The release build shifts the full calendar from that one date and uses the existing approved puzzle files. The dated entries in the editorial schedule still drive the local preview. For corrections to a published recipe, clue order, accepted answer or score data, use a new puzzle version.
+The `launch_date` field at the top of the [editorial schedule](data/editorial/schedule.json) sets the public UTC date for puzzle #1. To move launch, edit that field and deploy again. The release build shifts the full calendar from that one date and uses the existing approved puzzle files. The dated entries in the editorial schedule still drive the local preview. To keep holiday puzzles on their calendar dates when launch moves, start the dated entries on the new launch date, place the holiday puzzles in their date slots and regenerate the release snapshot. For corrections to a published recipe, clue order, accepted answer or score data, use a new puzzle version.
 
 ## Build and deploy
 

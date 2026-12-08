@@ -148,6 +148,23 @@ class DatasetTests(unittest.TestCase):
         self.assertEqual([recipe["source_rights"] for recipe in projection["recipes"]],
                          ["permission-confirmed", "unconfirmed"])
 
+    def test_original_recipe_can_supply_a_playable_reference(self):
+        originals = [{"id": "3", "name": "Ladle toast", "ingredients": ["80g bread", "20g butter"]}]
+        self.selection["dishes"].append({
+            "id": "toast", "name": "Toast", "source_ids": ["3"], "representative_source_id": "3",
+            "source_rights": "approved", "formats": ["bread"], "techniques": ["grilling"],
+        })
+        projection, _, _ = build_dataset(self.source, self.selection, ONTOLOGY, originals=originals)
+        recipe = next(row for row in projection["recipes"] if row["id"] == "recipe-3")
+        self.assertEqual(recipe["source_rights"], "approved")
+        self.assertIsNone(recipe["source_url"])
+        self.assertEqual(recipe["included_ingredient_mass_g"], 100)
+        self.assertTrue(projection["dishes"][0]["guess_eligible"])
+
+        originals[0]["id"] = "1"
+        with self.assertRaisesRegex(ValueError, "duplicate source recipe ID"):
+            build_dataset(self.source, self.selection, ONTOLOGY, originals=originals)
+
     def test_alias_conflicts_and_broken_references_fail(self):
         self.selection["dishes"].append({
             "id": "other", "name": "Óther", "aliases": ["Eggs With Tomato"], "source_ids": ["2"],
